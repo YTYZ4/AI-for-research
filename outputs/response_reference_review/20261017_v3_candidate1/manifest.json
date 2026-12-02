@@ -1,0 +1,11 @@
+{
+  "packet_sha256": "643e686865332dd6a5744886e05e93408c1fc284a2ef8197ed91ce721e39bf14",
+  "source_hashes": {
+    "lab/responses_v3/assets/holdout_frame.json": "fa965dc9c4358e2b9dc902e7d84426bf1b8c987692de1902eee2f876a484c8ea",
+    "lab/responses_v3/assets/families.json": "8a700d32082210ef6436e09ddeeeb43e3114a60cca15329589f4c522388f1a5d",
+    "lab/responses_v3/contract.py": "9bf07f8433c0508de08dee0e7261d741930cbe6ad7296930ccf6d72e53a35190"
+  },
+  "real_api_calls": 0,
+  "reviewers": "用户负责安排两名独立审阅者",
+  "approvals_received": 0
+}

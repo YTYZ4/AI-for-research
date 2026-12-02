@@ -1,0 +1,28 @@
+{
+  "id": "2de1de26-8057-4afe-9e54-6a0f9673b1a8",
+  "object": "chat.completion",
+  "created": 1792241871,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"name\": \"生产计划\", \"assumptions\": [\"单位利润和资源消耗固定，收益与产量线性相加。\", \"仅考虑输入中列出的限制；现实条件完整性需用户确认。\"], \"variables\": [{\"name\": \"A\", \"description\": \"产品 A 产量\", \"unit\": \"件\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}, {\"name\": \"B\", \"description\": \"产品 B 产量\", \"unit\": \"件\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}], \"objective\": {\"sense\": \"max\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 40.0}, {\"variable\": \"B\", \"coefficient\": 30.0}], \"unit\": \"元\"}, \"constraints\": [{\"name\": \"工时\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 2.0}, {\"variable\": \"B\", \"coefficient\": 1.0}], \"sense\": \"<=\", \"rhs\": 100.0, \"unit\": \"小时\"}, {\"name\": \"原料\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1.0}, {\"variable\": \"B\", \"coefficient\": 2.0}], \"sense\": \"<=\", \"rhs\": 80.0, \"unit\": \"千克\"}]}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1703,
+    "completion_tokens": 305,
+    "total_tokens": 2008,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536
+    },
+    "prompt_cache_hit_tokens": 1536,
+    "prompt_cache_miss_tokens": 167
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R13",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R18",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R16",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R17",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R12",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "self_check",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R15",
+    "arm": "self_check",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R10",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R11",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "diagnostic",
+    "step": 1,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  },
+  {
+    "id": "R14",
+    "arm": "diagnostic",
+    "step": 2,
+    "checks": {
+      "before_matches": true,
+      "request_matches": true,
+      "dispatch_request_matches": true,
+      "no_direct_correction": true,
+      "saved_response_matches": true,
+      "raw_matches_submission": true
+    }
+  }
+]

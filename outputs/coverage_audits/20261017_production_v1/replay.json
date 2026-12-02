@@ -1,0 +1,290 @@
+[
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_1.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  },
+  {
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_2.json",
+    "trajectory_matches_round": true,
+    "raw_response_matches_after": true,
+    "recorded_checks_match": true
+  }
+]

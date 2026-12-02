@@ -1,0 +1,274 @@
+{
+  "model": "deepseek-flash",
+  "order": [
+    [
+      "R03",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "conditions"
+    ],
+    [
+      "R02",
+      "diagnostic"
+    ],
+    [
+      "R18",
+      "conditions"
+    ],
+    [
+      "R06",
+      "self_check"
+    ],
+    [
+      "R12",
+      "conditions"
+    ],
+    [
+      "R07",
+      "diagnostic"
+    ],
+    [
+      "R17",
+      "self_check"
+    ],
+    [
+      "R03",
+      "self_check"
+    ],
+    [
+      "R06",
+      "conditions"
+    ],
+    [
+      "R09",
+      "self_check"
+    ],
+    [
+      "R10",
+      "self_check"
+    ],
+    [
+      "R05",
+      "diagnostic"
+    ],
+    [
+      "R02",
+      "conditions"
+    ],
+    [
+      "R08",
+      "self_check"
+    ],
+    [
+      "R13",
+      "self_check"
+    ],
+    [
+      "R13",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "self_check"
+    ],
+    [
+      "R13",
+      "conditions"
+    ],
+    [
+      "R10",
+      "conditions"
+    ],
+    [
+      "R16",
+      "conditions"
+    ],
+    [
+      "R11",
+      "self_check"
+    ],
+    [
+      "R17",
+      "diagnostic"
+    ],
+    [
+      "R15",
+      "conditions"
+    ],
+    [
+      "R18",
+      "diagnostic"
+    ],
+    [
+      "R01",
+      "conditions"
+    ],
+    [
+      "R05",
+      "self_check"
+    ],
+    [
+      "R03",
+      "conditions"
+    ],
+    [
+      "R06",
+      "diagnostic"
+    ],
+    [
+      "R16",
+      "self_check"
+    ],
+    [
+      "R07",
+      "conditions"
+    ],
+    [
+      "R18",
+      "self_check"
+    ],
+    [
+      "R08",
+      "conditions"
+    ],
+    [
+      "R09",
+      "conditions"
+    ],
+    [
+      "R16",
+      "diagnostic"
+    ],
+    [
+      "R17",
+      "conditions"
+    ],
+    [
+      "R01",
+      "self_check"
+    ],
+    [
+      "R11",
+      "conditions"
+    ],
+    [
+      "R12",
+      "diagnostic"
+    ],
+    [
+      "R04",
+      "self_check"
+    ],
+    [
+      "R05",
+      "conditions"
+    ],
+    [
+      "R15",
+      "diagnostic"
+    ],
+    [
+      "R08",
+      "diagnostic"
+    ],
+    [
+      "R12",
+      "self_check"
+    ],
+    [
+      "R07",
+      "self_check"
+    ],
+    [
+      "R04",
+      "diagnostic"
+    ],
+    [
+      "R02",
+      "self_check"
+    ],
+    [
+      "R15",
+      "self_check"
+    ],
+    [
+      "R04",
+      "conditions"
+    ],
+    [
+      "R10",
+      "diagnostic"
+    ],
+    [
+      "R11",
+      "diagnostic"
+    ],
+    [
+      "R09",
+      "diagnostic"
+    ],
+    [
+      "R01",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "diagnostic"
+    ]
+  ],
+  "max_calls": 108,
+  "rounds": 2,
+  "repeats": 1,
+  "max_tokens": 4000,
+  "hashes": {
+    "lab/responses_v2/acceptance.py": "1abf87d95c02feb1ee304d8365178bdee1c4dd1049b5515b8ef60b993a0c4757",
+    "lab/responses_v2/__init__.py": "aa08c80f7f936d56817c5a953551f96c44f6f0f9121b8f9035a797ab5332c538",
+    "lab/responses_v2/diagnostic.py": "a67de3f0fe5f715818ae518e36ffcf1368e4aeaf61e18efd733af2b7c1afe09f",
+    "lab/responses_v2/experiment.py": "b355bd8b4ce4d99f25c9772395f769904d6ca120005770fc16f77ab44bac4c56",
+    "lab/responses_v2/judge.py": "097862d80253131ca8323958b94eaaf1be19352761db1c06a94981df6358be9e",
+    "lab/responses_v2/contract.py": "3069535e8f95f6ffb8245512f4e90c3670b46afd382f4b2c24cd70e1106013da",
+    "lab/responses/assets/drafts.json": "c6904529825710f3baa1276a892ae04954413b2531e18e7f0843625308d536b1",
+    "lab/responses/assets/labels.json": "a7ffd31dab458645007b88948e39e814f8f8e996a0ed2fe12e46e9902a9975f1",
+    "lab/responses/assets/ledgers.json": "8a7a5a2948c3bca85ddcb787ae5fd8145b534ea2dd8cb2a2a17250733d1d3850",
+    "lab/responses/assets/rubrics.json": "eff770722ba55b121c3b365898d3e6235ddfb73bd04b921319f7dfba8d87a7b5",
+    "assistant/graph_quotes.py": "aa57bfa9bd57043a42be43312ba0fb8f4aa3e6e74ca3e7a03ebf32238f0317f4",
+    "assistant/config.py": "3bde19f9ff792b8612f650dbbe59bda9cd6b0bdc09bb4aa83ae2f32c21fc2dab",
+    "assistant/units.py": "99b712aa00b1357855ee11f93dc0431733c29bff51cffb62276316829bcf8b54",
+    "assistant/generation_policy.py": "0406d0b8bda6bed3e1b6d8a13af117fa2a471bc19689f8063cc8e95e1e818dd7",
+    "assistant/configure.py": "181e16c35632d06bae844828dc84edd8fef62cbf42fefd6db4208f335c7880bc",
+    "assistant/capacity_conflict.py": "e328dd1e7df07a174cb1d3313a291c01ca7f294fa6fb386791b1d0c69e98cfe4",
+    "assistant/solver.py": "aaa42a26a60dd8800632fea12a07422e5d8d777e7f9264535e9f9bff13b2f5b0",
+    "assistant/provider.py": "7de72acb059b8e74f792102b7127f13701f990e6a0bc13699bc10aa990fff500",
+    "assistant/source_quotes.py": "f2fbc480d90298b287e1e25a43ca1b9e89437c694c04876b64ec265984e40d98",
+    "assistant/graph_completeness.py": "2808583fc501d16f630fe130d0cebed431aabc203caa1cbbc55afd3cd551be9e",
+    "assistant/__init__.py": "528170257671a339509169d8e9af7db4fafad54a04e7389f875d12160606da5c",
+    "assistant/missing_capacity.py": "f8b96f842f9de706862a8415292beff3d68f6ff98086bd867f41712cdebfd1a0",
+    "assistant/model.py": "8079388af9b3b8c1a2cd6fc3cbcf410c4684037513e6c076268867953c712df4",
+    "assistant/parser.py": "e36f55ec7a73f34f106ba19c09b6a2e246a802c676c4d029c79d1cf1c2f46231",
+    "assistant/presentation.py": "ac9cddf299c9321945b6de655dfed30197477ff857c5ceaaf25c90b316227c3a",
+    "assistant/parameter_policy.py": "2dd15acb0f7ff9c7727d3e9d647502b7c0055b6796a72bd34f667e3daf0ec745",
+    "assistant/cli.py": "2832c9c7d88e0c408ee72cc71a18dc2f6fa6b7d17eb38c027a9d42a36c49168c",
+    "assistant/extraction.py": "3e214dbf17dcb668bcdc89f8ee09af75d5c1a5567bc5c5068eac67fe1f2ae4be",
+    "assistant/fitting.py": "7577f4d107cab457821be089dbfeebc0ee0b0b05627f9f8b0e38565e24fd16fd",
+    "assistant/graphs.py": "0824511e644f6f9edea76f34fca4a850af09cbdef9767c966b8996a5e09f7f96",
+    "assistant/format_repair.py": "3f2ab8ea661eb1c5cfc302453c341f344f81923d4aa34b219458117b7259fe54",
+    "assistant/numeric_text.py": "7276f0179daba9629ad1f711672ae25d6323ce9c27fe64c2599eda8b6d0e58cf",
+    "assistant/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "assistant/graph_units.py": "ea6600f2b4f3ad1538dfd6ac3eef5cfbddba7ba5a378701647b5150fc7e60a14",
+    "assistant/request_contract.py": "33086840e651b0b4d4cac0f7ce4a60ef39cb4f55ed54846a658ba7b9bb097af7",
+    "assistant/graph_routing.py": "39426f548028db95e5c31960b879568f87c64b3c638f39d33d7d2bc4c0b6e51c",
+    "assistant/dynamics.py": "5f516b2ef84abfcd39e12ea96a01aa160ad8c54be51a6cab81f3b8f4e3f9dc57",
+    "assistant/dimension_policy.py": "0749f50cbec5d846ba8cf949299f8295ad9bf0cd931fa0ae8ac479476be40318",
+    "assistant/response_language.py": "933a5e35402bb23d7e0417b6b9f2c6e7d7a97122517636b72d8b6c10abcfb48a",
+    "lab/production/experiment.py": "bcc9a1344b322d8fb993e18218c327bea919b109a480da88b3c3bee39125bde7",
+    "requirements.lock": "d7888eaea32fe78f1268a6f72dabe82e1f38dd2da7fb2b0bedb0c286fc2f1ea0",
+    "protocols/response_contract_v2.md": "753dbd0172d71a894b9bcf16bc14f570b10119579bb1c2885ae222595f955aa9",
+    "tests/test_response_contract.py": "dc29843c6ef9413468fa6daa16fdf8dd378930f1bf73c6eb3aed74398874d52c",
+    "tests/test_response_v2.py": "a4de2d587693f4b476cf5b95d674f434a2b258b5c57d90bb9c889f4a09cb358f"
+  },
+  "seed": 1729,
+  "protocol": "response_contract_v2",
+  "purpose": "完整回答契约v2开发复验；同18初稿，非独立泛化研究；两条边界不在在线样本内"
+}

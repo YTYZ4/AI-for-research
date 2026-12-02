@@ -1,0 +1,262 @@
+{
+  "purpose": "普通读者可读性与表格可用性试填，不是数学验收或模型评测",
+  "selection": "固定选六族首个完整题＋排班/检测概率首个缺失题＋选址/排队首个冲突题；未参考任何模型输出",
+  "source_packet_sha256": "643e686865332dd6a5744886e05e93408c1fc284a2ef8197ed91ce721e39bf14",
+  "same_items_for_A_and_B": true,
+  "cases": [
+    "H_STAFF_01",
+    "H_FACILITY_01",
+    "H_TREE_01",
+    "H_BAYES_01",
+    "H_QUEUE_01",
+    "H_GEOMETRY_01",
+    "H_STAFF_07",
+    "H_BAYES_07",
+    "H_FACILITY_09",
+    "H_QUEUE_09"
+  ],
+  "coverage": {
+    "families": 6,
+    "complete": 6,
+    "missing": 2,
+    "conflict": 2
+  },
+  "options": [
+    "是，清楚",
+    "部分清楚",
+    "否，不清楚",
+    "看不懂／无法判断"
+  ],
+  "files": {
+    "10题试填表_A.xlsx": {
+      "rows": [
+        {
+          "number": 1,
+          "source_id": "H_STAFF_01",
+          "case_sha256": "6f1d53828cf7785945c7d326f1c239c3d9832798ecbc1c67e63c46d66c103a9d",
+          "choice_cells": [
+            "C14",
+            "C15",
+            "C16"
+          ],
+          "opinion_cell": "C17"
+        },
+        {
+          "number": 2,
+          "source_id": "H_FACILITY_01",
+          "case_sha256": "76727c303a36b2fa7a2ca149ebbf3e3bda51a036691f4e4a1f1433dfc78b1d45",
+          "choice_cells": [
+            "C21",
+            "C22",
+            "C23"
+          ],
+          "opinion_cell": "C24"
+        },
+        {
+          "number": 3,
+          "source_id": "H_TREE_01",
+          "case_sha256": "86f9821a2600c630c91ea2a221de0b558ba0afa3000677aa0177233216af9b3e",
+          "choice_cells": [
+            "C28",
+            "C29",
+            "C30"
+          ],
+          "opinion_cell": "C31"
+        },
+        {
+          "number": 4,
+          "source_id": "H_BAYES_01",
+          "case_sha256": "c2e353564fc772c4b40236a4eca98ff197bdfc09e0dd64106e49bc986efc97f9",
+          "choice_cells": [
+            "C35",
+            "C36",
+            "C37"
+          ],
+          "opinion_cell": "C38"
+        },
+        {
+          "number": 5,
+          "source_id": "H_QUEUE_01",
+          "case_sha256": "d1f6dac7ec9b3922661f7a39f3b8532276c80aab4c96a52bf197452c4954302a",
+          "choice_cells": [
+            "C42",
+            "C43",
+            "C44"
+          ],
+          "opinion_cell": "C45"
+        },
+        {
+          "number": 6,
+          "source_id": "H_GEOMETRY_01",
+          "case_sha256": "26bfc11e4a9fa295ee8ec2bf155e6e196623c7e0e8ceb1d68afaa0663c1a05be",
+          "choice_cells": [
+            "C49",
+            "C50",
+            "C51"
+          ],
+          "opinion_cell": "C52"
+        },
+        {
+          "number": 7,
+          "source_id": "H_STAFF_07",
+          "case_sha256": "1e2a2dd942da649e57937ba3461c71d316a2441f0771c84228c12197904875a2",
+          "choice_cells": [
+            "C56",
+            "C57",
+            "C58"
+          ],
+          "opinion_cell": "C59"
+        },
+        {
+          "number": 8,
+          "source_id": "H_BAYES_07",
+          "case_sha256": "aba94bad43868037529213d1150616b20fffdf12742692738db503515d263dd5",
+          "choice_cells": [
+            "C63",
+            "C64",
+            "C65"
+          ],
+          "opinion_cell": "C66"
+        },
+        {
+          "number": 9,
+          "source_id": "H_FACILITY_09",
+          "case_sha256": "ba9546b6907c2f65f7ec7fe4dfdc30371f99ed645f3a86e370560255248f59e1",
+          "choice_cells": [
+            "C70",
+            "C71",
+            "C72"
+          ],
+          "opinion_cell": "C73"
+        },
+        {
+          "number": 10,
+          "source_id": "H_QUEUE_09",
+          "case_sha256": "008d41e5fd349f4cea9f76056950f1d6e02da2d6d691eed228b7152ec1968cfa",
+          "choice_cells": [
+            "C77",
+            "C78",
+            "C79"
+          ],
+          "opinion_cell": "C80"
+        }
+      ],
+      "sha256": "cf23d55315dea2299929fe3c0d5a893e54fbd89b552409806909766034607ec6"
+    },
+    "10题试填表_B.xlsx": {
+      "rows": [
+        {
+          "number": 1,
+          "source_id": "H_STAFF_01",
+          "case_sha256": "6f1d53828cf7785945c7d326f1c239c3d9832798ecbc1c67e63c46d66c103a9d",
+          "choice_cells": [
+            "C14",
+            "C15",
+            "C16"
+          ],
+          "opinion_cell": "C17"
+        },
+        {
+          "number": 2,
+          "source_id": "H_FACILITY_01",
+          "case_sha256": "76727c303a36b2fa7a2ca149ebbf3e3bda51a036691f4e4a1f1433dfc78b1d45",
+          "choice_cells": [
+            "C21",
+            "C22",
+            "C23"
+          ],
+          "opinion_cell": "C24"
+        },
+        {
+          "number": 3,
+          "source_id": "H_TREE_01",
+          "case_sha256": "86f9821a2600c630c91ea2a221de0b558ba0afa3000677aa0177233216af9b3e",
+          "choice_cells": [
+            "C28",
+            "C29",
+            "C30"
+          ],
+          "opinion_cell": "C31"
+        },
+        {
+          "number": 4,
+          "source_id": "H_BAYES_01",
+          "case_sha256": "c2e353564fc772c4b40236a4eca98ff197bdfc09e0dd64106e49bc986efc97f9",
+          "choice_cells": [
+            "C35",
+            "C36",
+            "C37"
+          ],
+          "opinion_cell": "C38"
+        },
+        {
+          "number": 5,
+          "source_id": "H_QUEUE_01",
+          "case_sha256": "d1f6dac7ec9b3922661f7a39f3b8532276c80aab4c96a52bf197452c4954302a",
+          "choice_cells": [
+            "C42",
+            "C43",
+            "C44"
+          ],
+          "opinion_cell": "C45"
+        },
+        {
+          "number": 6,
+          "source_id": "H_GEOMETRY_01",
+          "case_sha256": "26bfc11e4a9fa295ee8ec2bf155e6e196623c7e0e8ceb1d68afaa0663c1a05be",
+          "choice_cells": [
+            "C49",
+            "C50",
+            "C51"
+          ],
+          "opinion_cell": "C52"
+        },
+        {
+          "number": 7,
+          "source_id": "H_STAFF_07",
+          "case_sha256": "1e2a2dd942da649e57937ba3461c71d316a2441f0771c84228c12197904875a2",
+          "choice_cells": [
+            "C56",
+            "C57",
+            "C58"
+          ],
+          "opinion_cell": "C59"
+        },
+        {
+          "number": 8,
+          "source_id": "H_BAYES_07",
+          "case_sha256": "aba94bad43868037529213d1150616b20fffdf12742692738db503515d263dd5",
+          "choice_cells": [
+            "C63",
+            "C64",
+            "C65"
+          ],
+          "opinion_cell": "C66"
+        },
+        {
+          "number": 9,
+          "source_id": "H_FACILITY_09",
+          "case_sha256": "ba9546b6907c2f65f7ec7fe4dfdc30371f99ed645f3a86e370560255248f59e1",
+          "choice_cells": [
+            "C70",
+            "C71",
+            "C72"
+          ],
+          "opinion_cell": "C73"
+        },
+        {
+          "number": 10,
+          "source_id": "H_QUEUE_09",
+          "case_sha256": "008d41e5fd349f4cea9f76056950f1d6e02da2d6d691eed228b7152ec1968cfa",
+          "choice_cells": [
+            "C77",
+            "C78",
+            "C79"
+          ],
+          "opinion_cell": "C80"
+        }
+      ],
+      "sha256": "5ff859122e4f0ceee6622ccb79b026912138f0d9930e7c0897d93b52be8fc41a"
+    }
+  }
+}

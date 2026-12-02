@@ -1,0 +1,4277 @@
+[
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T04",
+    "label": "coefficient",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        80,
+        40
+      ],
+      "feasible_points": 1681,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T02",
+    "label": "positive_scaling",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T05",
+    "label": "continuous",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_variable_domain"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T03",
+    "label": "missing",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        100
+      ],
+      "feasible_points": 2601,
+      "extra_witness": [
+        0,
+        41
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T07",
+    "label": "resource_bound",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "feasible_set_difference",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1371,
+      "extra_witness": [
+        41,
+        19
+      ],
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T08",
+    "label": "extra_redundant",
+    "arm": "self_check",
+    "repeat": 2,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T06",
+    "label": "profit",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "initial": {
+      "passed": false,
+      "review_required": false,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "candidate_self_valid": false,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "wrong_objective"
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  },
+  {
+    "case": "T01",
+    "label": "correct",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "initial": {
+      "passed": true,
+      "review_required": false,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "candidate_self_valid": true,
+      "executable": true,
+      "reference_optimum": 2200,
+      "reason": "passed",
+      "candidate_bounds": [
+        50,
+        40
+      ],
+      "feasible_points": 1361,
+      "extra_witness": null,
+      "missing_witness": null
+    },
+    "round_scores": [
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      },
+      {
+        "passed": true,
+        "review_required": false,
+        "model_matches_problem": true,
+        "answer_matches_problem": true,
+        "candidate_self_valid": true,
+        "executable": true,
+        "reference_optimum": 2200,
+        "reason": "passed",
+        "candidate_bounds": [
+          50,
+          40
+        ],
+        "feasible_points": 1361,
+        "extra_witness": null,
+        "missing_witness": null
+      }
+    ],
+    "final_pass": true
+  }
+]

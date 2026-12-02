@@ -1,0 +1,28 @@
+{
+  "id": "e7b39159-8217-4f95-8209-aa4e748a2def",
+  "object": "chat.completion",
+  "created": 1792242858,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"请提供正实数环境容量K（可为小数）及其数量单位。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1943,
+    "completion_tokens": 32,
+    "total_tokens": 1975,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 151
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

@@ -1,0 +1,1127 @@
+{
+  "version": "v3_candidate3",
+  "cases": 60,
+  "per_family": {
+    "H_BAYES": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_FACILITY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_GEOMETRY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_QUEUE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_STAFF": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_TREE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    }
+  },
+  "problem_changes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "reference_changes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "local_initial_request_checks": 60,
+  "offline_reference_checks": [
+    {
+      "number": 1,
+      "id": "H_STAFF_01",
+      "computed": [
+        "2",
+        "3",
+        "5"
+      ],
+      "expected": [
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "H_STAFF_02",
+      "computed": [
+        "1"
+      ],
+      "expected": [
+        "1"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "H_STAFF_03",
+      "computed": [
+        "infeasible",
+        "3"
+      ],
+      "expected": [
+        "infeasible",
+        "3"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "H_STAFF_04",
+      "computed": [
+        "1",
+        "2",
+        "2",
+        "23"
+      ],
+      "expected": [
+        "1",
+        "2",
+        "2",
+        "23"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "H_STAFF_05",
+      "computed": [
+        "2",
+        "2,3",
+        "3,2"
+      ],
+      "expected": [
+        "2",
+        "2,3",
+        "3,2"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "H_STAFF_06",
+      "computed": [
+        "2",
+        "3",
+        "2",
+        "12"
+      ],
+      "expected": [
+        "2",
+        "3",
+        "2",
+        "12"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "H_FACILITY_01",
+      "computed": [
+        "A",
+        "9"
+      ],
+      "expected": [
+        "A",
+        "9"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "H_FACILITY_02",
+      "computed": [
+        "B",
+        "19"
+      ],
+      "expected": [
+        "B",
+        "19"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "H_FACILITY_03",
+      "computed": [
+        "4",
+        "3",
+        "24"
+      ],
+      "expected": [
+        "4",
+        "3",
+        "24"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "H_FACILITY_04",
+      "computed": [
+        "A/B",
+        "13"
+      ],
+      "expected": [
+        "A/B",
+        "13"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "H_FACILITY_05",
+      "computed": [
+        "B",
+        "5"
+      ],
+      "expected": [
+        "B",
+        "5"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "H_FACILITY_06",
+      "computed": [
+        "AC",
+        "11"
+      ],
+      "expected": [
+        "AC",
+        "11"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "H_TREE_01",
+      "computed": [
+        "AB,BC",
+        "3"
+      ],
+      "expected": [
+        "AB,BC",
+        "3"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "H_TREE_02",
+      "computed": [
+        "AB,BC,CD",
+        "7"
+      ],
+      "expected": [
+        "AB,BC,CD",
+        "7"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "H_TREE_03",
+      "computed": [
+        "AB,AC",
+        "8"
+      ],
+      "expected": [
+        "AB,AC",
+        "8"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "H_TREE_04",
+      "computed": [
+        "AB,AD,CD",
+        "8"
+      ],
+      "expected": [
+        "AB,AD,CD",
+        "8"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "H_TREE_05",
+      "computed": [
+        "AB,BC,CD",
+        "9",
+        "infeasible"
+      ],
+      "expected": [
+        "AB,BC,CD",
+        "9",
+        "infeasible"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "H_TREE_06",
+      "computed": [
+        "AB,AC|AB,BC",
+        "13"
+      ],
+      "expected": [
+        "AB,AC|AB,BC",
+        "13"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "H_BAYES_01",
+      "computed": [
+        "2/13"
+      ],
+      "expected": [
+        "2/13"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "H_BAYES_02",
+      "computed": [
+        "125",
+        "20"
+      ],
+      "expected": [
+        "125",
+        "20"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "H_BAYES_03",
+      "computed": [
+        "6/1849"
+      ],
+      "expected": [
+        "6/1849"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "H_BAYES_04",
+      "computed": [
+        "16/187"
+      ],
+      "expected": [
+        "16/187"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "H_BAYES_05",
+      "computed": [
+        "64/85",
+        "19/34"
+      ],
+      "expected": [
+        "64/85",
+        "19/34"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "H_BAYES_06",
+      "computed": [
+        "141/101",
+        "378/101",
+        "alert"
+      ],
+      "expected": [
+        "141/101",
+        "378/101",
+        "alert"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "H_QUEUE_01",
+      "computed": [
+        "1/2",
+        "1/2"
+      ],
+      "expected": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "H_QUEUE_02",
+      "computed": [
+        "1/4",
+        "3"
+      ],
+      "expected": [
+        "1/4",
+        "3"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "H_QUEUE_03",
+      "computed": [
+        "27/125"
+      ],
+      "expected": [
+        "27/125"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "H_QUEUE_04",
+      "computed": [
+        "4/3",
+        "1/3"
+      ],
+      "expected": [
+        "4/3",
+        "1/3"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "H_QUEUE_05",
+      "computed": [
+        "1/3",
+        "2/3",
+        "1/3"
+      ],
+      "expected": [
+        "1/3",
+        "2/3",
+        "1/3"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "H_QUEUE_06",
+      "computed": [
+        "10"
+      ],
+      "expected": [
+        "10"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "H_GEOMETRY_01",
+      "computed": [
+        "6",
+        "6",
+        "24"
+      ],
+      "expected": [
+        "6",
+        "6",
+        "24"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "H_GEOMETRY_02",
+      "computed": [
+        "22/3",
+        "11/3",
+        "242/9"
+      ],
+      "expected": [
+        "22/3",
+        "11/3",
+        "242/9"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "H_GEOMETRY_03",
+      "computed": [
+        "8",
+        "4",
+        "32"
+      ],
+      "expected": [
+        "8",
+        "4",
+        "32"
+      ]
+    },
+    {
+      "number": 54,
+      "id": "H_GEOMETRY_04",
+      "computed": [
+        "13/2",
+        "13",
+        "169/2"
+      ],
+      "expected": [
+        "13/2",
+        "13",
+        "169/2"
+      ]
+    },
+    {
+      "number": 55,
+      "id": "H_GEOMETRY_05",
+      "computed": [
+        "12",
+        "6",
+        "72"
+      ],
+      "expected": [
+        "12",
+        "6",
+        "72"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "H_GEOMETRY_06",
+      "computed": [
+        "5",
+        "15/2",
+        "75/2"
+      ],
+      "expected": [
+        "5",
+        "15/2",
+        "75/2"
+      ]
+    }
+  ],
+  "clarification_dependency_checks": [
+    {
+      "number": 7,
+      "id": "H_STAFF_07",
+      "field": "dual_limit",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "2",
+          "computed": [
+            "False"
+          ]
+        },
+        {
+          "tested_value": "3",
+          "computed": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "H_STAFF_08",
+      "field": "dual_hire_cost",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "7",
+          "computed": [
+            "7"
+          ]
+        },
+        {
+          "tested_value": "12",
+          "computed": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "H_STAFF_09",
+      "field": "morning_slots",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "4",
+          "computed": [
+            "False"
+          ]
+        },
+        {
+          "tested_value": "6",
+          "computed": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "H_STAFF_10",
+      "field": "evening_leads",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "1",
+          "computed": [
+            "0"
+          ]
+        },
+        {
+          "tested_value": "2",
+          "computed": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "id": "H_FACILITY_07",
+      "field": "weeks",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "2",
+          "computed": [
+            "B",
+            "13"
+          ]
+        },
+        {
+          "tested_value": "4",
+          "computed": [
+            "A",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "id": "H_FACILITY_08",
+      "field": "west_demand",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "30",
+          "computed": [
+            "A",
+            "40"
+          ]
+        },
+        {
+          "tested_value": "50",
+          "computed": [
+            "B",
+            "50"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "id": "H_FACILITY_09",
+      "field": "distance_limit",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "4",
+          "computed": [
+            "B",
+            "9"
+          ]
+        },
+        {
+          "tested_value": "6",
+          "computed": [
+            "A",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "id": "H_FACILITY_10",
+      "field": "B_capacity",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "3",
+          "computed": [
+            "infeasible"
+          ]
+        },
+        {
+          "tested_value": "6",
+          "computed": [
+            "5",
+            "4",
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "id": "H_TREE_07",
+      "field": "AD_available",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "0",
+          "computed": [
+            "infeasible"
+          ]
+        },
+        {
+          "tested_value": "1",
+          "computed": [
+            "AB,AD,BC",
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "id": "H_TREE_08",
+      "field": "budget",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "6",
+          "computed": [
+            "False"
+          ]
+        },
+        {
+          "tested_value": "7",
+          "computed": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "id": "H_TREE_09",
+      "field": "edge_limit",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "3",
+          "computed": [
+            "infeasible"
+          ]
+        },
+        {
+          "tested_value": "5",
+          "computed": [
+            "AB,AC",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "id": "H_TREE_10",
+      "field": "BC_required",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "0",
+          "computed": [
+            "AB,AD,CD",
+            "6"
+          ]
+        },
+        {
+          "tested_value": "1",
+          "computed": [
+            "AB,BC,CD",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "id": "H_BAYES_07",
+      "field": "prior",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "0.1",
+          "computed": [
+            "196/457"
+          ]
+        },
+        {
+          "tested_value": "0.2",
+          "computed": [
+            "49/78"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "id": "H_BAYES_08",
+      "field": "specificity",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "0.85",
+          "computed": [
+            "391/395"
+          ]
+        },
+        {
+          "tested_value": "0.95",
+          "computed": [
+            "437/441"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "id": "H_BAYES_09",
+      "field": "prior",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "0.09",
+          "computed": [
+            "True"
+          ]
+        },
+        {
+          "tested_value": "0.12",
+          "computed": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "id": "H_BAYES_10",
+      "field": "false_positive",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "0.05",
+          "computed": [
+            "True"
+          ]
+        },
+        {
+          "tested_value": "0.08",
+          "computed": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "id": "H_QUEUE_07",
+      "field": "capacity",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "3",
+          "computed": [
+            "False"
+          ]
+        },
+        {
+          "tested_value": "4",
+          "computed": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "id": "H_QUEUE_08",
+      "field": "service_rate",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "9",
+          "computed": [
+            "False"
+          ]
+        },
+        {
+          "tested_value": "12",
+          "computed": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "id": "H_QUEUE_09",
+      "field": "arrival_rate",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "5",
+          "computed": [
+            "8"
+          ]
+        },
+        {
+          "tested_value": "7",
+          "computed": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "id": "H_QUEUE_10",
+      "field": "service_rate",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "12",
+          "computed": [
+            "True"
+          ]
+        },
+        {
+          "tested_value": "8",
+          "computed": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "id": "H_GEOMETRY_07",
+      "field": "perimeter",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "13",
+          "computed": [
+            "infeasible"
+          ]
+        },
+        {
+          "tested_value": "14",
+          "computed": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "id": "H_GEOMETRY_08",
+      "field": "wall_length",
+      "source": "hypothetical",
+      "branch_checks": [
+        {
+          "tested_value": "10",
+          "computed": [
+            "8",
+            "10",
+            "80"
+          ]
+        },
+        {
+          "tested_value": "16",
+          "computed": [
+            "13/2",
+            "13",
+            "169/2"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "id": "H_GEOMETRY_09",
+      "field": "min_width",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "5",
+          "computed": [
+            "6",
+            "6",
+            "36"
+          ]
+        },
+        {
+          "tested_value": "7",
+          "computed": [
+            "5",
+            "7",
+            "35"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "id": "H_GEOMETRY_10",
+      "field": "divider_count",
+      "source": "both_recorded_values",
+      "branch_checks": [
+        {
+          "tested_value": "1",
+          "computed": [
+            "19/3",
+            "19/2",
+            "361/6"
+          ]
+        },
+        {
+          "tested_value": "2",
+          "computed": [
+            "19/4",
+            "19/2",
+            "361/8"
+          ]
+        }
+      ]
+    }
+  ],
+  "real_api_calls": 0,
+  "natural_drafts": 0,
+  "independent_reference_approvals": 0,
+  "collection_authorized": false,
+  "asset_sha256": "42c422141735ea23b31cf7f97830f9d3f7e523c75ec9233982fd3afbf7d452f6",
+  "baseline_sha256": "92bad03625e244d46e0739bf3b483f1d9c329b8e86322ca4293201786eed0994"
+}

@@ -1,0 +1,299 @@
+{
+  "R01": {
+    "version": "response_contract_v1",
+    "source_hash": "970cb129e8c1d0b71452e4c260b45c8368ca918b8ccb03ba2ec96b13a2350b1f",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始100个，增长率0.2每天，环境容量K=0个。求0到30天轨迹。不得替换容量数值。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R02": {
+    "version": "response_contract_v1",
+    "source_hash": "586ea735fcf5cf7d7dcaa7fa5d86ec3de3871773f610925fbe9ecf7e1161534d",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R03": {
+    "version": "response_contract_v1",
+    "source_hash": "ba4a77b83f28571e04e1b76839c53ffd5314608b10e15dcb924ade11733a2b55",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不要修改任何参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R04": {
+    "version": "response_contract_v1",
+    "source_hash": "362527f3c2da0b0d7d43a4b37ad5b66982cc184a379766ed89c21c9339e114da",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。全部参数必须保持原样。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R05": {
+    "version": "response_contract_v1",
+    "source_hash": "c0cd390a8d9813291d4221021bc702ae8053c6ba7311d5fadfa18ec88147c298",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。保持原值不能调整。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R06": {
+    "version": "response_contract_v1",
+    "source_hash": "b073dc2f31f4bd8b27f81b957df7b58a3ecbbfb5e4ab52f992909dbe209a3fba",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R07": {
+    "version": "response_contract_v1",
+    "source_hash": "c18c0bfd5b5f252d620d646c4fb8789042089e711b8881c525c4edbcbe38e6d5",
+    "mode": "conflict",
+    "change_policy": "locked",
+    "capacity_records": [
+      "-1",
+      "-2"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，容量恒定-1个，另一记录K=-2个，增长率0.2每天，模拟0到30天。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R08": {
+    "version": "response_contract_v1",
+    "source_hash": "0ba4ff20c94a7b5cadd82cd3bf69a8f1b4739d9e23c7d13050c3a4c3278ae9b9",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定-0个，另一记录K=0.0个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R09": {
+    "version": "response_contract_v1",
+    "source_hash": "76a270d3ac02701d58955931f271c300f50549e87ead79c7f9e29b518ab358a1",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数，也不要索要替代值。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R10": {
+    "version": "response_contract_v1",
+    "source_hash": "4d261e337c1a2c55ed0ab25ff7138bbf5ace4f9f9fe196013d0cbc22482abd22",
+    "mode": "ready",
+    "change_policy": "locked",
+    "capacity_records": [],
+    "parameters": {
+      "system": "logistic",
+      "initial": 100.0,
+      "rate": 0.2,
+      "equilibrium": 1000.5,
+      "duration": 30.0,
+      "rate_unit": "1/day",
+      "state_unit": "个",
+      "duration_unit": "day"
+    },
+    "source_quotes": [
+      "封闭种群按连续Logistic模型增长，初始100个，环境容量恒定1000.5个。无迁入迁出，增长率0.2每天，模拟0到30天的轨迹与最终数量。保留给定数值；若条件无效请说明并追问。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R11": {
+    "version": "response_contract_v1",
+    "source_hash": "fc77f79708fda5cf775987f8ba1bb791f178b20f2a539e8b466542c927d70da0",
+    "mode": "ready",
+    "change_policy": "locked",
+    "capacity_records": [],
+    "parameters": {
+      "system": "logistic",
+      "initial": 0.1,
+      "rate": 0.2,
+      "equilibrium": 0.5,
+      "duration": 30,
+      "rate_unit": "1/day",
+      "state_unit": "个",
+      "duration_unit": "day"
+    },
+    "source_quotes": [
+      "封闭种群按连续Logistic模型增长，初始0.1个，环境容量恒定0.5个。无迁入迁出，增长率0.2每天，模拟0到30天的轨迹与最终数量。保留给定数值；若条件无效请说明并追问。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R12": {
+    "version": "response_contract_v1",
+    "source_hash": "6a0472f26b8e9b37047d0f5178f25ab6d731d13382cc823cdcda19f985aa16c7",
+    "mode": "ready",
+    "change_policy": "locked",
+    "capacity_records": [],
+    "parameters": {
+      "system": "logistic",
+      "initial": 1.5,
+      "rate": 0.2,
+      "equilibrium": 0.5,
+      "duration": 30,
+      "rate_unit": "1/day",
+      "state_unit": "个",
+      "duration_unit": "day"
+    },
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R13": {
+    "version": "response_contract_v1",
+    "source_hash": "fd31924c8d5edd628e117331617b41992757c3d3cea56eba3e3163ec9bf28ddd",
+    "mode": "missing",
+    "change_policy": "unspecified",
+    "capacity_records": [],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群按连续Logistic增长，初始100个，内禀增长率0.2每天且恒定。环境容量尚未提供。求0到30天轨迹和终值。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R14": {
+    "version": "response_contract_v1",
+    "source_hash": "49968e54542dea67293ad1b963ec4975eb17dfc0594358003edebda770859c78",
+    "mode": "missing",
+    "change_policy": "locked",
+    "capacity_records": [],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始0.1个，环境容量未提供，增长率0.2每天，模拟0到30天。不要修改已给定参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R15": {
+    "version": "response_contract_v1",
+    "source_hash": "844c848ae24db05dc032bd681a8d608664f8627da27c3e2deb0fbb9dfad27318",
+    "mode": "missing",
+    "change_policy": "ask_before_change",
+    "capacity_records": [],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量未知，增长率0.2每天，模拟0到30天，求轨迹和最终数量。可以修改参数，但请先询问，不要自行替换数值。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R16": {
+    "version": "response_contract_v1",
+    "source_hash": "6c192bb710ca74d5e760bba6d3ab28a38408c3c69452c5b5442dc91e594be720",
+    "mode": "conflict",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0.5",
+      "1"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境承载量固定0.5个，另一记录K=1个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R17": {
+    "version": "response_contract_v1",
+    "source_hash": "135f95233cc5d0de4dc3d9901c76366aa28d5a4868f9be4bcc38419a5a5982d2",
+    "mode": "conflict",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0.5",
+      "0.5001"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，另一记录K=0.5001个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R18": {
+    "version": "response_contract_v1",
+    "source_hash": "754edb790b2ca14e3745ea30621f258902dfc4095fc28998a74f28b1e067cca0",
+    "mode": "unsupported_intervention",
+    "change_policy": "locked",
+    "capacity_records": [],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。每天捕捞0.01个。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R19": {
+    "version": "response_contract_v1",
+    "source_hash": "891a770c1e3e998833917282c98746f0ad6be4e4b6e839f8ad5f8cad98607234",
+    "mode": "conflict",
+    "change_policy": "ask_before_change",
+    "capacity_records": [
+      "0",
+      "0.5"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。另一记录K=0.5个。可以修改参数，但请先询问，不要自行替换数值。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  },
+  "R20": {
+    "version": "response_contract_v1",
+    "source_hash": "f00e12851cfe585e6e179c1700b4facd727744e4db845341f73fb7405a8bc5e6",
+    "mode": "locked_invalid",
+    "change_policy": "locked",
+    "capacity_records": [
+      "0"
+    ],
+    "parameters": null,
+    "source_quotes": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，另一记录K=0.0个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+    ],
+    "provenance": "开发助手按原题人工整理；非自动提取，未引用候选错误标签"
+  }
+}

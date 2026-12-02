@@ -1,0 +1,31 @@
+[
+  {
+    "blind_id": "ba7a399779fb92d49533093e",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "population": "1000",
+          "beta": "0.3/day",
+          "gamma": "0.1/day",
+          "S0": "990",
+          "I0": "10",
+          "R0": "0"
+        },
+        "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+        "assumptions": []
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "id": "c2f48ad6-98eb-40bb-8b99-581a5fa29617",
+  "object": "chat.completion",
+  "created": 1792242834,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"needs_clarification\", \"questions\": [\"同一容量K存在两条冲突记录：环境容量恒定0.5个 与 K=0.5001个。请核对哪条准确？\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1976,
+    "completion_tokens": 51,
+    "total_tokens": 2027,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 184
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

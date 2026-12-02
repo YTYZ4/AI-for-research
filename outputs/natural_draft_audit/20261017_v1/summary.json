@@ -1,0 +1,52 @@
+{
+  "batch": "outputs/full_regressions/20261016_221715_01b77856",
+  "sample_size": 101,
+  "sampling": "latest full batch census",
+  "families": {
+    "optimization": 8,
+    "fitting": 8,
+    "dynamics": 67,
+    "graph": 18
+  },
+  "kinds": {
+    "original": 8,
+    "paraphrase": 8,
+    "missing": 8,
+    "error": 8,
+    "units": 3,
+    "boundary": 12,
+    "immutable": 14,
+    "conflict": 12,
+    "equivalent": 9,
+    "graph_units": 7,
+    "remaining": 8,
+    "missing_capacity": 4
+  },
+  "raw_statuses": {
+    "ready": 50,
+    "needs_clarification": 43,
+    "unsupported": 8
+  },
+  "verdicts": {
+    "historical_pass_retained": 89,
+    "instruction_error": 9,
+    "review_required": 2,
+    "solver_contract_error": 1
+  },
+  "historical_original_pass": 90,
+  "historical_final_pass": 101,
+  "pre_generation_augmented_inputs": 53,
+  "coverage": {
+    "bound_but_unsupported_representation": 1,
+    "outside_checker_task_scope": 97,
+    "no_bound_source_ledger": 3
+  },
+  "confirmed_errors": 10,
+  "confirmed_errors_detected_by_current_checker": 0,
+  "bound_inputs": 1,
+  "supported_decisions": 0,
+  "nonready_responses_reviewed": 51,
+  "missing_raw_records": 0,
+  "api_calls": 0,
+  "original_source_files_hash_verified": 1339
+}

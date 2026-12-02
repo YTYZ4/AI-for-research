@@ -1,0 +1,22 @@
+{
+  "frozen_files": 426,
+  "freeze_verified": true,
+  "manifest_count": 41,
+  "catalog_count": 20,
+  "catalog_splits": {
+    "开发": 8,
+    "保留测试候选": 1,
+    "保留测试": 11
+  },
+  "verified_eligible_candidates": 0,
+  "selected_errors": 0,
+  "selected_controls": 0,
+  "api_calls": 0,
+  "ready_for_324": false,
+  "blockers": [
+    "无已验证的未参与开发的新问题族自然首响应，9错误/9对照均未就绪",
+    "冻结v2语义诊断及裁判不覆盖新问题族，不能用Logistic条件表强行评分",
+    "尚无两名独立审阅者的盲审标签与裁决",
+    "尚无通过完整离线模拟的324次调用器及最终数据快照"
+  ]
+}

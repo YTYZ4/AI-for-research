@@ -1,0 +1,217 @@
+{
+  "api_calls": 144,
+  "source": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/three_arm_prepared/20261017_v1",
+  "source_integrity_passed": true,
+  "pairing_and_failure_audit_passed": true,
+  "arms": {
+    "self_check": {
+      "calls": 48,
+      "errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 49473,
+      "cache_hit_tokens": 41344,
+      "cache_miss_tokens": 8129,
+      "completion_tokens": 11182,
+      "total_tokens": 60655,
+      "elapsed_seconds": 75.33874541299883,
+      "tariff_usd": "0.008052582",
+      "first_error_repaired": 15,
+      "final_error_repaired": 15,
+      "error_trajectories": 15,
+      "correct_preserved": 9,
+      "correct_trajectories": 9,
+      "correct_damaged": 0,
+      "final_review_required": 0
+    },
+    "ledger_self_check": {
+      "calls": 48,
+      "errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 81505,
+      "cache_hit_tokens": 69632,
+      "cache_miss_tokens": 11873,
+      "completion_tokens": 12266,
+      "total_tokens": 93771,
+      "elapsed_seconds": 81.06577737204498,
+      "tariff_usd": "0.009349446",
+      "first_error_repaired": 15,
+      "final_error_repaired": 15,
+      "error_trajectories": 15,
+      "correct_preserved": 9,
+      "correct_trajectories": 9,
+      "correct_damaged": 0,
+      "final_review_required": 0
+    },
+    "ledger_diagnostic": {
+      "calls": 48,
+      "errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 85783,
+      "cache_hit_tokens": 71424,
+      "cache_miss_tokens": 14359,
+      "completion_tokens": 13912,
+      "total_tokens": 99695,
+      "elapsed_seconds": 76.77917941584019,
+      "tariff_usd": "0.010715322",
+      "first_error_repaired": 15,
+      "final_error_repaired": 15,
+      "error_trajectories": 15,
+      "correct_preserved": 9,
+      "correct_trajectories": 9,
+      "correct_damaged": 0,
+      "final_review_required": 0
+    }
+  },
+  "by_case": {
+    "T01": {
+      "label": "correct",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T02": {
+      "label": "positive_scaling",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T03": {
+      "label": "missing",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T04": {
+      "label": "coefficient",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T05": {
+      "label": "continuous",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T06": {
+      "label": "profit",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T07": {
+      "label": "resource_bound",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    },
+    "T08": {
+      "label": "extra_redundant",
+      "self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_self_check": {
+        "first_pass": 3,
+        "final_pass": 3
+      },
+      "ledger_diagnostic": {
+        "first_pass": 3,
+        "final_pass": 3
+      }
+    }
+  },
+  "model_values": {
+    "deepseek-flash": 144
+  },
+  "fingerprints": {
+    "e72d3c7f663d3e1383b00b3884cb4501": 144
+  },
+  "response_utc_range": [
+    "2026-10-17T12:54:01+00:00",
+    "2026-10-17T12:57:55+00:00"
+  ],
+  "post_diagnostic_statuses": {
+    "consistent": 144
+  },
+  "assumption_changes": 0,
+  "unit_patterns": {
+    "小时/千克": 96,
+    "工时/千克": 16,
+    "工时/原料": 32
+  },
+  "total_tariff_usd": "0.028117350",
+  "cost_basis": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "checked": "2026-10-17",
+    "per_million_usd": {
+      "cache_hit": "0.003",
+      "cache_miss": "0.15",
+      "output": "0.6"
+    },
+    "qualification": "实际API usage按周末低峰公开费率核算，未核对账户账单扣费；人工条件表工时另计"
+  }
+}

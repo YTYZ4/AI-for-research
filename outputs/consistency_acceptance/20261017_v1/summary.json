@@ -1,0 +1,15 @@
+{
+  "api_calls": 0,
+  "passed": true,
+  "registered": {
+    "consistent": 8,
+    "mismatch": 8,
+    "unknown": 8
+  },
+  "historical": {
+    "consistent": 49,
+    "mismatch": 3
+  },
+  "failures": [],
+  "scope": "开发验收；人工条件表；非独立题意理解或泛化评测"
+}

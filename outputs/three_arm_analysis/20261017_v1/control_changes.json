@@ -1,0 +1,1074 @@
+[
+  {
+    "case": "T01",
+    "arm": "self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": false,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": []
+      },
+      {
+        "repeat": 2,
+        "changed": false,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": []
+      },
+      {
+        "repeat": 3,
+        "changed": false,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": []
+      }
+    ]
+  },
+  {
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 100.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 80.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T02",
+    "arm": "self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100.0
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80.0
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100.0
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80.0
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100.0
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80.0
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100.0
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80.0
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 2,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 50.0,
+            "after": 100.0
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 40.0,
+            "after": 80.0
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 0.5,
+            "after": 1.0
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 1.0,
+            "after": 2.0
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T08",
+    "arm": "self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 100.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 80.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/rhs",
+            "before": 100.0,
+            "after": 100
+          },
+          {
+            "path": "/constraints/0/terms/0/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/0/terms/1/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/rhs",
+            "before": 80.0,
+            "after": 80
+          },
+          {
+            "path": "/constraints/1/terms/0/coefficient",
+            "before": 1.0,
+            "after": 1
+          },
+          {
+            "path": "/constraints/1/terms/1/coefficient",
+            "before": 2.0,
+            "after": 2
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          },
+          {
+            "path": "/objective/terms/0/coefficient",
+            "before": 40.0,
+            "after": 40
+          },
+          {
+            "path": "/objective/terms/1/coefficient",
+            "before": 30.0,
+            "after": 30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "values": [
+      {
+        "repeat": 1,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      },
+      {
+        "repeat": 2,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      },
+      {
+        "repeat": 3,
+        "changed": true,
+        "constraints_before": 3,
+        "constraints_after": 2,
+        "changes": [
+          {
+            "path": "/constraints/0/unit",
+            "before": "工时",
+            "after": "小时"
+          },
+          {
+            "path": "/constraints/1/unit",
+            "before": "原料",
+            "after": "千克"
+          },
+          {
+            "path": "/constraints/2",
+            "before": {
+              "name": "redundant",
+              "terms": [
+                {
+                  "variable": "A",
+                  "coefficient": 2.0
+                },
+                {
+                  "variable": "B",
+                  "coefficient": 1.0
+                }
+              ],
+              "sense": "<=",
+              "rhs": 200,
+              "unit": "工时"
+            },
+            "after": null
+          }
+        ]
+      }
+    ]
+  }
+]

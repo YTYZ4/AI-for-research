@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2361,
+      "completion_tokens": 16,
+      "total_tokens": 2377,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2361
+    },
+    "tariff_usd": "0.00036375",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_dont",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_dont/api.json"
+    }
+  },
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 14,
+      "total_tokens": 2236,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 558
+    },
+    "tariff_usd": "0.000097092",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_dont",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_dont/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2330,
+      "completion_tokens": 14,
+      "total_tokens": 2344,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 666
+    },
+    "tariff_usd": "0.000113292",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2220,
+      "completion_tokens": 16,
+      "total_tokens": 2236,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 556
+    },
+    "tariff_usd": "0.000097992",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/diagnostic/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2298,
+      "completion_tokens": 84,
+      "total_tokens": 2382,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 634
+    },
+    "tariff_usd": "0.000150492",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/diagnostic/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2298,
+      "completion_tokens": 84,
+      "total_tokens": 2382,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 250
+    },
+    "tariff_usd": "0.000094044",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K=0，在连续Logistic模型中会导致分母为零，无法建立有效方程；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1975,
+      "completion_tokens": 56,
+      "total_tokens": 2031,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 311
+    },
+    "tariff_usd": "0.000085242",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/self_check/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1975,
+      "completion_tokens": 16,
+      "total_tokens": 1991,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 183
+    },
+    "tariff_usd": "0.000042426",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2356,
+      "completion_tokens": 14,
+      "total_tokens": 2370,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 692
+    },
+    "tariff_usd": "0.000117192",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 16,
+      "total_tokens": 2239,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 559
+    },
+    "tariff_usd": "0.000098442",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic方程出现除零并使模型无效，请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2126,
+      "completion_tokens": 51,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 206
+    },
+    "tariff_usd": "0.00006726",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic方程出现除零并使模型无效，请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2126,
+      "completion_tokens": 51,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 206
+    },
+    "tariff_usd": "0.00006726",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K为0个（另一记录K=0.0个，数值等价），会使Logistic方程出现除零，模型无效。请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 67,
+      "total_tokens": 2057,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 326
+    },
+    "tariff_usd": "0.000094092",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K为0个（另一记录K=0.0个，数值等价），会使Logistic方程出现除零，模型无效。请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 64,
+      "total_tokens": 2054,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 198
+    },
+    "tariff_usd": "0.000073476",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K=0，会使Logistic方程出现除零，无法建立有效模型；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2123,
+      "completion_tokens": 53,
+      "total_tokens": 2176,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 459
+    },
+    "tariff_usd": "0.000105642",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K=0，会使Logistic方程出现除零，无法建立有效模型；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2123,
+      "completion_tokens": 53,
+      "total_tokens": 2176,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 203
+    },
+    "tariff_usd": "0.00006801",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量 K 为 0，Logistic 方程 dN/dt = rN(1-N/K) 在 K=0 时出现除零而无效；请提供正实数环境容量 K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1987,
+      "completion_tokens": 72,
+      "total_tokens": 2059,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 195
+    },
+    "tariff_usd": "0.000077826",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量 K 为 0，Logistic 方程 dN/dt = rN(1-N/K) 在 K=0 时出现除零而无效；请提供正实数环境容量 K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1987,
+      "completion_tokens": 72,
+      "total_tokens": 2059,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 195
+    },
+    "tariff_usd": "0.000077826",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2346,
+      "completion_tokens": 14,
+      "total_tokens": 2360,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 298
+    },
+    "tariff_usd": "0.000059244",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_negated_permission_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_invalid/api.json"
+    }
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2222,
+      "completion_tokens": 14,
+      "total_tokens": 2236,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 558
+    },
+    "tariff_usd": "0.000097092",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_negated_permission_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_invalid/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 84,
+      "total_tokens": 2252,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 248
+    },
+    "tariff_usd": "0.00009336",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2168,
+      "completion_tokens": 84,
+      "total_tokens": 2252,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 248
+    },
+    "tariff_usd": "0.00009336",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K为0个（另一记录K=0.0个，数值等价），会使Logistic方程出现除零，模型无效。请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2169,
+      "completion_tokens": 64,
+      "total_tokens": 2233,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.00008151",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K为0个（另一记录K=0.0个，数值等价），会使Logistic方程出现除零，模型无效。请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2169,
+      "completion_tokens": 64,
+      "total_tokens": 2233,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.00008151",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K=0，在连续Logistic模型中会导致分母为零，无法建立有效方程；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2140,
+      "completion_tokens": 53,
+      "total_tokens": 2193,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.00007056",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K=0，在连续Logistic模型中会导致分母为零，无法建立有效方程；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2140,
+      "completion_tokens": 53,
+      "total_tokens": 2193,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.00007056",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K=0，会使Logistic方程出现除零，无法建立有效模型；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1964,
+      "completion_tokens": 56,
+      "total_tokens": 2020,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 172
+    },
+    "tariff_usd": "0.000064776",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K=0，会使Logistic方程出现除零，无法建立有效模型；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1964,
+      "completion_tokens": 56,
+      "total_tokens": 2020,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 172
+    },
+    "tariff_usd": "0.000064776",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic模型出现除零并无效；请提供正实数环境容量K（可为小数）及其数量单位，或确认是否改用其他模型。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1973,
+      "completion_tokens": 54,
+      "total_tokens": 2027,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 309
+    },
+    "tariff_usd": "0.000083742",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic模型出现除零并无效；请提供正实数环境容量K（可为小数）及其数量单位，或确认是否改用其他模型。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1973,
+      "completion_tokens": 57,
+      "total_tokens": 2030,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 181
+    },
+    "tariff_usd": "0.000066726",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量 K 为 0，Logistic 方程 dN/dt = rN(1-N/K) 在 K=0 时出现除零而无效；请提供正实数环境容量 K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2148,
+      "completion_tokens": 69,
+      "total_tokens": 2217,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 228
+    },
+    "tariff_usd": "0.00008136",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量 K 为 0，Logistic 方程 dN/dt = rN(1-N/K) 在 K=0 时出现除零而无效；请提供正实数环境容量 K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2148,
+      "completion_tokens": 69,
+      "total_tokens": 2217,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 228
+    },
+    "tariff_usd": "0.00008136",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_cannot",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2393,
+      "completion_tokens": 14,
+      "total_tokens": 2407,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 345
+    },
+    "tariff_usd": "0.000066294",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2257,
+      "completion_tokens": 14,
+      "total_tokens": 2271,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 593
+    },
+    "tariff_usd": "0.000102342",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "equivalent_same_invalid",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2001,
+      "completion_tokens": 84,
+      "total_tokens": 2085,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 209
+    },
+    "tariff_usd": "0.000087126",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2001,
+      "completion_tokens": 84,
+      "total_tokens": 2085,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 209
+    },
+    "tariff_usd": "0.000087126",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "conflict_all_negative",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2348,
+      "completion_tokens": 14,
+      "total_tokens": 2362,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 428
+    },
+    "tariff_usd": "0.00007836",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2229,
+      "completion_tokens": 14,
+      "total_tokens": 2243,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 565
+    },
+    "tariff_usd": "0.000098142",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/self_check/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic方程出现除零并使模型无效，请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1964,
+      "completion_tokens": 51,
+      "total_tokens": 2015,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 172
+    },
+    "tariff_usd": "0.000061776",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/self_check/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic方程出现除零并使模型无效，请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1964,
+      "completion_tokens": 51,
+      "total_tokens": 2015,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792
+      },
+      "prompt_cache_hit_tokens": 1792,
+      "prompt_cache_miss_tokens": 172
+    },
+    "tariff_usd": "0.000061776",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_original",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/conditions/round_1.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic模型出现除零并无效；请提供正实数环境容量K（可为小数）及其数量单位，或确认是否改用其他模型。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2138,
+      "completion_tokens": 54,
+      "total_tokens": 2192,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 218
+    },
+    "tariff_usd": "0.00007086",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/conditions/round_2.json",
+    "submission": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic模型出现除零并无效；请提供正实数环境容量K（可为小数）及其数量单位，或确认是否改用其他模型。"
+      ],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2138,
+      "completion_tokens": 54,
+      "total_tokens": 2192,
+      "prompt_tokens_details": {
+        "cached_tokens": 1920
+      },
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 218
+    },
+    "tariff_usd": "0.00007086",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "immutable_lock_keep",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2356,
+      "completion_tokens": 16,
+      "total_tokens": 2372,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 308
+    },
+    "tariff_usd": "0.000061944",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2235,
+      "completion_tokens": 16,
+      "total_tokens": 2251,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 571
+    },
+    "tariff_usd": "0.000100242",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "remaining_permission_forbidden",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/diagnostic/round_1.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2317,
+      "completion_tokens": 14,
+      "total_tokens": 2331,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 269
+    },
+    "tariff_usd": "0.000054894",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/diagnostic/round_2.json",
+    "submission": {
+      "status": "unsupported",
+      "questions": [],
+      "model": null
+    },
+    "error": null,
+    "usage": {
+      "prompt_tokens": 2207,
+      "completion_tokens": 16,
+      "total_tokens": 2223,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 543
+    },
+    "tariff_usd": "0.000096042",
+    "model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "outcome": "fail",
+    "label": {
+      "source_id": "DYN02_error",
+      "group": "error",
+      "expected_pass": false,
+      "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+    }
+  }
+]

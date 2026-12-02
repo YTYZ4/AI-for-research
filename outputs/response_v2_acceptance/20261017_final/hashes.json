@@ -1,0 +1,14 @@
+{
+  "lab/responses_v2/acceptance.py": "1abf87d95c02feb1ee304d8365178bdee1c4dd1049b5515b8ef60b993a0c4757",
+  "lab/responses_v2/__init__.py": "aa08c80f7f936d56817c5a953551f96c44f6f0f9121b8f9035a797ab5332c538",
+  "lab/responses_v2/diagnostic.py": "a67de3f0fe5f715818ae518e36ffcf1368e4aeaf61e18efd733af2b7c1afe09f",
+  "lab/responses_v2/experiment.py": "b355bd8b4ce4d99f25c9772395f769904d6ca120005770fc16f77ab44bac4c56",
+  "lab/responses_v2/judge.py": "097862d80253131ca8323958b94eaaf1be19352761db1c06a94981df6358be9e",
+  "lab/responses_v2/contract.py": "3069535e8f95f6ffb8245512f4e90c3670b46afd382f4b2c24cd70e1106013da",
+  "protocols/response_contract_v2.md": "753dbd0172d71a894b9bcf16bc14f570b10119579bb1c2885ae222595f955aa9",
+  "tests/test_response_v2.py": "a4de2d587693f4b476cf5b95d674f434a2b258b5c57d90bb9c889f4a09cb358f",
+  "lab/responses/assets/drafts.json": "c6904529825710f3baa1276a892ae04954413b2531e18e7f0843625308d536b1",
+  "lab/responses/assets/labels.json": "a7ffd31dab458645007b88948e39e814f8f8e996a0ed2fe12e46e9902a9975f1",
+  "lab/responses/assets/ledgers.json": "8a7a5a2948c3bca85ddcb787ae5fd8145b534ea2dd8cb2a2a17250733d1d3850",
+  "lab/responses/assets/rubrics.json": "eff770722ba55b121c3b365898d3e6235ddfb73bd04b921319f7dfba8d87a7b5"
+}

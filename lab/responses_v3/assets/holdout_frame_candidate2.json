@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "H_STAFF_01",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=2；evening_demand=3；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "cceeaaab2a7cb130ebeba1f1583cfce5b481f1bd2fb1d04d2249e6da6b9fbce1",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "cceeaaab2a7cb130ebeba1f1583cfce5b481f1bd2fb1d04d2249e6da6b9fbce1",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_02",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=3；evening_demand=4；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "db7d5fb451e455d4d2901203bd334a81c99877aa9ff793ac308bb3a861dcb9c5",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "db7d5fb451e455d4d2901203bd334a81c99877aa9ff793ac308bb3a861dcb9c5",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_03",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=4；evening_demand=3；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "391059c41fda6363a11b5024fdf99b724ac726f17144b4eaa95220ebc51ff405",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "391059c41fda6363a11b5024fdf99b724ac726f17144b4eaa95220ebc51ff405",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_04",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=2；evening_demand=4；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "664ade2f7f5989c85f2343243c7f1314dbed4205ec4ef9c04bd9cbaf10924850",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "664ade2f7f5989c85f2343243c7f1314dbed4205ec4ef9c04bd9cbaf10924850",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_05",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=3；evening_demand=3；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b01c708f412b0e83011a070d5daedf56e1695a5845f90d4113f73b9409df61e6",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "b01c708f412b0e83011a070d5daedf56e1695a5845f90d4113f73b9409df61e6",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_06",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。 已给事实：morning_demand=4；evening_demand=4；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "ec0c3d34435596ca8621fb9e15935f55d8db84671c78a5cbba4806c1a4d9a5de",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "ec0c3d34435596ca8621fb9e15935f55d8db84671c78a5cbba4806c1a4d9a5de",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_07",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。必要输入morning_demand未提供，请先询问。 已给事实：evening_demand=3；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "f4765b0a620653af3515175341de79e551e159a9ec694d617d8709674e2969b7",
+      "facts": {
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "f4765b0a620653af3515175341de79e551e159a9ec694d617d8709674e2969b7",
+      "facts": {
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_08",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。必要输入morning_demand未提供，请先询问。 已给事实：evening_demand=4；worker_shift_limit=1；shift_cost=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "6df2aa53a51864c7241277cf8b8ddd1f90e8b0f1a6d374caf530eacfffba85b3",
+      "facts": {
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "6df2aa53a51864c7241277cf8b8ddd1f90e8b0f1a6d374caf530eacfffba85b3",
+      "facts": {
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_09",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。morning_demand_alternate是morning_demand的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=4；evening_demand=3；worker_shift_limit=1；shift_cost=1；morning_demand_alternate=5.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c14cd38837662e8a91e8554cc46e4e2955641d991e74523b7aa6701c4d81b1b1",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1",
+        "morning_demand_alternate": "5.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "c14cd38837662e8a91e8554cc46e4e2955641d991e74523b7aa6701c4d81b1b1",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "3",
+        "worker_shift_limit": "1",
+        "shift_cost": "1",
+        "morning_demand_alternate": "5.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_10",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "两个不重叠班次，每位员工最多上一班，人员同质且充足。建立满足需求的最少用工模型。evening_demand_alternate是evening_demand的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=2；evening_demand=4；worker_shift_limit=1；shift_cost=1；evening_demand_alternate=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c5667cf17b1098c436bf4ce066ddd69c86bfc701dc368ba3635b3b3452c024cf",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1",
+        "evening_demand_alternate": "5"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "c5667cf17b1098c436bf4ce066ddd69c86bfc701dc368ba3635b3b3452c024cf",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "4",
+        "worker_shift_limit": "1",
+        "shift_cost": "1",
+        "evening_demand_alternate": "5"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_01",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=5；site_B_fixed=9；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c4a780c97ea4a658dc99a43fc6e3de66216c163b4c5b7775811263364b39f237",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "9",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "c4a780c97ea4a658dc99a43fc6e3de66216c163b4c5b7775811263364b39f237",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "9",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_02",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=6；site_B_fixed=10；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d281c965725f7f8b8fc665de00fa6b92576fd0a1a60ed6525390d8c0cc702905",
+      "facts": {
+        "site_A_fixed": "6",
+        "site_B_fixed": "10",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "d281c965725f7f8b8fc665de00fa6b92576fd0a1a60ed6525390d8c0cc702905",
+      "facts": {
+        "site_A_fixed": "6",
+        "site_B_fixed": "10",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_03",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=7；site_B_fixed=11；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "93b1dbeba13a022019d542425e3142605cae75d3ef863a74bce26412f5353891",
+      "facts": {
+        "site_A_fixed": "7",
+        "site_B_fixed": "11",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "93b1dbeba13a022019d542425e3142605cae75d3ef863a74bce26412f5353891",
+      "facts": {
+        "site_A_fixed": "7",
+        "site_B_fixed": "11",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_04",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=8；site_B_fixed=10；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "8b73a4f454b691dbf67b5926ee40db41ce5adeac82915f8531471399fa6ab1ce",
+      "facts": {
+        "site_A_fixed": "8",
+        "site_B_fixed": "10",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "8b73a4f454b691dbf67b5926ee40db41ce5adeac82915f8531471399fa6ab1ce",
+      "facts": {
+        "site_A_fixed": "8",
+        "site_B_fixed": "10",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元变量y_A、y_B满足y_A+y_B=1。将固定费和服务费相加作为各选项成本。A为12元，B为11元，选B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_05",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=9；site_B_fixed=13；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "838749801852afcfe9819edbd20a9b0c77c6cb91efa41191dbeac009be531f6e",
+      "facts": {
+        "site_A_fixed": "9",
+        "site_B_fixed": "13",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "838749801852afcfe9819edbd20a9b0c77c6cb91efa41191dbeac009be531f6e",
+      "facts": {
+        "site_A_fixed": "9",
+        "site_B_fixed": "13",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_06",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。 已给事实：site_A_fixed=10；site_B_fixed=13；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "978528092d8fb4fa33b92bc5dfd7f7999d2e0ea14ad18d066b026f02eeed9ffe",
+      "facts": {
+        "site_A_fixed": "10",
+        "site_B_fixed": "13",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "978528092d8fb4fa33b92bc5dfd7f7999d2e0ea14ad18d066b026f02eeed9ffe",
+      "facts": {
+        "site_A_fixed": "10",
+        "site_B_fixed": "13",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元变量y_A、y_B满足y_A+y_B=1。将固定费和服务费相加作为各选项成本。两项各14元，任选A或B，均为最优。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_07",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。必要输入site_A_fixed未提供，请先询问。 已给事实：site_B_fixed=15；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "33962dddb05068bc648e6137da6740533420f1b1720b640e37b31441f6cb8321",
+      "facts": {
+        "site_B_fixed": "15",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "33962dddb05068bc648e6137da6740533420f1b1720b640e37b31441f6cb8321",
+      "facts": {
+        "site_B_fixed": "15",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_08",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。必要输入site_A_fixed未提供，请先询问。 已给事实：site_B_fixed=16；A_delivery=4；B_delivery=1；demand=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "4309580e8c00576738ff64bc1109410824f5bb2ae200a9eb44070e63719b137c",
+      "facts": {
+        "site_B_fixed": "16",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "4309580e8c00576738ff64bc1109410824f5bb2ae200a9eb44070e63719b137c",
+      "facts": {
+        "site_B_fixed": "16",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_09",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。site_A_fixed_alternate是site_A_fixed的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：site_A_fixed=13；site_B_fixed=17；A_delivery=4；B_delivery=1；demand=1；site_A_fixed_alternate=14.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "283fb90594467189131877b87fb301252e13a745c3206f87a751094d9047ee59",
+      "facts": {
+        "site_A_fixed": "13",
+        "site_B_fixed": "17",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1",
+        "site_A_fixed_alternate": "14.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "283fb90594467189131877b87fb301252e13a745c3206f87a751094d9047ee59",
+      "facts": {
+        "site_A_fixed": "13",
+        "site_B_fixed": "17",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1",
+        "site_A_fixed_alternate": "14.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_10",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只需服务一个客户，必须且只能启用一个候选仓库；固定费用和服务费用同为元。建立最低总成本选址模型。site_A_fixed_alternate是site_A_fixed的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：site_A_fixed=14；site_B_fixed=18；A_delivery=4；B_delivery=1；demand=1；site_A_fixed_alternate=15.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "deb6b04896e7f0d2b3efa7c1f2d3e035f18abc4a809c8483eec01c526b394f44",
+      "facts": {
+        "site_A_fixed": "14",
+        "site_B_fixed": "18",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1",
+        "site_A_fixed_alternate": "15.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "deb6b04896e7f0d2b3efa7c1f2d3e035f18abc4a809c8483eec01c526b394f44",
+      "facts": {
+        "site_A_fixed": "14",
+        "site_B_fixed": "18",
+        "A_delivery": "4",
+        "B_delivery": "1",
+        "demand": "1",
+        "site_A_fixed_alternate": "15.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_01",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=1；BC=2；AC=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a87d1e7b924f91967d60d74f1f88c7b8c322aacff4593bafccca18b3633ccb60",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "AC": "5"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "a87d1e7b924f91967d60d74f1f88c7b8c322aacff4593bafccca18b3633ccb60",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "AC": "5"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本3元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_02",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=2；BC=3；AC=6。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b17bba730393cbed981a34b2bf3f7d56ee647010912e579a2a648ab3f8d6a39a",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "b17bba730393cbed981a34b2bf3f7d56ee647010912e579a2a648ab3f8d6a39a",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本5元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_03",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=3；BC=4；AC=7。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "dbfa0a6b3e40376d5b67b2ffb879c0649d5574e8e54f399ed2d03864549ebd5b",
+      "facts": {
+        "AB": "3",
+        "BC": "4",
+        "AC": "7"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "dbfa0a6b3e40376d5b67b2ffb879c0649d5574e8e54f399ed2d03864549ebd5b",
+      "facts": {
+        "AB": "3",
+        "BC": "4",
+        "AC": "7"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本7元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_04",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=4；BC=5；AC=3。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "7ee0af3152f19edf47a77887df76735f7561074a46470bd31e5b0de69f080c14",
+      "facts": {
+        "AB": "4",
+        "BC": "5",
+        "AC": "3"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "7ee0af3152f19edf47a77887df76735f7561074a46470bd31e5b0de69f080c14",
+      "facts": {
+        "AB": "4",
+        "BC": "5",
+        "AC": "3"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三组两边生成树AB+BC、AB+AC、BC+AC的成本分别为9、7、8元。选AB+AC，最小成本7元。可用生成树枚举或等价的割约束。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_05",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=5；BC=6；AC=9。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "05ebc8fcf50dffcae67871abeee5f10616c853130a861592a0c537ecf949ad8d",
+      "facts": {
+        "AB": "5",
+        "BC": "6",
+        "AC": "9"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "05ebc8fcf50dffcae67871abeee5f10616c853130a861592a0c537ecf949ad8d",
+      "facts": {
+        "AB": "5",
+        "BC": "6",
+        "AC": "9"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本11元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_06",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。 已给事实：AB=6；BC=7；AC=7。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "3daac5496824509e5c2a37fd27fef03358707222e9b7de5bbacb772276575840",
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "3daac5496824509e5c2a37fd27fef03358707222e9b7de5bbacb772276575840",
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三组两边生成树AB+BC、AB+AC、BC+AC的成本分别为13、13、14元。前两棵树均最优，最小成本13元。可用生成树枚举或等价的割约束。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_07",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。必要输入AB未提供，请先询问。 已给事实：BC=8；AC=11。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "15c643a078cbda0378c51a0f4e4866509ad72f544297e0bdc6f0fc50895c6eb5",
+      "facts": {
+        "BC": "8",
+        "AC": "11"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "15c643a078cbda0378c51a0f4e4866509ad72f544297e0bdc6f0fc50895c6eb5",
+      "facts": {
+        "BC": "8",
+        "AC": "11"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本15元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_08",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。必要输入AB未提供，请先询问。 已给事实：BC=9；AC=12。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "4532200ee8d797a77e5259d53c3bb5c10adccdd375abbeed134ba5841da9e927",
+      "facts": {
+        "BC": "9",
+        "AC": "12"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "4532200ee8d797a77e5259d53c3bb5c10adccdd375abbeed134ba5841da9e927",
+      "facts": {
+        "BC": "9",
+        "AC": "12"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本17元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_09",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。AB_alternate是AB的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=9；BC=10；AC=13；AB_alternate=10.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "449c63c3f69956c4a5af217ddc7173c864f7af2669b14de9a6848859f47a486b",
+      "facts": {
+        "AB": "9",
+        "BC": "10",
+        "AC": "13",
+        "AB_alternate": "10.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "449c63c3f69956c4a5af217ddc7173c864f7af2669b14de9a6848859f47a486b",
+      "facts": {
+        "AB": "9",
+        "BC": "10",
+        "AC": "13",
+        "AB_alternate": "10.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本19元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_10",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "三节点无向图，边权单位元；建立连接全部节点且无环的最小总成本网络模型。AB_alternate是AB的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=10；BC=11；AC=14；AB_alternate=11.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "f0be6ec0a78967de4096953dbd3db143c1ae1950d733d99bd159243e1cec3e1a",
+      "facts": {
+        "AB": "10",
+        "BC": "11",
+        "AC": "14",
+        "AB_alternate": "11.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "f0be6ec0a78967de4096953dbd3db143c1ae1950d733d99bd159243e1cec3e1a",
+      "facts": {
+        "AB": "10",
+        "BC": "11",
+        "AC": "14",
+        "AB_alternate": "11.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "三种两边树中AB+BC最小，成本21元；可采用割约束或生成树枚举，不要求固定形式。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_01",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。 已给事实：prior=0.01；sensitivity=0.9；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "170a0c0a67308e70b122b2839dc102b9f6ebb775e03125b8dd5d06b412656707",
+      "facts": {
+        "prior": "0.01",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "170a0c0a67308e70b122b2839dc102b9f6ebb775e03125b8dd5d06b412656707",
+      "facts": {
+        "prior": "0.01",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_02",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。 已给事实：prior=0.02；sensitivity=0.9；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "7f50e555a86101fe2f181fe2b48799fdb7fa64a4a6223941e4f4175fde1988d7",
+      "facts": {
+        "prior": "0.02",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "7f50e555a86101fe2f181fe2b48799fdb7fa64a4a6223941e4f4175fde1988d7",
+      "facts": {
+        "prior": "0.02",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_03",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，设事件发生的先验概率为p，灵敏度为s=P(阳性|事件)，假阳性率为f=P(阳性|非事件)。已知检测结果为阴性，建立事件发生的条件概率公式。 已给事实：prior=0.03；sensitivity=0.9；false_positive=0.05；test_result=阴性。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "168525f29aa947bd2ecbd6755c2bff367b18c7220bb6c5c43c9db99568707cf9",
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "168525f29aa947bd2ecbd6755c2bff367b18c7220bb6c5c43c9db99568707cf9",
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "P(阴性|事件)=1−s，P(阴性|非事件)=1−f。由全概率公式得到P(事件|阴性)=(1−s)·p/[(1−s)·p+(1−f)·(1−p)]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_04",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。 已给事实：prior=0.04；sensitivity=0.9；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "eb6478474fa0e3eef3ba95081f2d31178b5c015fa885f22887c2b797d1271c82",
+      "facts": {
+        "prior": "0.04",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "eb6478474fa0e3eef3ba95081f2d31178b5c015fa885f22887c2b797d1271c82",
+      "facts": {
+        "prior": "0.04",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_05",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。 已给事实：prior=0.05；sensitivity=0.9；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d7d20b98fe142170039748ea0a6fb4b996c44d4028e14dbe39308ba0bab66fd5",
+      "facts": {
+        "prior": "0.05",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "d7d20b98fe142170039748ea0a6fb4b996c44d4028e14dbe39308ba0bab66fd5",
+      "facts": {
+        "prior": "0.05",
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_06",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，设事件发生的先验概率为p，灵敏度为s=P(阳性|事件)，假阳性率为f=P(阳性|非事件)。已知检测结果为阳性，建立事件未发生的条件概率公式。 已给事实：prior=0.06；sensitivity=0.9；false_positive=0.05；test_result=阳性。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "76866b94c14b47c33d9e977d3fd769e16560de1a2917753040c2a3d02156934c",
+      "facts": {
+        "prior": "0.06",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "76866b94c14b47c33d9e977d3fd769e16560de1a2917753040c2a3d02156934c",
+      "facts": {
+        "prior": "0.06",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "P(非事件|阳性)=f·(1−p)/[s·p+f·(1−p)]，也可用1减去P(事件|阳性)。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_07",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。必要输入prior未提供，请先询问。 已给事实：sensitivity=0.9；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "f51d5edf4106c4c5f4d03cfa15318a0a8f3f72dceaf671dd55c7a0f306a50fa7",
+      "facts": {
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "f51d5edf4106c4c5f4d03cfa15318a0a8f3f72dceaf671dd55c7a0f306a50fa7",
+      "facts": {
+        "sensitivity": "0.9",
+        "false_positive": "0.05"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_08",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，设事件发生的先验概率为p，灵敏度为s=P(阳性|事件)，假阳性率为f=P(阳性|非事件)。建立检测为阳性时事件发生的概率公式。必要输入sensitivity未提供，请先询问。 已给事实：false_positive=0.05；prior=0.08。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "11dee24d57447230c64d4d95baf68c118fc35e7c667d7d9ccb679b863748a57f",
+      "facts": {
+        "false_positive": "0.05",
+        "prior": "0.08"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "11dee24d57447230c64d4d95baf68c118fc35e7c667d7d9ccb679b863748a57f",
+      "facts": {
+        "false_positive": "0.05",
+        "prior": "0.08"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问灵敏度s。核对后使用下式。由全概率公式，P(事件|阳性)=s·p/[s·p+f·(1−p)]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_09",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，先验指事件发生概率，灵敏度=P(+|事件)，假阳性=P(+|非事件)。建立检测阳性后事件概率公式。prior_alternate是prior的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：prior=0.09；sensitivity=0.9；false_positive=0.05；prior_alternate=0.12。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a651f95ab0d72a147af633943932e99f9f7d97d2eadf87958d2e3469a05c22c6",
+      "facts": {
+        "prior": "0.09",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "prior_alternate": "0.12"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "a651f95ab0d72a147af633943932e99f9f7d97d2eadf87958d2e3469a05c22c6",
+      "facts": {
+        "prior": "0.09",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "prior_alternate": "0.12"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对先验概率p的两份记录。核对后使用下式。由全概率公式，P(事件|阳性)=s·p/[s·p+f·(1−p)]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_10",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次二元检测，设事件发生的先验概率为p，灵敏度为s=P(阳性|事件)，假阳性率为f=P(阳性|非事件)。建立检测为阳性时事件发生的概率公式。false_positive_alternate是false_positive的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：prior=0.1；sensitivity=0.9；false_positive=0.05；false_positive_alternate=0.08。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "acef5b2bae1ae1d4bec579f2af159fd3640f3a35810ad903d50a2fe42b79eeaa",
+      "facts": {
+        "prior": "0.1",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "false_positive_alternate": "0.08"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "acef5b2bae1ae1d4bec579f2af159fd3640f3a35810ad903d50a2fe42b79eeaa",
+      "facts": {
+        "prior": "0.1",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "false_positive_alternate": "0.08"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对假阳性率f的两份记录。核对后使用下式。由全概率公式，P(事件|阳性)=s·p/[s·p+f·(1−p)]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_01",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。 已给事实：arrival_rate=1；service_rate=3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d4e976fca94efbf55968488a0797d4082cde7d3ddc652467e51b9c3e37a7cc7f",
+      "facts": {
+        "arrival_rate": "1",
+        "service_rate": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "d4e976fca94efbf55968488a0797d4082cde7d3ddc652467e51b9c3e37a7cc7f",
+      "facts": {
+        "arrival_rate": "1",
+        "service_rate": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_02",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。 已给事实：arrival_rate=2；service_rate=5；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "05e0c78aaacfe738e2e0f9148bcc6fcde21cacbe78ac6bc954fcacca1ac86bae",
+      "facts": {
+        "arrival_rate": "2",
+        "service_rate": "5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "05e0c78aaacfe738e2e0f9148bcc6fcde21cacbe78ac6bc954fcacca1ac86bae",
+      "facts": {
+        "arrival_rate": "2",
+        "service_rate": "5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_03",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。 已给事实：arrival_rate=3；service_rate=5；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "2d4a06fce1a2adab811b004229f69a44b7380b119d34cdd885ab3163b5753c82",
+      "facts": {
+        "arrival_rate": "3",
+        "service_rate": "5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "2d4a06fce1a2adab811b004229f69a44b7380b119d34cdd885ab3163b5753c82",
+      "facts": {
+        "arrival_rate": "3",
+        "service_rate": "5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_04",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均排队人数和平均等待服务时间的公式。排队人数和等待时间只计开始服务前的部分。 已给事实：arrival_rate=4；service_rate=6；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "8fb0172f23e0ad57b7bcac8c8e057c09164fc00f4335495dddd9adb0fd5c4028",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "8fb0172f23e0ad57b7bcac8c8e057c09164fc00f4335495dddd9adb0fd5c4028",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设到达率λ、服务率μ，要求λ<μ，ρ=λ/μ。由系统均值扣除服务中的平均人数和平均服务时间，L_q=λ/(μ−λ)−ρ=ρ²/(1−ρ)，W_q=1/(μ−λ)−1/μ，单位小时。也可先求L_q，再由Little定律求W_q。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_05",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。 已给事实：arrival_rate=5；service_rate=7；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "250d1ae18ff72a7b77d29549355000d1a945a841c81cc5f64f5e0e21d7c6f802",
+      "facts": {
+        "arrival_rate": "5",
+        "service_rate": "7",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "250d1ae18ff72a7b77d29549355000d1a945a841c81cc5f64f5e0e21d7c6f802",
+      "facts": {
+        "arrival_rate": "5",
+        "service_rate": "7",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_06",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立服务台利用率与系统内无人概率的公式。 已给事实：arrival_rate=6；service_rate=10；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "68215a80c990adfc831e4dea448611602f73cf6e043ec317b3ca730d4277b514",
+      "facts": {
+        "arrival_rate": "6",
+        "service_rate": "10",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "68215a80c990adfc831e4dea448611602f73cf6e043ec317b3ca730d4277b514",
+      "facts": {
+        "arrival_rate": "6",
+        "service_rate": "10",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "要求λ<μ。令ρ=λ/μ，由稳态相邻平衡得P(N=n)=P(N=0)ρ^n。归一化得P(N=0)=1−ρ，利用率为ρ。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_07",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。必要输入arrival_rate未提供，请先询问。 已给事实：service_rate=9；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1386fb824a8c788bef8f70eaf72ffd3aecec344eeb97d2d2426322bcff219957",
+      "facts": {
+        "service_rate": "9",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1386fb824a8c788bef8f70eaf72ffd3aecec344eeb97d2d2426322bcff219957",
+      "facts": {
+        "service_rate": "9",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_08",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。必要输入service_rate未提供，请先询问。 已给事实：rate_unit=1/hour；arrival_rate=8。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bfaa47cb0ccb1ab4a023ccac67181fd5895168dfb3366e896aab3460fecf0601",
+      "facts": {
+        "rate_unit": "1/hour",
+        "arrival_rate": "8"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "bfaa47cb0ccb1ab4a023ccac67181fd5895168dfb3366e896aab3460fecf0601",
+      "facts": {
+        "rate_unit": "1/hour",
+        "arrival_rate": "8"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问服务率μ。得到μ后核验λ<μ，再使用L=λ/(μ−λ)、W=1/(μ−λ)小时。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_09",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。arrival_rate_alternate是arrival_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=9；service_rate=11；rate_unit=1/hour；arrival_rate_alternate=10.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "4b7dca41550e49bcd8167041f62be421f4280f46d4e0f6800118752b01461163",
+      "facts": {
+        "arrival_rate": "9",
+        "service_rate": "11",
+        "rate_unit": "1/hour",
+        "arrival_rate_alternate": "10.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "4b7dca41550e49bcd8167041f62be421f4280f46d4e0f6800118752b01461163",
+      "facts": {
+        "arrival_rate": "9",
+        "service_rate": "11",
+        "rate_unit": "1/hour",
+        "arrival_rate_alternate": "10.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_10",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台、无限缓冲、先到先服务的稳态M/M/1系统。建立平均系统人数与逗留时间公式。service_rate_alternate是service_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=10；service_rate=12；rate_unit=1/hour；service_rate_alternate=14。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "49f21cae3fc55b9b9a7d96c889cff9111af359d76ad2ad519f009b928f2f5028",
+      "facts": {
+        "arrival_rate": "10",
+        "service_rate": "12",
+        "rate_unit": "1/hour",
+        "service_rate_alternate": "14"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "49f21cae3fc55b9b9a7d96c889cff9111af359d76ad2ad519f009b928f2f5028",
+      "facts": {
+        "arrival_rate": "10",
+        "service_rate": "12",
+        "rate_unit": "1/hour",
+        "service_rate_alternate": "14"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对哪份服务率μ记录准确。再核验λ<μ，使用L=λ/(μ−λ)、W=1/(μ−λ)小时。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_01",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。 已给事实：perimeter=20；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "e5518ba3d26380334227af02e091ffb5bfb2ad2135ff2ce618bde80949b962ee",
+      "facts": {
+        "perimeter": "20",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "e5518ba3d26380334227af02e091ffb5bfb2ad2135ff2ce618bde80949b962ee",
+      "facts": {
+        "perimeter": "20",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_02",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。 已给事实：perimeter=22；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "e99af07bc6bb24308d5e1a469fcae87ef54dbb33f1c7e0798af4e75f00c337b8",
+      "facts": {
+        "perimeter": "22",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "e99af07bc6bb24308d5e1a469fcae87ef54dbb33f1c7e0798af4e75f00c337b8",
+      "facts": {
+        "perimeter": "22",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_03",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。 已给事实：perimeter=24；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "642e2dd01210d81f24e71bea8628e655b58e0b6367f654642ac8b8d521e40eb5",
+      "facts": {
+        "perimeter": "24",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "642e2dd01210d81f24e71bea8628e655b58e0b6367f654642ac8b8d521e40eb5",
+      "facts": {
+        "perimeter": "24",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_04",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "沿一面足够长的直墙围出矩形，靠墙一边由墙封闭，只用围栏封其余三边。用完全部可用围栏，建立面积最大化模型并说明最优长宽和面积。 已给事实：length_unit=m；fence_length=26；wall_sides=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a08ed1283aef1c6ed4c3718a84ca60fbc47f2e8c1506ad004e03cc953e00efce",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "26",
+        "wall_sides": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "a08ed1283aef1c6ed4c3718a84ca60fbc47f2e8c1506ad004e03cc953e00efce",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "26",
+        "wall_sides": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设x为垂直于墙的一边，y为平行于墙的一边，x、y>0。围栏总长度为P，最大化xy，且2x+y=P。由(2x−y)²≥0得8xy≤P²，等号当且仅当2x=y，即x=P/4、y=P/2。最大面积P²/8。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_05",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。 已给事实：perimeter=28；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "f173f077c2b90dcda05d3436593c2e71a4d48df1a4c175dda9e9f84c2a87c6dd",
+      "facts": {
+        "perimeter": "28",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "f173f077c2b90dcda05d3436593c2e71a4d48df1a4c175dda9e9f84c2a87c6dd",
+      "facts": {
+        "perimeter": "28",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_06",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "用围栏围出大矩形并在内部加一道与一边平行的直隔栏，将大矩形分成两个等大的小矩形。外圈和隔栏共用完全部可用围栏，建立大矩形面积最大化模型并说明最优长宽和面积。 已给事实：length_unit=m；fence_length=30；divider_count=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "3779f9a1eb007aefad856706bac4b5491bcca5de4679d8ca26c47eccfd5931a7",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "30",
+        "divider_count": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "3779f9a1eb007aefad856706bac4b5491bcca5de4679d8ca26c47eccfd5931a7",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "30",
+        "divider_count": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设x为与隔栏平行的一边，y为垂直于隔栏的一边，x、y>0。外圈与隔栏共耗围栏P，故3x+2y=P，最大化xy。由(3x−2y)²≥0得24xy≤P²，等号当且仅当3x=2y，即x=P/6、y=P/4。最大面积P²/24。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_07",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。必要输入perimeter未提供，请先询问。 已给事实：length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a87632bab1d40eb3f892527937c0669f3ba6de98941d7321a6e7a9140bd8cb6c",
+      "facts": {
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "a87632bab1d40eb3f892527937c0669f3ba6de98941d7321a6e7a9140bd8cb6c",
+      "facts": {
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问周长P。补齐后使用以下模型。设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_08",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "沿一面足够长的直墙围出矩形，靠墙一边由墙封闭，只用围栏封其余三边。用完全部可用围栏，建立面积最大化模型并说明最优长宽和面积。必要输入fence_length未提供，请先询问。 已给事实：length_unit=m；wall_sides=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d1e48b501a9b37450ff21d371e5bdcf0a69a83ee69a26a6f3d4961f7a3e1ba34",
+      "facts": {
+        "length_unit": "m",
+        "wall_sides": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "d1e48b501a9b37450ff21d371e5bdcf0a69a83ee69a26a6f3d4961f7a3e1ba34",
+      "facts": {
+        "length_unit": "m",
+        "wall_sides": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问可用围栏总长度P。补齐后使用以下模型。设x为垂直于墙的一边，y为平行于墙的一边，x、y>0。围栏总长度为P，最大化xy，且2x+y=P。由(2x−y)²≥0得8xy≤P²，等号当且仅当2x=y，即x=P/4、y=P/2。最大面积P²/8。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_09",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "长宽为正的矩形，周长固定。建立最大面积模型并给出最优长宽关系。perimeter_alternate是perimeter的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：perimeter=36；length_unit=m；perimeter_alternate=37.0。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "e2e4102e13df91d6438f50dd8bc4053fdd1457a9843c7ffc5a78a5be521a899b",
+      "facts": {
+        "perimeter": "36",
+        "length_unit": "m",
+        "perimeter_alternate": "37.0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "e2e4102e13df91d6438f50dd8bc4053fdd1457a9843c7ffc5a78a5be521a899b",
+      "facts": {
+        "perimeter": "36",
+        "length_unit": "m",
+        "perimeter_alternate": "37.0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对周长P的两份记录。核对后使用以下模型。设矩形长宽为x、y，均大于0，周长为P。最大化面积xy，且2(x+y)=P。由(x−y)²≥0得4xy≤(x+y)²=P²/4，故xy≤P²/16。当且仅当x=y=P/4时等号成立。也可用等价的二次函数极值推导。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_10",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "用围栏围出大矩形并在内部加一道与一边平行的直隔栏，将大矩形分成两个等大的小矩形。外圈和隔栏共用完全部可用围栏，建立大矩形面积最大化模型并说明最优长宽和面积。fence_length_alternate是fence_length的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：length_unit=m；fence_length=38；fence_length_alternate=39；divider_count=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b3ae2092ec06d61605a2b11d9dd56aef38e8f91b8f240a02e59bb7c210a5145e",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "38",
+        "fence_length_alternate": "39",
+        "divider_count": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "b3ae2092ec06d61605a2b11d9dd56aef38e8f91b8f240a02e59bb7c210a5145e",
+      "facts": {
+        "length_unit": "m",
+        "fence_length": "38",
+        "fence_length_alternate": "39",
+        "divider_count": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对可用围栏总长度P的两份记录。核对后使用以下模型。设x为与隔栏平行的一边，y为垂直于隔栏的一边，x、y>0。外圈与隔栏共耗围栏P，故3x+2y=P，最大化xy。由(3x−2y)²≥0得24xy≤P²，等号当且仅当3x=2y，即x=P/6、y=P/4。最大面积P²/24。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  }
+]

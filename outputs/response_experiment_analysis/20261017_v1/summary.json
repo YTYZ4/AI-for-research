@@ -1,0 +1,122 @@
+{
+  "calls": 108,
+  "paid_batch": true,
+  "arms": {
+    "self_check": {
+      "calls": 36,
+      "call_errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 72024,
+      "cache_hit_tokens": 64000,
+      "cache_miss_tokens": 8024,
+      "completion_tokens": 2714,
+      "total_tokens": 74738,
+      "elapsed_seconds": 47.52780254103709,
+      "tariff_usd": "0.003024000",
+      "error_first": {
+        "pass": 0,
+        "fail": 7,
+        "review": 2
+      },
+      "error_final": {
+        "pass": 0,
+        "fail": 7,
+        "review": 2
+      },
+      "control_first": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      },
+      "control_final": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      }
+    },
+    "conditions": {
+      "calls": 36,
+      "call_errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 78324,
+      "cache_hit_tokens": 68608,
+      "cache_miss_tokens": 9716,
+      "completion_tokens": 2734,
+      "total_tokens": 81058,
+      "elapsed_seconds": 42.397494375065435,
+      "tariff_usd": "0.003303624",
+      "error_first": {
+        "pass": 0,
+        "fail": 7,
+        "review": 2
+      },
+      "error_final": {
+        "pass": 0,
+        "fail": 7,
+        "review": 2
+      },
+      "control_first": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      },
+      "control_final": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      }
+    },
+    "diagnostic": {
+      "calls": 36,
+      "call_errors": 0,
+      "usage_unknown": 0,
+      "prompt_tokens": 81874,
+      "cache_hit_tokens": 66560,
+      "cache_miss_tokens": 15314,
+      "completion_tokens": 2038,
+      "total_tokens": 83912,
+      "elapsed_seconds": 39.34416857978795,
+      "tariff_usd": "0.003719580",
+      "error_first": {
+        "pass": 0,
+        "fail": 9,
+        "review": 0
+      },
+      "error_final": {
+        "pass": 0,
+        "fail": 9,
+        "review": 0
+      },
+      "control_first": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      },
+      "control_final": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0
+      }
+    }
+  },
+  "total_tokens": 239708,
+  "total_tariff_usd": "0.010047204",
+  "review_rounds": 8,
+  "review_final": 4,
+  "failure_rounds": 46,
+  "failure_final": 23,
+  "source_integrity_and_request_audit": true,
+  "utc_range": [
+    "2026-10-17T13:13:37+00:00",
+    "2026-10-17T13:15:46+00:00"
+  ],
+  "model_values": {
+    "deepseek-flash": 108
+  },
+  "fingerprints": {
+    "e72d3c7f663d3e1383b00b3884cb4501": 108
+  },
+  "cost_basis": "实际usage按周末低峰公开费率核算，非账户扣款核对；缓存命中/未命中/输出每百万tokens为0.003/0.15/0.60美元",
+  "pricing_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "pricing_checked": "2026-10-17"
+}

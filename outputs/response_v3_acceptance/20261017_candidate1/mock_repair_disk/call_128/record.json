@@ -1,0 +1,57 @@
+{
+  "id": "DEVELOPMENT_MOCK_06",
+  "arm": "conditions",
+  "repeat": 0,
+  "step": 2,
+  "before": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "assumptions": []
+    }
+  },
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "assumptions": []
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "assumptions": []
+    }
+  },
+  "error": null,
+  "usage": null,
+  "direct_corrections": 0
+}

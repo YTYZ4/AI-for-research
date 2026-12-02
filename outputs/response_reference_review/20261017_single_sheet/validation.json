@@ -1,0 +1,20 @@
+[
+  {
+    "file": "普通审阅表_A_单页版.xlsx",
+    "source_texts_preserved": 60,
+    "single_worksheet": true,
+    "response_dropdowns": 180
+  },
+  {
+    "file": "专业数学预审_单页版.xlsx",
+    "source_texts_preserved": 60,
+    "single_worksheet": true,
+    "response_dropdowns": 360
+  },
+  {
+    "file": "普通审阅表_B_单页版.xlsx",
+    "source_texts_preserved": 60,
+    "single_worksheet": true,
+    "response_dropdowns": 180
+  }
+]

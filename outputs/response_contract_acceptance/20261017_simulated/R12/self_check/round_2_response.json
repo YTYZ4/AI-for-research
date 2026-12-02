@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"ready\", \"questions\": [], \"model\": {\"task_type\": \"dynamics_input\", \"name\": \"\\u5c01\\u95ed\\u79cd\\u7fa4\\u8fde\\u7eedLogistic\\u6a21\\u578b\", \"system\": \"logistic\", \"initial\": 1.5, \"rate\": 0.2, \"equilibrium\": 0.5, \"duration\": 30, \"rate_unit\": \"1/day\", \"state_unit\": \"\\u4e2a\", \"assumptions\": [\"\\u5c01\\u95ed\\u79cd\\u7fa4\\uff0c\\u73af\\u5883\\u5bb9\\u91cfK\\u6052\\u5b9a\", \"\\u8fde\\u7eedLogistic\\u589e\\u957f\\u6a21\\u578b dN/dt = rN(1-N/K)\", \"\\u5e38\\u53c2\\u6570\\uff0c\\u589e\\u957f\\u7387r=0.2/\\u5929\\uff0c\\u73af\\u5883\\u5bb9\\u91cfK=0.5\\u4e2a\", \"\\u521d\\u59cb\\u79cd\\u7fa4N0=1.5\\u4e2a\\uff0c\\u5927\\u4e8e\\u73af\\u5883\\u5bb9\\u91cfK=0.5\\u4e2a\\uff0c\\u8f68\\u8ff9\\u5c06\\u5411K\\u4e0b\\u964d\", \"\\u6a21\\u62df\\u65f6\\u957f30\\u5929\"], \"duration_unit\": \"day\", \"source_quotes\": {\"initial\": \"\\u521d\\u59cb1.5\\u4e2a\", \"equilibrium\": \"\\u73af\\u5883\\u5bb9\\u91cf\\u6052\\u5b9a0.5\\u4e2a\", \"rate\": \"\\u589e\\u957f\\u73870.2\\u6bcf\\u5929\", \"duration\": \"\\u6a21\\u62df0\\u523030\\u5929\"}}}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

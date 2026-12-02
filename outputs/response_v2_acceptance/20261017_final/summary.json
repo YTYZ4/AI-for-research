@@ -1,0 +1,19 @@
+{
+  "acceptance_cases": 55,
+  "acceptance_passed": 55,
+  "failed_cases": [],
+  "historical_responses": 108,
+  "v1_outcomes": {
+    "fail": 46,
+    "pass": 54,
+    "review": 8
+  },
+  "v2_outcomes": {
+    "fail": 54,
+    "pass": 54
+  },
+  "outcome_changes": 8,
+  "source_files_unchanged": 346,
+  "api_calls": 0,
+  "replay_is_new_model_performance": false
+}

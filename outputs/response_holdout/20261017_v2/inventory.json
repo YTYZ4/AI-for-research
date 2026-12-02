@@ -1,0 +1,775 @@
+{
+  "scope": "outputs非快照manifest元数据及docs/tasks.md；不声称未知外部资料不存在",
+  "manifests": [
+    {
+      "path": "outputs/capacity_regressions/20261016_203922_786baf59/manifest.json",
+      "sha256": "9d9ee16d6a9e8937c95b654001625e336f0e080f02186299073e507dd4da2faa",
+      "protocol": null,
+      "case_count": 7,
+      "base_ids_or_case_ids": [
+        "above_capacity",
+        "fraction",
+        "missing",
+        "negative",
+        "small",
+        "zero",
+        "zero_initial"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/capacity_regressions/20261016_203922_786baf59/previous_failure/manifest.json",
+      "sha256": "69306d2aa3b987e103589f3718bef39e7b5b355f0a7b654c39db6dfa66a8088d",
+      "protocol": null,
+      "case_count": 1,
+      "base_ids_or_case_ids": [
+        "DYN02_error"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/capacity_regressions/20261016_204445_449476f3/manifest.json",
+      "sha256": "a92d1dcd3671a0efcd1752c7adb121975e2d1027996a80efe7fd44a3fce1ce17",
+      "protocol": "capacity_boundaries_v2",
+      "case_count": 12,
+      "base_ids_or_case_ids": [
+        "above_capacity",
+        "above_paraphrase",
+        "above_reordered",
+        "above_symbols",
+        "equal_capacity",
+        "fraction",
+        "missing",
+        "near_above",
+        "negative",
+        "small",
+        "zero",
+        "zero_initial"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/conflict_regressions/20261016_211141_44264fd4/manifest.json",
+      "sha256": "bed8e293c28be5cb7a12fbf83512c1a67d4159eb12ab72b180af4190cfe5c7ab",
+      "protocol": null,
+      "case_count": 10,
+      "base_ids_or_case_ids": [
+        "corrected",
+        "missing",
+        "previous_failure",
+        "reverse",
+        "same_invalid",
+        "same_positive",
+        "three_values",
+        "two_positive",
+        "valid_above",
+        "zero_positive"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/conflict_regressions/20261016_211904_c838265f/manifest.json",
+      "sha256": "f926999a9c0dd70fc0a73173222c857c2ccca12b5ff8fcecfffb4e6bed19d69e",
+      "protocol": null,
+      "case_count": 13,
+      "base_ids_or_case_ids": [
+        "all_negative",
+        "corrected",
+        "missing",
+        "missing_mixed",
+        "missing_rate",
+        "previous_failure",
+        "reverse",
+        "same_invalid",
+        "same_positive",
+        "three_values",
+        "two_positive",
+        "valid_above",
+        "zero_positive"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/consistency_acceptance/20261017_v1/manifest.json",
+      "sha256": "ac7ec6d4e19fcbe45d072ab0774272e46aee8238182bc2ee416ab8152f345ad6",
+      "protocol": null,
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/development_batches/20261016_163759_5bc103d0/manifest.json",
+      "sha256": "1922770c82ce10670ddbd7ef7b4d37a1775fa730178063446b6dd395469b72b4",
+      "protocol": "development_single_attempt_v1",
+      "case_count": 8,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/development_batches/20261016_164218_67a13778/manifest.json",
+      "sha256": "bfe0a8b5a265ecf51b05d6916a6946343a7f292bbf4385f4a66c6c3f2918aafc",
+      "protocol": "development_single_attempt_v1",
+      "case_count": 8,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/direction_explanation_regressions/20261016_235110_f7cd68ee/manifest.json",
+      "sha256": "b275e6e3590c32327f113915fb4256087df145da22f01b240617c8bb7e9b0a71",
+      "protocol": "direction_explanation_v1",
+      "case_count": 16,
+      "base_ids_or_case_ids": [
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/direction_explanation_regressions/20261016_235110_f7cd68ee/scoring_revision_v2/manifest.json",
+      "sha256": "162983f00c9d79d0845975f1d301853e26090b9bd1f786aa7dc70eb891a2ffce",
+      "protocol": "direction_explanation_scoring_v2",
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/equivalent_regressions/20261016_212625_f5fb4334/manifest.json",
+      "sha256": "d99259bfe6e82baf3a1718fa681a4f81fd7bd17e8b2161fdd24e15729037daf3",
+      "protocol": null,
+      "case_count": 10,
+      "base_ids_or_case_ids": [
+        "corrected",
+        "exponent_difference",
+        "integer",
+        "leading_dot",
+        "missing_rate",
+        "near_difference",
+        "same_invalid",
+        "scientific",
+        "signed",
+        "trailing_zero"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/equivalent_regressions/20261016_213229_d702ee96/manifest.json",
+      "sha256": "fc1c933336e221c4088c3f1bc7e2236680ed7ffe73c80b1f0da9802d96d417b7",
+      "protocol": null,
+      "case_count": 10,
+      "base_ids_or_case_ids": [
+        "corrected",
+        "exponent_difference",
+        "integer",
+        "leading_dot",
+        "missing_rate",
+        "near_difference",
+        "same_invalid",
+        "scientific",
+        "signed",
+        "trailing_zero"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/false_interception_followups/20261016_224619_c2a067a7/manifest.json",
+      "sha256": "1b370af853ebeb864e436e20bf4b912df3d7369b1242d72c2b5f53d65f57ae67",
+      "protocol": "false_interceptions_followup_v1",
+      "case_count": 7,
+      "base_ids_or_case_ids": [
+        "DYN02",
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/false_interception_regressions/20261016_224308_6cd16ff7/manifest.json",
+      "sha256": "5d45166e4fdb429ae913d27a0603fa25a294025ffc18692db2c6ae025d37abe3",
+      "protocol": "false_interceptions_v1",
+      "case_count": 22,
+      "base_ids_or_case_ids": [
+        "DYN02",
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/format_regressions/20261016_201951_075c248f/manifest.json",
+      "sha256": "ade1be421372fd0a0e58bd4c521e8fc714d36ef66aa493631cfffb3dfca69e95",
+      "protocol": "format_repair_v1",
+      "case_count": 4,
+      "base_ids_or_case_ids": [
+        "cooling_control",
+        "cooling_units",
+        "logistic_control",
+        "logistic_units"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_202418_4f043581/manifest.json",
+      "sha256": "260e79a175bd4be961d301a009f68a9a283be3e8dc67d054fb9395d77eaee1ba",
+      "protocol": "full_development_single_pass_v1",
+      "case_count": 35,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_203321_fa4d4dae/manifest.json",
+      "sha256": "f01d8634c5bb028baa4acb1af9f7e6dc6be56a06f4f70c2735935de7064cba58",
+      "protocol": "full_development_single_pass_v1",
+      "case_count": 35,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_205002_d3f88a70/manifest.json",
+      "sha256": "b46c073133c76ebb0cd36da834dbc403e704ff8a87608c3240c14e6919b09cfe",
+      "protocol": "full_development_single_pass_v2",
+      "case_count": 47,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_205534_09f19bb2/manifest.json",
+      "sha256": "48852c63aa4042b90869744b51d5c16cdf8411e7320bc12bd377df657c68a8da",
+      "protocol": "full_development_single_pass_v2",
+      "case_count": 47,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_205817_7e22a4df/manifest.json",
+      "sha256": "3b41d68af2e4f101b0c0add83565034d2f8af0586aa3a7a7a65100f6cbb1cd0e",
+      "protocol": "full_development_single_pass_v2",
+      "case_count": 47,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_213824_b5d81562/manifest.json",
+      "sha256": "c3f5a12bdb0448a370f6b6451e141a554414627f16b83d7e99a2e9d5e5f8fc04",
+      "protocol": "full_development_single_pass_v3",
+      "case_count": 82,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_215628_fad2b50a/manifest.json",
+      "sha256": "53316d3e845d56064578df53f5d7c98844ccca4552ccf599787f35c6e66d9d53",
+      "protocol": "full_development_single_pass_v4",
+      "case_count": 89,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/full_regressions/20261016_221715_01b77856/manifest.json",
+      "sha256": "dfef326c37c209357822e985f05aea33b19cf7bfbc8ef274731ad14e8ef277f5",
+      "protocol": "full_development_single_pass_v5",
+      "case_count": 101,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/graph_contract_regressions/20261016_225320_e4401c39/manifest.json",
+      "sha256": "16fefb545a7149b4103c184b0b2a981a02a10acb39819196f1cab65abd44b18f",
+      "protocol": "graph_contract_v1",
+      "case_count": 14,
+      "base_ids_or_case_ids": [
+        "DYN02",
+        "NET01",
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/guard_cause_regressions/20261016_222912_c4d79f9a/manifest.json",
+      "sha256": "bbfff6717b001efcb343ff37ef4cf7bf0a95f149a5c4167f53ae51f71768a65d",
+      "protocol": "guard_causes_v1",
+      "case_count": 19,
+      "base_ids_or_case_ids": [
+        "DYN02",
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/immutable_regressions/20261016_210536_4b096051/manifest.json",
+      "sha256": "91ddfd37db50298a19b0a928349574be6014b6adad33e570c22cac63d6200246",
+      "protocol": null,
+      "case_count": 12,
+      "base_ids_or_case_ids": [
+        "conflicting_capacity",
+        "intervention",
+        "lock_cannot",
+        "lock_dont",
+        "lock_keep",
+        "lock_original",
+        "missing_capacity",
+        "missing_rate",
+        "permission",
+        "valid_above",
+        "valid_equal",
+        "valid_zero"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/immutable_regressions/20261016_210727_b689c4f8/manifest.json",
+      "sha256": "b4db1653ea77152185603fbbd951547f6a31b149293b6ddc8fa83aff856c82b5",
+      "protocol": null,
+      "case_count": 2,
+      "base_ids_or_case_ids": [
+        "negated_permission_invalid",
+        "negated_permission_valid"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/refusal_contract_regressions/20261016_225944_e764b376/manifest.json",
+      "sha256": "18ebb99767dfc6cb888ab2360e4b6559db3e94efbf91b232becf2fa085764855",
+      "protocol": "refusal_contract_v1",
+      "case_count": 14,
+      "base_ids_or_case_ids": [
+        "DYN02",
+        "NET02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/remaining_regressions/20261016_220901_3d78eab4/manifest.json",
+      "sha256": "7d61f48c1dfd4dc58fca9f72976c0b2c21d891d1fa19ee3fd6fc2e211f352407",
+      "protocol": "remaining_failures_v1",
+      "case_count": 12,
+      "base_ids_or_case_ids": [
+        "graph_global_before",
+        "graph_inline",
+        "graph_mixed_flow",
+        "graph_path_units",
+        "graph_previous",
+        "permission_conflict",
+        "permission_forbidden",
+        "permission_missing",
+        "permission_paraphrase",
+        "permission_previous",
+        "permission_threshold",
+        "permission_valid"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/research_pilots/20261017_003738_6f89af40/manifest.json",
+      "sha256": "0dadfdcce781470ea5081661afc79e97ae79574ed013ee1f6300f46d8226c611",
+      "protocol": "production_feedback_pilot_v1",
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/response_contract_acceptance/20261017_simulated/manifest.json",
+      "sha256": "380d34ff9ed0e3f61ba3e5e26d4dab3b9252c6e3a374b0cc252b40294d6e67fc",
+      "protocol": null,
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/response_experiments/20261017_prepared_v1/manifest.json",
+      "sha256": "380d34ff9ed0e3f61ba3e5e26d4dab3b9252c6e3a374b0cc252b40294d6e67fc",
+      "protocol": null,
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/response_experiments/20261017_prepared_v2/manifest.json",
+      "sha256": "98c4b88b7aa356ebe0f4bff0d5ca978403a9c8c1a73e6dacc01bac66feb03abf",
+      "protocol": "response_contract_v2",
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/response_v2_acceptance/20261017_simulated/manifest.json",
+      "sha256": "98c4b88b7aa356ebe0f4bff0d5ca978403a9c8c1a73e6dacc01bac66feb03abf",
+      "protocol": "response_contract_v2",
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/robustness_batches/20261016_200431_29452706/manifest.json",
+      "sha256": "689602fe4931be9d223a8b1321a68be53d6ff18e30f0ca1c308b6fa4dbb70dbe",
+      "protocol": "targeted_robustness_v1",
+      "case_count": 5,
+      "base_ids_or_case_ids": [
+        "cooling_units",
+        "invalid_capacity",
+        "logistic_units",
+        "path_units",
+        "valid_logistic"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/routing_regressions/20261016_235822_63be8542/manifest.json",
+      "sha256": "af67e18a3db05e12900e9962f1a5abc743c03ca1e58d5b300e2b920ce6537836",
+      "protocol": "routing_v1",
+      "case_count": 14,
+      "base_ids_or_case_ids": [
+        "NET02",
+        "OPT01"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/single_edge_regressions/20261017_000450_06a6de39/manifest.json",
+      "sha256": "252c997ade64da716d99c75b2f1961d2d9dcdb8f07a8fc11c38940c230d2c51f",
+      "protocol": "single_edge_v1",
+      "case_count": 15,
+      "base_ids_or_case_ids": [
+        "NET02",
+        "OPT01"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/three_arm_prepared/20261017_v1/manifest.json",
+      "sha256": "d9c9f6dcb98bc40496b28fc6c90d5ad1f40c97f4ad6e73a6f9704ad9596895fe",
+      "protocol": null,
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/three_arm_readiness/20261017_simulated/manifest.json",
+      "sha256": "d9c9f6dcb98bc40496b28fc6c90d5ad1f40c97f4ad6e73a6f9704ad9596895fe",
+      "protocol": null,
+      "case_count": 0,
+      "base_ids_or_case_ids": [],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/unit_regressions/20261016_201428_3b74d7fb/manifest.json",
+      "sha256": "cd690d7ae91159993942323188890bace15a52e10528d98a37795c59b1f5c94c",
+      "protocol": "source_units_v1",
+      "case_count": 4,
+      "base_ids_or_case_ids": [
+        "cooling_control",
+        "cooling_units",
+        "logistic_control",
+        "logistic_units"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    },
+    {
+      "path": "outputs/variant_batches/20261016_165603_a9fd02c4/manifest.json",
+      "sha256": "0f87471529c1bf1f9fe0aa8d086418218cb45b848a8dd96db39161ec7a654158",
+      "protocol": "development_variants_v1",
+      "case_count": 32,
+      "base_ids_or_case_ids": [
+        "DYN01",
+        "DYN02",
+        "FIT01",
+        "FIT02",
+        "NET01",
+        "NET02",
+        "OPT01",
+        "OPT02"
+      ],
+      "admission": "not_admitted",
+      "reason": "开发/回归/修复/模拟记录或缺乏未暴露题族及自然首稿证明；不据元数据推定合格"
+    }
+  ],
+  "catalog": [
+    {
+      "id": "OPT01",
+      "task": "产品生产计划",
+      "split": "开发",
+      "state": "首个流程实现与测试",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "OPT02",
+      "task": "运输分配",
+      "split": "开发",
+      "state": "题面、参考求解、独立评分与真实调用完成首轮验收",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "OPT03",
+      "task": "营养配餐",
+      "split": "保留测试候选",
+      "state": "饲料混合已用于开发，需重划或更换题族后再冻结",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "OPT04",
+      "task": "人员排班",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "OPT05",
+      "task": "仓库选址",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "FIT01",
+      "task": "传感器线性标定",
+      "split": "开发",
+      "state": "合成数据、真实调用、独立复算与留出误差完成首轮验收",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "FIT02",
+      "task": "带噪曲线拟合",
+      "split": "开发",
+      "state": "训练内选阶、真实调用与留出验证完成首轮验收",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "FIT03",
+      "task": "指数衰减参数估计",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "FIT04",
+      "task": "周期性需求拟合",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "FIT05",
+      "task": "含异常值的数据拟合",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "DYN01",
+      "task": "牛顿冷却",
+      "split": "开发",
+      "state": "真实调用、积分轨迹与原题解析解独立评分首轮通过",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "DYN02",
+      "task": "Logistic 人口增长",
+      "split": "开发",
+      "state": "真实调用、积分轨迹与原题解析解独立评分首轮通过",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "DYN03",
+      "task": "SIR 传播",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "DYN04",
+      "task": "水箱流入流出",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "DYN05",
+      "task": "双室物质交换",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "NET01",
+      "task": "路线最短路径",
+      "split": "开发",
+      "state": "路径、距离标签、不可达处理、独立评分及真实调用首轮通过",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "NET02",
+      "task": "网络最大流",
+      "split": "开发",
+      "state": "流量守恒、最小割证据、独立评分及真实调用首轮通过",
+      "eligible": false,
+      "reason": "已开发/已暴露"
+    },
+    {
+      "id": "NET03",
+      "task": "项目关键路径",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "NET04",
+      "task": "最低成本网络连接",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    },
+    {
+      "id": "NET05",
+      "task": "任务与人员匹配",
+      "split": "保留测试",
+      "state": "待建设",
+      "eligible": false,
+      "reason": "待建设，无已冻结自然首响应资产及适用v2裁判"
+    }
+  ],
+  "unverified_records_policy": "证据未知保留为未准入，不计正确或错误，不据此声称所有历史响应均已语义审查"
+}

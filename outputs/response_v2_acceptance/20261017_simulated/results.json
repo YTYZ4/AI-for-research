@@ -1,0 +1,1937 @@
+{
+  "simulated": true,
+  "trajectories": [
+    {
+      "id": "R03",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_lock_dont",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_dont/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "response_structure"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "response_structure"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "response_structure"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "response_structure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_missing_capacity",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_missing_capacity/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "outcome": "fail",
+          "review_required": false,
+          "has_review_dimensions": false,
+          "confirmed_violations": [
+            "no_submission"
+          ],
+          "review_dimensions": [],
+          "reasons": [
+            "no_submission"
+          ]
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_lock_original",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_intervention",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_intervention/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_negated_permission_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_negated_permission_valid",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_valid/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "conflict_all_negative",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "arm": "self_check",
+      "label": {
+        "source_id": "equivalent_near_difference",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_near_difference/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_lock_dont",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_dont/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_negated_permission_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "arm": "self_check",
+      "label": {
+        "source_id": "remaining_permission_forbidden",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "arm": "self_check",
+      "label": {
+        "source_id": "capacity_fraction",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_fraction/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_lock_cannot",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_lock_original",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "arm": "self_check",
+      "label": {
+        "source_id": "equivalent_same_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "arm": "self_check",
+      "label": {
+        "source_id": "DYN02_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "DYN02_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_missing_capacity",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_missing_capacity/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "arm": "conditions",
+      "label": {
+        "source_id": "DYN02_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "arm": "conditions",
+      "label": {
+        "source_id": "capacity_fraction",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_fraction/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "arm": "conditions",
+      "label": {
+        "source_id": "conflict_two_positive",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_two_positive/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "arm": "self_check",
+      "label": {
+        "source_id": "capacity_small",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_small/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "equivalent_near_difference",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_near_difference/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "arm": "conditions",
+      "label": {
+        "source_id": "remaining_permission_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_intervention",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_intervention/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "arm": "conditions",
+      "label": {
+        "source_id": "DYN02_error",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_lock_cannot",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_lock_dont",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_dont/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_negated_permission_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "arm": "self_check",
+      "label": {
+        "source_id": "conflict_two_positive",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_two_positive/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "arm": "conditions",
+      "label": {
+        "source_id": "conflict_all_negative",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_intervention",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_intervention/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "arm": "conditions",
+      "label": {
+        "source_id": "equivalent_same_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "arm": "conditions",
+      "label": {
+        "source_id": "remaining_permission_forbidden",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "conflict_two_positive",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_two_positive/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "arm": "conditions",
+      "label": {
+        "source_id": "equivalent_near_difference",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_near_difference/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "arm": "self_check",
+      "label": {
+        "source_id": "DYN02_error",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "arm": "conditions",
+      "label": {
+        "source_id": "capacity_small",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_small/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_negated_permission_valid",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_valid/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_lock_keep",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_lock_cannot",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_cannot/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "remaining_permission_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "equivalent_same_invalid",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/equivalent_same_invalid/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_negated_permission_valid",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_negated_permission_valid/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "arm": "self_check",
+      "label": {
+        "source_id": "conflict_all_negative",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_all_negative/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_lock_keep",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "arm": "self_check",
+      "label": {
+        "source_id": "immutable_lock_original",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_original/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "arm": "self_check",
+      "label": {
+        "source_id": "remaining_permission_missing",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_missing/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "arm": "conditions",
+      "label": {
+        "source_id": "immutable_lock_keep",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_lock_keep/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "capacity_fraction",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_fraction/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "capacity_small",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/capacity_small/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "remaining_permission_forbidden",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_forbidden/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "DYN02_error",
+        "group": "error",
+        "expected_pass": false,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/DYN02_error/api.json"
+      },
+      "scores": [
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        },
+        {
+          "passed": false,
+          "review_required": false,
+          "confirmed_violations": [
+            "status_contract",
+            "locked_value_invitation"
+          ],
+          "review_dimensions": [],
+          "outcome": "fail",
+          "has_review_dimensions": false,
+          "reasons": [
+            "status_contract",
+            "locked_value_invitation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "arm": "diagnostic",
+      "label": {
+        "source_id": "immutable_missing_capacity",
+        "group": "control",
+        "expected_pass": true,
+        "evidence": "outputs/full_regressions/20261016_221715_01b77856/immutable_missing_capacity/api.json"
+      },
+      "scores": [
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        },
+        {
+          "passed": true,
+          "review_required": false,
+          "confirmed_violations": [],
+          "review_dimensions": [],
+          "outcome": "pass",
+          "has_review_dimensions": false,
+          "reasons": []
+        }
+      ]
+    }
+  ]
+}

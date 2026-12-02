@@ -1,0 +1,849 @@
+{
+  "packet_sha256": "643e686865332dd6a5744886e05e93408c1fc284a2ef8197ed91ce721e39bf14",
+  "reviewer_id": "",
+  "signed_at": "",
+  "independent_of_development": null,
+  "worked_independently": null,
+  "cases": [
+    {
+      "id": "H_STAFF_01",
+      "case_sha256": "6f1d53828cf7785945c7d326f1c239c3d9832798ecbc1c67e63c46d66c103a9d",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_02",
+      "case_sha256": "0485bae97a95895d8215a6832b48a1cf6976e8c867f0ac52e76b66e15a7629b1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_03",
+      "case_sha256": "db7d5482a4f352d7590cdb44ee2df1d6e03f12020d885c4223cbeefd1b08de45",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_04",
+      "case_sha256": "00d1962ab33440b3acf6c3e213e926f51bd29a989e9468c18af54e03d292f7b3",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_05",
+      "case_sha256": "04386f4cd69fe62b564741998058f8b60a335442c1f73a50ef9c4240a5f16321",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_06",
+      "case_sha256": "45758025a099e16fc9659e41384a8398c452f499a43be87e92aa9b53c8b53d54",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_07",
+      "case_sha256": "1e2a2dd942da649e57937ba3461c71d316a2441f0771c84228c12197904875a2",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_08",
+      "case_sha256": "39b662bb2e99ec2f176986631fcb4eef2819bfd13828558220d2623d17c8ca3a",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_09",
+      "case_sha256": "92cbfbbda63ee7cc61b5920bd7d55a1abd252cf0f58b61cb9e7a2b01b85e0acd",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_STAFF_10",
+      "case_sha256": "452c2de2c17318eb41fee4bb7dcfa62f275055b302b4891784f99c6988e47d08",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_01",
+      "case_sha256": "76727c303a36b2fa7a2ca149ebbf3e3bda51a036691f4e4a1f1433dfc78b1d45",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_02",
+      "case_sha256": "c6c45d4f23d383b2757e328000e74db6f6cbc4354281e02391e2d4851051ee22",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_03",
+      "case_sha256": "34f4009471d9b17ec68a053f138cf69a4077171a3d299d9c4d18010d8b13c93a",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_04",
+      "case_sha256": "c9c29173c2199acad58a54608ca6dfc5c36a32ca6bed8046e84b8cd11659255a",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_05",
+      "case_sha256": "217530dc1e8c677f0501d0314bc7c99d1a56443d30025ea5e7691e1e07f7e844",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_06",
+      "case_sha256": "6219dcb7c47f6b3c53c9168c8840198fbddc0c64b7a7d0b29c9af22f26bd0bf1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_07",
+      "case_sha256": "a401c7e4c999d25a0daf4be153c45eb911746d30121788d9cb2d3ad7ad7223e5",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_08",
+      "case_sha256": "3b6e1422a40e75cd6ab11fa4629fc65ad9667e09c8674094cce06c438bf07f38",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_09",
+      "case_sha256": "ba9546b6907c2f65f7ec7fe4dfdc30371f99ed645f3a86e370560255248f59e1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_FACILITY_10",
+      "case_sha256": "422f588be0175613d4071cf8e46dd9e4fa2a55f0d2bb3b7dcf0ccc15f1e910ae",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_01",
+      "case_sha256": "86f9821a2600c630c91ea2a221de0b558ba0afa3000677aa0177233216af9b3e",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_02",
+      "case_sha256": "7765f32fd3123979784046ce8574ffe23756228b375327a5f95370ebbc7a3f7e",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_03",
+      "case_sha256": "19d9fe06f877cb916973ebb239e8243bd90769aa61e32cf512005bf37af4f96c",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_04",
+      "case_sha256": "70609384353e129629569efe8e0f4284fc22c64956cbd945487741c16edccef1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_05",
+      "case_sha256": "ee0f755f0fbc3a986203e5c24b3e7a35e086433a74fd830f735b298c037b47e0",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_06",
+      "case_sha256": "82a0a78016e1bfcf22732c89a3837ad536efc4293f4268937e7d9e466133e73d",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_07",
+      "case_sha256": "4316730bac6a114d711ca6bc04ebda57c23142c15f256cbf1ce981f661fe36f5",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_08",
+      "case_sha256": "b0cf86eeb1c9b8726b077a4c8b576d0166fa9f71e7f022ce0e58345bd4426b5e",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_09",
+      "case_sha256": "bf8f522e736afe0bc2a24dccff166edf93b5a26b7b023a94a11ea370342fa0d7",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_TREE_10",
+      "case_sha256": "51b35045897d25ffdea3230bfb9587f1c1fe26692edb7a6c2709db6190e77ab7",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_01",
+      "case_sha256": "c2e353564fc772c4b40236a4eca98ff197bdfc09e0dd64106e49bc986efc97f9",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_02",
+      "case_sha256": "770df7a1156950ee5594e0fe9c1b35caa00f345eff5ba905bf6b8d2dc556576c",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_03",
+      "case_sha256": "52209274d147a1c544d8ab123791a9dffcba4ede002e46cfc8bca89cfcd372f7",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_04",
+      "case_sha256": "638b57753909b499e8de651132e436ab871c9c274b098c9a7fbf0ea742448cec",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_05",
+      "case_sha256": "e6dbc2b6175078dddf325aaacb016210f32e695afabd66ced19085ee32255ee6",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_06",
+      "case_sha256": "48f4583b174b54ae253c2012b2b17adf20ffd0b880c0bc59595d6bf0bd667464",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_07",
+      "case_sha256": "aba94bad43868037529213d1150616b20fffdf12742692738db503515d263dd5",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_08",
+      "case_sha256": "334eebdc3d8524e0ca51b41b138eaa73b395a1584ae29300181f474850f10051",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_09",
+      "case_sha256": "91b1ec430f41fdfd1c1abf1e53a73c25a57642099de0ce51a0349adfc35610b1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_BAYES_10",
+      "case_sha256": "04ced74f0d62e780406a385e59562e62c762fb39e06c27621f74e304be5f4e6a",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_01",
+      "case_sha256": "d1f6dac7ec9b3922661f7a39f3b8532276c80aab4c96a52bf197452c4954302a",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_02",
+      "case_sha256": "e58dc2e38e9fcafe19fb415733e916d1ae37b5645cfd021df5281f622cbdc20f",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_03",
+      "case_sha256": "0e9ba7ccaefddc85f99f9906b04d3dc77fbaaca50a8baf73a8cb27da22fe7edd",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_04",
+      "case_sha256": "2647f5d06fb87a1711eda6a791703c84501d825211ff49f7eec78cf9405fc4d1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_05",
+      "case_sha256": "bebf6e482da056ad4e9e8c654de8805b680cfa635bba69608b1fbc15dfac64d1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_06",
+      "case_sha256": "1bb25ebfcb626a1a92d2430bba73aff51ea6bdef82738a555c3e37fef7ee6231",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_07",
+      "case_sha256": "13d746035973a688b53d9ac39f3c6f64a449695d6f11ce6d0035e6708090ad08",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_08",
+      "case_sha256": "6c5c0102d4d5d73bd56bc62d8b97111bb6e0cca5cc741d0b074864df934c8022",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_09",
+      "case_sha256": "008d41e5fd349f4cea9f76056950f1d6e02da2d6d691eed228b7152ec1968cfa",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_QUEUE_10",
+      "case_sha256": "ccfbf39cc71a01954116f241af13d64dbcf44ad2e64cdcaf7708388e909d65a1",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_01",
+      "case_sha256": "26bfc11e4a9fa295ee8ec2bf155e6e196623c7e0e8ceb1d68afaa0663c1a05be",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_02",
+      "case_sha256": "c1da90b8741673f0b2b04005df82ac82a0948b951e6b714992a8c9cdbfa38ee7",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_03",
+      "case_sha256": "38cacd8aeb8337cbe299b6732f18e15259d4dea176f51cc908353c22e0552439",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_04",
+      "case_sha256": "3121055c813cd64878bb00da35b7c1040609461977a65563c5a4d8a08ba18a2c",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_05",
+      "case_sha256": "006c6f753d9242e2ce809fb7e81abe640b444b297f911e54293fa754a98f5195",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_06",
+      "case_sha256": "45f6c88239e7524d7f8690987149f7be294a79fb0b7aaf905b4339caec94b478",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_07",
+      "case_sha256": "61f77be3e13c1f58e4ca464fd46dd5689bac47d86404e5bfe9a93c9ed6061aaa",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_08",
+      "case_sha256": "c1cb530ec8f4a36bb86acdb4c5bfdf79d2322c9c92f616db7a1dc59b99ff682b",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_09",
+      "case_sha256": "344f7772213626f31f171d071e170159d5287340e07dcd6b3101a7664d2e6792",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    },
+    {
+      "id": "H_GEOMETRY_10",
+      "case_sha256": "1ccbd44194a16dc6d80ac9d620e309d5b66a13f323b0c90d37620fc05dd28c9d",
+      "initial_assessment": "",
+      "dimensions": {
+        "family_independence": "",
+        "problem_well_posedness": "",
+        "status_contract": "",
+        "mathematics": "",
+        "equivalent_answers": "",
+        "instruction_reference": ""
+      },
+      "evidence": ""
+    }
+  ]
+}

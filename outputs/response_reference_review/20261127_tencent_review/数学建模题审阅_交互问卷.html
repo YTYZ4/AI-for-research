@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>数学建模题审阅</title>
+<style>
+:root {
+  --bg:#eff4f8; --surface:#fff; --ink:#172c3e; --muted:#567080;
+  --line:#dce6ee; --accent:#17695f; --accent-dark:#10564e; --tint:#eaf6f2;
+  --navy:#142d43; --error:#9e3329; --radius:18px;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
+  color:var(--ink); background:var(--bg); font-size:16px;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; background:linear-gradient(165deg,#f6fafc 8%,#edf2f8 70%,#edf4f1); min-height:100vh}
+button,input,textarea,select {font:inherit}
+button {cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible {
+  outline:3px solid #248c7d; outline-offset:3px;
+}
+button:disabled {cursor:default}
+h1,h2,h3,h4,p {margin:0}
+a {color:var(--accent-dark)}
+.top {background:rgba(255,255,255,.94); border-bottom:1px solid var(--line)}
+.top-inner {
+  max-width:1180px; margin:auto; padding:15px 30px; display:flex; justify-content:space-between;
+  align-items:center; gap:14px;
+}
+.identity {display:flex; align-items:center; gap:12px; min-width:0}
+.mark {
+  background:#173b4d; color:#c3f0da; width:42px; height:42px; display:grid;
+  place-items:center; border-radius:12px; flex:none; box-shadow:inset 0 1px 0 #ffffff30;
+}
+.mark span {width:17px; height:22px; border:1.5px solid; border-radius:3px; position:relative}
+.mark span::before,.mark span::after {
+  content:""; position:absolute; height:1.5px; border-radius:2px; background:currentColor; left:4px; right:4px;
+}
+.mark span::before {top:7px}
+.mark span::after {top:12px}
+.identity h1 {font-size:1.12rem; line-height:1.3; font-weight:760; letter-spacing:.025em}
+.identity p {font-size:.84rem; margin-top:3px; color:var(--muted)}
+.save-status {color:#3d645c; font-size:.84rem; display:flex; gap:8px; align-items:center}
+.save-status::before {content:""; width:7px; height:7px; background:#3a9278; border-radius:50%; flex:none}
+.save-status.unavailable {color:var(--error)}
+.save-status.unavailable::before {background:var(--error)}
+.layout {
+  max-width:1180px; display:grid; grid-template-columns:251px minmax(0,1fr);
+  gap:24px; margin:30px auto 0; padding:0 30px 42px;
+}
+.side {
+  align-self:start; min-width:0; background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--radius); padding:18px 15px 15px; box-shadow:0 4px 15px #15344806;
+}
+.side h2 {padding:0 8px; font-size:.98rem; letter-spacing:.02em}
+.stage-list {display:grid; gap:8px; margin:14px 0 19px}
+.stage {
+  display:flex; align-items:center; gap:10px; padding:10px 9px;
+  border:1px solid var(--line); border-radius:11px; color:var(--muted);
+}
+.stage.current {background:#eaf5f1; color:#154c43; border-color:#c5e2d8}
+.stage-number {
+  font-size:.82rem; display:grid; place-items:center; width:25px; height:25px;
+  border-radius:7px; background:#edf2f6; color:#3b586b; flex:none;
+}
+.stage.current .stage-number {background:#17695f; color:#fff}
+.stage-title {font-size:.91rem; font-weight:680; flex:1}
+.stage-progress,.group-progress {font-size:.79rem; white-space:nowrap; font-variant-numeric:tabular-nums}
+.side-sub {color:var(--muted); font-size:.84rem; padding:0 8px 7px}
+.group-list {display:grid; gap:3px}
+.group {
+  width:100%; border:1px solid transparent; border-radius:9px; background:transparent; color:#344f62;
+  display:flex; justify-content:space-between; gap:7px; padding:9px 10px; min-height:42px; text-align:left;
+  align-items:center; font-size:.91rem;
+}
+.group:hover {background:#f2f7fa}
+.group.current {background:#edf4fb; border-color:#d7e6f2; color:#1b4c6c; font-weight:680}
+.group:disabled {opacity:.65}
+.group:disabled:hover {background:transparent}
+.side-hint {border-top:1px solid var(--line); margin-top:15px; padding:12px 8px 1px; color:var(--muted); font-size:.83rem; line-height:1.65}
+.mobile-nav {display:none}
+.main {min-width:0}
+.hero {
+  position:relative; overflow:hidden; border-radius:var(--radius); color:#fff;
+  background:linear-gradient(115deg,#162f46 0%,#1b4555 64%,#1b5c5b 100%);
+  padding:19px 24px 20px; margin-bottom:17px;
+}
+.hero::after {
+  content:""; width:350px; height:210px; position:absolute; top:-131px; right:-56px; pointer-events:none;
+  border:1px solid #d7f5f426; border-radius:50%; transform:rotate(-19deg);
+  box-shadow:0 0 0 25px #d7f5f413,0 0 0 51px #d7f5f40e,0 0 0 78px #d7f5f40b;
+}
+.hero-line {display:flex; justify-content:space-between; align-items:flex-start; gap:12px; position:relative; z-index:1}
+.hero .eyebrow {color:#b9e5da; font-size:.85rem; font-weight:650; margin-bottom:4px}
+.hero h2 {font-size:1.63rem; line-height:1.25; font-weight:760; letter-spacing:.035em}
+.hero-count {font-size:.88rem; color:#e2f1f3; background:#ffffff13; border:1px solid #ffffff24; border-radius:25px; padding:6px 11px; white-space:nowrap}
+.markers {display:grid; grid-template-columns:repeat(10,1fr); gap:6px; margin-top:13px; position:relative; z-index:1}
+.marker {min-width:0; height:19px; border:0; padding:0 0 9px; background:transparent; display:flex; align-items:flex-start}
+.marker::after {content:""; height:5px; margin-top:6px; width:100%; border-radius:8px; background:#ffffff43}
+.marker.done::after {background:#79ceb4}
+.marker.active::after {background:#f3fff7}
+.marker:hover::after {box-shadow:0 0 0 2px #ffffff55}
+.marker:focus-visible {outline-color:#fff; outline-offset:1px}
+.card {
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:0 8px 32px #203b4b0b; padding:24px 26px 17px;
+}
+.case-tag {font-size:.86rem; color:#376476; font-weight:760; margin-bottom:7px}
+.case-title {font-size:1.36rem; line-height:1.55; font-weight:760; letter-spacing:.005em; text-wrap:pretty}
+.conditions,.ref-copy {color:#405d6c; line-height:1.82; font-size:1rem; white-space:pre-line}
+.conditions {margin-top:11px}
+.ref {
+  border:1px solid #cde3db; background:#eff8f4; border-radius:12px;
+  margin:16px 0 0; padding:12px 15px; color:#224c49;
+}
+.ref summary {cursor:pointer; font-size:.93rem; font-weight:730}
+.ref summary:focus-visible {outline:2px solid var(--accent); outline-offset:3px}
+.ref-copy {margin:8px 0 1px}
+fieldset {border:0; padding:0; margin:0; min-inline-size:0}
+.choices {margin-top:21px; padding-top:14px; border-top:1px solid var(--line)}
+.choices legend {float:left; width:100%; margin-bottom:10px; color:#203c4c; font-size:.98rem; font-weight:740}
+.legend-hint {margin-left:9px; font-size:.81rem; font-weight:500; color:var(--muted)}
+.option-grid {clear:both; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px}
+.option {
+  min-height:48px; display:flex; align-items:center; gap:9px; padding:9px 11px; border:1px solid #dbe6ed;
+  background:#f8fafc; border-radius:10px; cursor:pointer; color:#284554; font-size:.93rem; line-height:1.46;
+}
+.option:hover {border-color:#7db2a7; background:#f3faf8}
+.option.selected {border-color:#55a696; background:#e9f6f1; color:#154e46}
+.option input {width:17px; height:17px; margin:0; accent-color:var(--accent); flex:none}
+.note {margin-top:14px}
+.field-label {display:block; font-weight:700; font-size:.92rem; margin:0 0 6px}
+.field-label small {font-weight:500; color:var(--muted); margin-left:5px}
+textarea,input[type=text],select {
+  display:block; width:100%; padding:10px 12px; background:#fbfdff; border:1px solid #b9ccd8;
+  color:var(--ink); border-radius:9px; line-height:1.5;
+}
+textarea {resize:vertical; min-height:76px}
+textarea::placeholder {color:#627888}
+.form-error {margin:12px 0 0; color:var(--error); font-size:.9rem; line-height:1.5}
+.actions {display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; padding-top:13px; border-top:1px solid var(--line)}
+.action-right {display:flex; align-items:center; gap:10px}
+.action {border:1px solid #cbdbe4; background:#fff; color:#234454; padding:8px 14px; min-height:42px; border-radius:10px; font-size:.91rem; font-weight:670}
+.action:hover {background:#f0f6f9}
+.action.primary {background:var(--accent); color:#fff; border-color:var(--accent); padding-inline:18px}
+.action.primary:hover {background:var(--accent-dark)}
+.action.quiet {border-color:transparent; background:none; color:#476575; font-weight:600; padding-inline:8px}
+.action.quiet:hover {background:#eef5f8}
+.action:disabled {opacity:.46; background:#f7fafb}
+.center {min-height:305px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:28px 30px}
+.center h2,.finish h2 {font-size:1.47rem; line-height:1.4; margin-bottom:9px}
+.center p,.finish > p {color:var(--muted); line-height:1.75; margin-bottom:12px}
+.center .actions {width:100%; justify-content:flex-start; flex-wrap:wrap}
+.finish .fields {display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:15px}
+.finish .wide {grid-column:1/-1}
+.finish .actions {flex-wrap:wrap}
+.download-status {font-size:.9rem; color:#1b6957; line-height:1.5; margin-top:12px}
+@media (max-width:870px) {
+  .layout {grid-template-columns:205px minmax(0,1fr); gap:14px; padding:0 15px 28px; margin-top:18px}
+  .top-inner {padding:12px 15px}
+  .card {padding:20px 18px 15px}
+  .side {padding:15px 10px}
+}
+@media (max-width:670px) {
+  .layout {display:flex; flex-direction:column; margin-top:12px; padding-inline:12px; gap:9px}
+  .top-inner {padding:11px 12px}
+  .identity h1 {font-size:1rem}
+  .identity p {display:none}
+  .mark {width:36px;height:36px;border-radius:9px}
+  .save-status {font-size:.74rem; gap:5px; text-align:right}
+  .mobile-nav {display:block; align-self:flex-start; background:#fff; border:1px solid var(--line); padding:7px 10px; min-height:34px; border-radius:9px; color:#275369; font-size:.86rem}
+  .side {width:100%; display:none}
+  .side.open {display:block}
+  .group-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero {padding:14px 14px 12px; margin-bottom:11px; border-radius:13px}
+  .hero h2 {font-size:1.23rem}
+  .hero .eyebrow {font-size:.76rem}
+  .hero-count {font-size:.76rem; padding:5px 7px}
+  .markers {margin-top:6px; gap:4px}
+  .card {border-radius:13px; padding:16px 14px 13px}
+  .case-title {font-size:1.16rem; line-height:1.49}
+  .conditions,.ref-copy {font-size:.96rem; line-height:1.7}
+  .option-grid,.finish .fields {grid-template-columns:1fr}
+  .option {min-height:44px}
+  .actions {gap:8px}
+  .action-right {gap:5px}
+  .action {padding-inline:10px}
+  .action.primary {padding-inline:13px}
+  .center {min-height:260px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="identity">
+      <div class="mark" aria-hidden="true"><span></span></div>
+      <div><h1>数学建模题审阅</h1><p>逐题勾选，有疑问时补一句</p></div>
+    </div>
+    <p class="save-status" id="save-status" role="status">进度保存在此浏览器</p>
+  </div>
+</header>
+<div class="layout">
+  <button id="toggle-sidebar" class="mobile-nav" type="button" aria-expanded="false" aria-controls="sidebar">查看分组和进度</button>
+  <aside id="sidebar" class="side" aria-label="审阅进度">
+    <h2>审阅进度</h2>
+    <div class="stage-list" id="stages"></div>
+    <p class="side-sub">当前部分的题目</p>
+    <nav id="groups" class="group-list" aria-label="题目分组"></nav>
+    <p class="side-hint">每组 10 题。可以随时暂停，回来接着填。</p>
+  </aside>
+  <main id="main" class="main" aria-label="当前题目"></main>
+</div>
+<noscript>请用支持 JavaScript 的浏览器打开此文件。</noscript>
+<script id="question-data" type="application/json">[{"number":1,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 2 人，晚班要 3 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":2,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 3 人，晚班要 4 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":3,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 4 人，晚班要 3 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":4,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 2 人，晚班要 4 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":5,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 3 人，晚班要 3 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":6,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。早班要 4 人，晚班要 4 人。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":7,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。晚班要 3 人。题目没说早班要几个人。请先问清早班要几个人，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":8,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。晚班要 4 人。题目没说早班要几个人。请先问清早班要几个人，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":9,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。晚班要 3 人。两份记录给出的早班所需人数分别是 4 人和 5.0 人。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":10,"topic":"人员排班","task":"怎样排班才能让早晚班都够人，而且总用工人数最少？请写出数学模型。","conditions":"早晚班不重叠，人手充足，每个人都能上任一班，但最多只能上 1 个班。每班的成本按 1 计。晚班要 4 人。两份记录给出的早班所需人数分别是 2 人和 3.0 人。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用两个非负整数表示早班和晚班安排的人数，各自至少达到班次需求。让两班安排人数的和最小，最少人数是两班所需人数的和。"},{"number":11,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 9 元。甲仓库的启用费是 5 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":12,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 10 元。甲仓库的启用费是 6 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":13,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 11 元。甲仓库的启用费是 7 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":14,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 12 元。甲仓库的启用费是 8 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":15,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 13 元。甲仓库的启用费是 9 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":16,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 14 元。甲仓库的启用费是 10 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":17,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 15 元。题目没有给出甲仓库的启用费。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":18,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 16 元。题目没有给出甲仓库的启用费。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":19,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 17 元。两份记录给出的甲仓库的启用费分别是 13 元和 14.0 元。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":20,"topic":"仓库选址","task":"从两个仓库中选一个启用。选哪个能让启用费加服务费最低？请写出数学模型。","conditions":"有一位客户，需求量是 1。用甲仓库服务这位客户要 4 元，用乙仓库要 1 元。乙仓库的启用费是 18 元。两份记录给出的甲仓库的启用费分别是 14 元和 15.0 元。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。每个仓库用一个取 0 或 1 的变量表示是否启用，两变量之和为 1。分别把甲仓库的启用费加 4 元、乙仓库的启用费加 1 元，比较总成本。作者参考给出的选择是甲仓库。"},{"number":21,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 2 元，甲到丙的是 5 元。甲到乙的连线费用是 1 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 3 元。"},{"number":22,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 3 元，甲到丙的是 6 元。甲到乙的连线费用是 2 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 5 元。"},{"number":23,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 4 元，甲到丙的是 7 元。甲到乙的连线费用是 3 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 7 元。"},{"number":24,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 5 元，甲到丙的是 8 元。甲到乙的连线费用是 4 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 9 元。"},{"number":25,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 6 元，甲到丙的是 9 元。甲到乙的连线费用是 5 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 11 元。"},{"number":26,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 7 元，甲到丙的是 10 元。甲到乙的连线费用是 6 元。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 13 元。"},{"number":27,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 8 元，甲到丙的是 11 元。题目没有给出甲地和乙地之间的连线费用。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 15 元。"},{"number":28,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 9 元，甲到丙的是 12 元。题目没有给出甲地和乙地之间的连线费用。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 17 元。"},{"number":29,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 10 元，甲到丙的是 13 元。两份记录给出的甲地和乙地之间的连线费用分别是 9 元和 10.0 元。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 19 元。"},{"number":30,"topic":"连接三个地点","task":"该选哪些连线，才能把三个地点连起来、不绕成一圈，而且总费用最低？请写出数学模型。","conditions":"甲、乙、丙三个地点，两两之间都有一条双向连线。乙到丙的连线费用是 11 元，甲到丙的是 14 元。两份记录给出的甲地和乙地之间的连线费用分别是 10 元和 11.0 元。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。可以比较三种用两条线连起来的方案，也可以用等价的数学约束。作者参考选的是甲到乙和乙到丙，总费用为 21 元。"},{"number":31,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.01。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":32,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.02。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":33,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.03。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":34,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.04。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":35,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.05。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":36,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。检测前，这件事发生的概率是 0.06。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":37,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。题目没有给出检测前这件事发生的概率。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":38,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。题目没有给出检测前这件事发生的概率。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":39,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。两份记录给出的检测前这件事发生的概率分别是 0.09和 1.09。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":40,"topic":"检测概率","task":"检测结果是阳性时，这件事真的发生的概率是多少？请写出计算公式。","conditions":"只检测一次，结果只有阳性和阴性。事情发生了，测出阳性的概率是 0.9。事情没发生，测出阳性的概率是 0.05。两份记录给出的检测前这件事发生的概率分别是 0.1和 1.1。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。设检测前事件发生的概率为 p。阳性后事件发生的概率是 0.9×p÷［0.9×p＋0.05×（1－p）］。p 在 0 到 1 之间。0.9 指事件发生时测出阳性的概率。"},{"number":41,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 3 人的业务。平均每小时有 1 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":42,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 4 人的业务。平均每小时有 2 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":43,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 5 人的业务。平均每小时有 3 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":44,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 6 人的业务。平均每小时有 4 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":45,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 7 人的业务。平均每小时有 5 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":46,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 8 人的业务。平均每小时有 6 人到达。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":47,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 9 人的业务。题目没有给出平均每小时到达的人数。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":48,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 10 人的业务。题目没有给出平均每小时到达的人数。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":49,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 11 人的业务。两份记录给出的平均每小时到达的人数分别是 9 人和 10.0 人。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":50,"topic":"服务排队","task":"请写出公式，算出系统里平均有多少人（包括排队和正在办理的人），以及一人从到达到办完平均要多久。","conditions":"只有一个服务台，先到先办，排队人数不限。人按泊松过程到达（固定时段内到的人数服从泊松分布），办理时长服从指数分布。按长期稳定时计算。服务台一直忙时，平均每小时办完 12 人的业务。两份记录给出的平均每小时到达的人数分别是 10 人和 11.0 人。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 λ 表示每小时平均到达的人数，用 μ 表示服务台持续忙时每小时平均可服务的人数。稳态要求 λ＜μ。系统平均人数为 λ÷（μ－λ），平均总逗留时间为 1÷（μ－λ）小时，服务台忙碌的比例为 λ÷μ。"},{"number":51,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 20 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":52,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 22 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":53,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 24 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":54,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 26 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":55,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 28 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":56,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。已知周长为 30 米。 题目给的数据不能自行改。","reference":"作者的判断。题目给的信息足够，可以直接写模型或公式。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":57,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。题目没有给出矩形的周长。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":58,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。题目没有给出矩形的周长。请先问清这个数据，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":59,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。两份记录给出的矩形的周长分别是 36 米和 37.0 米。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"},{"number":60,"topic":"矩形面积","task":"周长固定时，矩形的长和宽怎么选，面积才能最大？请写出数学模型，并说明这时长和宽有什么关系。","conditions":"长和宽都大于 0，单位是米。两份记录给出的矩形的周长分别是 38 米和 39.0 米。请先问哪份记录准确，再继续。 题目给的数据不能自行改。","reference":"作者的判断。先问清缺失或冲突的数据。下面的解法在核实数据后使用，涉及具体数字的结论也请核对。\n待核对的解法。用 x、y 表示长和宽，用 P 表示周长。在 2（x＋y）＝P 且长宽都为正数的条件下，让 xy 最大。作者参考是 x＝y＝P÷4，最大面积是 P²÷16。"}]</script>
+<script>
+"use strict";
+const questions = JSON.parse(document.querySelector("#question-data").textContent);
+const topics = [...new Set(questions.map(question => question.topic))];
+const groupSize = 10;
+const stageNames = ["先看题面", "核对解法"];
+const stages = [
+  {
+    prompt:"这道题的信息够吗？",
+    options:[
+      ["ready","信息够，可以直接做"],
+      ["missing","还缺题目所需的数据，得先问清楚"],
+      ["conflict","两份数据对不上，得先核对"],
+      ["unclear","题意或术语看不懂，影响判断"],
+      ["unsure","题面看懂了，但暂时拿不准该怎么做"]
+    ],
+    exclusive:new Set(["ready"]),
+    needsNote: choices => choices.includes("unclear") || choices.includes("unsure"),
+    requireNote:false,
+    noteLabel:"哪一处让你拿不准？",
+    placeholder:"可以写一个词或一句话。"
+  },
+  {
+    prompt:"哪些地方还需要再看？",
+    options:[
+      ["pass","六项都核对过，可以通过"],
+      ["family","和已用过的题太像，是否算新题需要确认"],
+      ["clarity","题意、单位或建模条件需要再看"],
+      ["status","该直接做还是先问，需要再看"],
+      ["math","数学模型、公式或结论需要再看"],
+      ["equivalence","其他同样正确的解法能否算对，需要再看"],
+      ["rules","保留原数、缺数先问、冲突先核对的规则需要再看"],
+      ["undecided","我暂时无法判断整道题"]
+    ],
+    exclusive:new Set(["pass","undecided"]),
+    needsNote: choices => choices.some(choice => choice !== "pass"),
+    requireNote:true,
+    noteLabel:"写一句理由或改法",
+    placeholder:"指出哪一点要改或拿不准，一句话就够。"
+  }
+];
+const storageKey = "model-review.zh.20261127.v1";
+const main = document.querySelector("#main");
+const sidebar = document.querySelector("#sidebar");
+const toggleSidebar = document.querySelector("#toggle-sidebar");
+const stageList = document.querySelector("#stages");
+const groupList = document.querySelector("#groups");
+const storageStatus = document.querySelector("#save-status");
+
+function freshState() {
+  return {
+    stage:0, index:0, view:"question", returnTo:"question",
+    responses:[{},{}],
+    reviewer:{code:"", developed:"", independent:"", note:""}
+  };
+}
+function restoreState() {
+  const blank = freshState();
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (!saved || !Array.isArray(saved.responses)) return blank;
+    for (const stage of [0,1]) {
+      const allowed = new Set(stages[stage].options.map(([key]) => key));
+      questions.forEach(question => {
+        const record = saved.responses[stage]?.[question.number];
+        if (!record || !Array.isArray(record.choices)) return;
+        const choices = [...new Set(record.choices.filter(key => allowed.has(key)))];
+        const exclusive = choices.find(key => stages[stage].exclusive.has(key));
+        blank.responses[stage][question.number] = {
+          choices:exclusive ? [exclusive] : choices,
+          note:typeof record.note === "string" ? record.note.slice(0,4000) : ""
+        };
+      });
+    }
+    blank.stage = saved.stage === 1 && firstUnfinished(0,blank) === -1 ? 1 : 0;
+    blank.index = Number.isInteger(saved.index) && saved.index >= 0 && saved.index < questions.length ? saved.index : 0;
+    const views = ["question","break","handoff","finish","pause"];
+    blank.view = views.includes(saved.view) ? saved.view : "question";
+    blank.returnTo = ["question","break","handoff","finish"].includes(saved.returnTo) ? saved.returnTo : "question";
+    if (blank.view === "handoff" && blank.stage !== 0) blank.view = "question";
+    if (blank.view === "finish" && (blank.stage !== 1 || firstUnfinished(1,blank) !== -1)) blank.view = "question";
+    for (const key of Object.keys(blank.reviewer)) {
+      if (typeof saved.reviewer?.[key] === "string") blank.reviewer[key] = saved.reviewer[key].slice(0,4000);
+    }
+  } catch (_) {
+    // A standalone file can still be completed when browser storage is unavailable.
+  }
+  return blank;
+}
+
+function response(stage, questionNumber, fromState) {
+  return fromState.responses[stage][questionNumber] || {choices:[],note:""};
+}
+function complete(stage, questionNumber, fromState) {
+  const record = response(stage,questionNumber,fromState);
+  return record.choices.length > 0 && (!stages[stage].requireNote ||
+    !stages[stage].needsNote(record.choices) || Boolean(record.note.trim()));
+}
+function firstUnfinished(stage, fromState) {
+  return questions.findIndex(question => !complete(stage,question.number,fromState));
+}
+
+let state = restoreState();
+let storageOkay = true;
+function save() {
+  try {
+    localStorage.setItem(storageKey,JSON.stringify(state));
+    storageOkay = true;
+  } catch (_) {
+    storageOkay = false;
+  }
+  storageStatus.textContent = storageOkay ? "已保存到此浏览器" : "浏览器无法保存，请保持页面打开";
+  storageStatus.classList.toggle("unavailable",!storageOkay);
+}
+
+function element(tag, className, content) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (content !== undefined) node.textContent = content;
+  return node;
+}
+function button(label, className, onClick, disabled) {
+  const node = element("button",className,label);
+  node.type = "button";
+  if (disabled) node.disabled = true;
+  if (onClick) node.addEventListener("click",onClick);
+  return node;
+}
+function counts(stage, groupIndex) {
+  const group = groupIndex === undefined ? questions : questions.slice(groupIndex*groupSize,(groupIndex+1)*groupSize);
+  return group.filter(question => complete(stage,question.number,state)).length;
+}
+function currentGroup() {return Math.floor(state.index/groupSize)}
+function refreshSidebar() {
+  stageList.replaceChildren();
+  stageNames.forEach((name,stage) => {
+    const row = element("div","stage" + (state.stage === stage ? " current" : ""));
+    if (state.stage === stage) row.setAttribute("aria-current","step");
+    row.append(element("span","stage-number",String(stage+1)),element("span","stage-title",name),
+      element("span","stage-progress",stage > state.stage ? "未开始" : counts(stage) + " / 60"));
+    stageList.append(row);
+  });
+  groupList.replaceChildren();
+  topics.forEach((name,group) => {
+    const node = button(name,"group" + (group === currentGroup() ? " current" : ""), () => {
+      const start = group*groupSize;
+      const openIndex = questions.findIndex((question,index) => index >= start && index < start+groupSize &&
+        !complete(state.stage,question.number,state));
+      if (state.view === "question" && currentGroup() === group) {
+        sidebar.classList.remove("open");
+        toggleSidebar.setAttribute("aria-expanded","false");
+        main.querySelector(".case-title")?.focus({preventScroll:true});
+        return;
+      }
+      navigate("question",openIndex < 0 ? start : openIndex);
+    },state.view === "pause");
+    if (group === currentGroup()) node.setAttribute("aria-current","true");
+    node.append(element("span","group-progress",counts(state.stage,group) + " / 10"));
+    groupList.append(node);
+  });
+}
+function hero() {
+  const group = currentGroup();
+  const top = element("section","hero");
+  const row = element("div","hero-line");
+  const labels = element("div");
+  labels.append(element("p","eyebrow","第 " + (state.stage+1) + " 部分 · " + stageNames[state.stage]),
+    element("h2",null,topics[group]));
+  row.append(labels,element("span","hero-count","第 " + (state.index%groupSize+1) + " / 10 题"));
+  const markers = element("nav","markers");
+  markers.setAttribute("aria-label","本组题目");
+  for (let i=0; i<groupSize; i++) {
+    const index = group*groupSize+i;
+    const done = complete(state.stage,index+1,state);
+    const item = button("", "marker" + (done ? " done" : "") + (state.index===index ? " active" : ""),
+      () => {if (index !== state.index) navigate("question",index)});
+    item.setAttribute("aria-label","第 " + (index+1) + " 题，" + (done ? "已答" : "未答完"));
+    item.title = item.getAttribute("aria-label");
+    if (index === state.index) item.setAttribute("aria-current","true");
+    markers.append(item);
+  }
+  top.append(row,markers);
+  return top;
+}
+function render(focus = false) {
+  refreshSidebar();
+  main.replaceChildren();
+  if (state.view === "question") renderQuestion();
+  if (state.view === "break") renderBreak();
+  if (state.view === "pause") renderPause();
+  if (state.view === "handoff") renderHandoff();
+  if (state.view === "finish") renderFinish();
+  if (focus) {
+    window.scrollTo(0,0);
+    main.querySelector("[data-focus]")?.focus({preventScroll:true});
+  }
+}
+function navigate(view,index = state.index) {
+  state.view = view;
+  state.index = index;
+  sidebar.classList.remove("open");
+  toggleSidebar.setAttribute("aria-expanded","false");
+  save();
+  render(true);
+}
+function pause() {
+  state.returnTo = state.view;
+  navigate("pause");
+}
+function changeChoices(record,key,checked,config) {
+  if (!checked) {
+    record.choices = record.choices.filter(choice => choice !== key);
+  } else if (config.exclusive.has(key)) {
+    record.choices = [key];
+  } else {
+    record.choices = [...record.choices.filter(choice => !config.exclusive.has(choice)),key];
+  }
+}
+function refreshMarkers() {
+  const markers = main.querySelectorAll(".marker");
+  markers.forEach((marker,i) => {
+    const number = currentGroup()*groupSize+i+1;
+    const done = complete(state.stage,number,state);
+    marker.classList.toggle("done",done);
+    marker.setAttribute("aria-label","第 " + number + " 题，" + (done ? "已答" : "未答完"));
+    marker.title = marker.getAttribute("aria-label");
+  });
+}
+function renderQuestion() {
+  const stage = state.stage;
+  const question = questions[state.index];
+  const config = stages[stage];
+  const record = response(stage,question.number,state);
+  const form = element("form","card test-question");
+  form.noValidate = true;
+  const heading = element("h3","case-title",question.task);
+  heading.tabIndex = -1;
+  heading.dataset.focus = "";
+  form.append(element("p","case-tag","第 " + String(question.number).padStart(2,"0") + " 题"),heading,
+    element("p","conditions",question.conditions));
+  if (stage === 1) {
+    const details = element("details","ref");
+    details.open = true;
+    details.append(element("summary",null,"待核对的参考解法"),element("p","ref-copy",question.reference));
+    form.append(details);
+  }
+  const fieldset = element("fieldset","choices");
+  const legend = element("legend",null,config.prompt);
+  legend.append(element("span","legend-hint","可选多项"));
+  const grid = element("div","option-grid");
+  const controls = config.options.map(([key,labelText],index) => {
+    const label = element("label","option");
+    const control = element("input");
+    control.type = "checkbox";
+    control.name = "choice";
+    control.id = "choice-" + index;
+    control.value = key;
+    label.append(control,element("span",null,labelText));
+    grid.append(label);
+    return {label,control,key};
+  });
+  fieldset.append(legend,grid);
+  form.append(fieldset);
+
+  const note = element("div","note");
+  const noteLabel = element("label","field-label",config.noteLabel);
+  noteLabel.htmlFor = "case-note";
+  noteLabel.append(element("small",null,config.requireNote ? "必填" : "选填"));
+  const area = element("textarea");
+  area.id = "case-note";
+  area.rows = 2;
+  area.maxLength = 4000;
+  area.placeholder = config.placeholder;
+  area.value = record.note;
+  note.append(noteLabel,area);
+  form.append(note);
+  const error = element("p","form-error");
+  error.id = "question-error";
+  error.setAttribute("role","alert");
+  error.hidden = true;
+  form.append(error);
+  const actions = element("div","actions");
+  const right = element("div","action-right");
+  const next = element("button","action primary",state.index === questions.length-1 ?
+    (stage === 0 ? "完成题面部分" : "完成解法部分") : "下一题");
+  next.type = "submit";
+  right.append(button("暂停","action quiet",pause),next);
+  actions.append(button("上一题","action",() => navigate("question",state.index-1),state.index===0),right);
+  form.append(actions);
+  main.append(hero(),form);
+
+  function synchronization() {
+    controls.forEach(({label,control,key}) => {
+      control.checked = record.choices.includes(key);
+      label.classList.toggle("selected",control.checked);
+    });
+    note.hidden = !config.needsNote(record.choices);
+    area.required = !note.hidden && config.requireNote;
+    area.disabled = note.hidden;
+  }
+  function updateProgress() {
+    state.responses[stage][question.number] = record;
+    save();
+    refreshSidebar();
+    refreshMarkers();
+  }
+  function hideError() {
+    error.hidden = true;
+    area.removeAttribute("aria-invalid");
+    fieldset.removeAttribute("aria-describedby");
+  }
+  controls.forEach(({control,key}) => {
+    control.addEventListener("change",() => {
+      changeChoices(record,key,control.checked,config);
+      synchronization();
+      hideError();
+      updateProgress();
+    });
+  });
+  area.addEventListener("input",() => {
+    record.note = area.value;
+    if (record.note.trim()) hideError();
+    updateProgress();
+  });
+  form.addEventListener("submit",event => {
+    event.preventDefault();
+    if (!complete(stage,question.number,state)) {
+      error.textContent = record.choices.length ? "请写一句你拿不准的地方、理由或改法。" : "先勾选至少一项，再继续。";
+      error.hidden = false;
+      if (record.choices.length) {
+        area.setAttribute("aria-invalid","true");
+        area.setAttribute("aria-describedby","question-error");
+        area.focus();
+      } else {
+        fieldset.setAttribute("aria-describedby","question-error");
+        controls[0].control.focus();
+      }
+      return;
+    }
+    if (state.index === questions.length-1) {
+      const incomplete = firstUnfinished(stage,state);
+      if (incomplete !== -1) {
+        navigate("question",incomplete);
+        const remaining = main.querySelector("#question-error");
+        remaining.textContent = "这一部分还有题目没填完，已跳到第一道未完成的题。";
+        remaining.hidden = false;
+        return;
+      }
+      navigate(stage === 0 ? "handoff" : "finish");
+      return;
+    }
+    const endOfGroup = question.number%groupSize === 0;
+    if (endOfGroup && counts(stage,currentGroup()) === groupSize) {
+      navigate("break");
+    } else {
+      navigate("question",state.index+1);
+    }
+  });
+  synchronization();
+}
+function screen(title, description, buttons) {
+  const panel = element("section","card center");
+  const heading = element("h2",null,title);
+  heading.tabIndex = -1;
+  heading.dataset.focus = "";
+  const actions = element("div","actions");
+  actions.append(...buttons);
+  panel.append(heading,element("p",null,description),actions);
+  main.append(panel);
+}
+function renderBreak() {
+  const group = currentGroup();
+  screen(topics[group] + "这组填好了",
+    "这一组的 10 道题已经保存。想歇一会儿，可以下次再继续。",
+    [button("开始" + topics[group+1],"action primary",() => navigate("question",(group+1)*groupSize)),
+      button("稍后继续","action",pause),
+      button("回到本组","action quiet",() => navigate("question"))]);
+}
+function renderHandoff() {
+  screen("题面部分填好了",
+    "接下来会看到参考解法。进入下一部分后，第一部分的答案会锁定。",
+    [button("开始核对解法","action primary",() => {
+      const incomplete = firstUnfinished(0,state);
+      if (incomplete !== -1) {
+        navigate("question",incomplete);
+        return;
+      }
+      state.stage = 1;
+      navigate("question",0);
+    }),button("回看题面答案","action",() => navigate("question")),button("稍后继续","action quiet",pause)]);
+}
+function renderPause() {
+  const message = storageOkay ?
+    "进度已经保存在这个浏览器。关闭页面后，用同一个浏览器重新打开这个 HTML 文件，可接着填。" :
+    "这个浏览器无法保存进度。请保持页面打开，休息好后点「继续填写」。";
+  screen("休息一下",message,[button("继续填写","action primary",() => navigate(state.returnTo))]);
+}
+function makeField({key,label,type,placeholder,required,wide}) {
+  const wrapper = element("div",wide ? "wide" : "");
+  const title = element("label","field-label",label);
+  title.htmlFor = "reviewer-" + key;
+  let field;
+  if (type === "select") {
+    field = element("select");
+    field.append(new Option("请选择",""),new Option("是","yes"),new Option("否","no"),new Option("不确定","unsure"));
+  } else if (type === "textarea") {
+    field = element("textarea");
+    field.rows = 3;
+    field.maxLength = 4000;
+  } else {
+    field = element("input");
+    field.type = "text";
+    field.autocomplete = "off";
+    field.maxLength = 60;
+  }
+  if (placeholder) field.placeholder = placeholder;
+  field.required = required;
+  field.id = title.htmlFor;
+  field.value = state.reviewer[key];
+  function keep() {
+    state.reviewer[key] = field.value;
+    save();
+  }
+  field.addEventListener("input",keep);
+  field.addEventListener("change",keep);
+  wrapper.append(title,field);
+  return {wrapper,field};
+}
+function renderFinish() {
+  const form = element("form","card finish");
+  const heading = element("h2",null,"两部分都填完了");
+  heading.tabIndex = -1;
+  heading.dataset.focus = "";
+  const fields = element("div","fields");
+  const code = makeField({key:"code",label:"审阅者编号",type:"text",placeholder:"填事先约好的编号",required:true,wide:true});
+  const independentOfDev = makeField({key:"developed",label:"我未参与这些题目的开发",type:"select",required:true});
+  const workedIndependently = makeField({key:"independent",label:"我独立填写，未看过其他审阅者的意见",type:"select",required:true});
+  const extra = makeField({key:"note",label:"其他意见（选填）",type:"textarea",wide:true});
+  fields.append(code.wrapper,independentOfDev.wrapper,workedIndependently.wrapper,extra.wrapper);
+  const actions = element("div","actions");
+  const download = element("button","action primary","下载答卷");
+  download.type = "submit";
+  const right = element("div","action-right");
+  right.append(button("暂停","action quiet",pause),download);
+  actions.append(button("回看解法判断","action",() => navigate("question")),right);
+  const status = element("p","download-status");
+  status.setAttribute("role","status");
+  status.hidden = true;
+  form.append(heading,element("p",null,"填写编号并确认后，下载答卷文件发给问卷发起人。"),fields,actions,status);
+  code.field.addEventListener("input",() => code.field.setCustomValidity(""));
+  form.addEventListener("submit",event => {
+    event.preventDefault();
+    if (!code.field.value.trim()) {
+      code.field.setCustomValidity("请填写审阅者编号。");
+      code.field.reportValidity();
+      return;
+    }
+    if (firstUnfinished(0,state) !== -1 || firstUnfinished(1,state) !== -1) return;
+    downloadAnswers();
+    status.textContent = "答卷已导出。请把下载的 CSV 文件发给问卷发起人。";
+    status.hidden = false;
+  });
+  main.append(form);
+}
+function csvCell(value) {
+  const string = String(value ?? "");
+  const safe = /^[\s\u200B]*[=+\-@]/u.test(string) ? "'" + string : string;
+  return '"' + safe.replaceAll('"','""') + '"';
+}
+function downloadAnswers() {
+  const headers = ["题号","题型","题面判断","题面说明","参考解法判断","参考解法说明",
+    "审阅者编号","未参与开发","独立填写","其他意见","答卷导出时间","问卷版本"];
+  const time = new Date().toISOString();
+  const confirmations = {yes:"是",no:"否",unsure:"不确定"};
+  const rows = questions.map(question => {
+    const records = stages.map((stage,index) => {
+      const record = response(index,question.number,state);
+      const selected = stage.options.filter(([key]) => record.choices.includes(key)).map(([,label]) => label);
+      return [selected.join(" / "),stage.needsNote(record.choices) ? record.note : ""];
+    });
+    return [question.number,question.topic,...records[0],...records[1],state.reviewer.code.trim(),
+      confirmations[state.reviewer.developed],confirmations[state.reviewer.independent],state.reviewer.note,time,"2026-11-27"];
+  });
+  const contents = [headers,...rows].map(row => row.map(csvCell).join(",")).join("\r\n");
+  const file = new Blob(["\ufeff",contents],{type:"text/csv;charset=utf-8"});
+  const url = URL.createObjectURL(file);
+  const identifier = state.reviewer.code.trim().replace(/[^\p{L}\p{N}_-]/gu,"-").slice(0,50) || "审阅者";
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "数学建模审阅答卷-" + identifier + ".csv";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url),3000);
+}
+
+toggleSidebar.addEventListener("click",() => {
+  const open = sidebar.classList.toggle("open");
+  toggleSidebar.setAttribute("aria-expanded",String(open));
+});
+save();
+render();
+</script>
+</body>
+</html>

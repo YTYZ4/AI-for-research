@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"ready\", \"questions\": [], \"model\": {\"task_type\": \"dynamics_input\", \"name\": \"\\u5c01\\u95ed\\u79cd\\u7fa4\\u8fde\\u7eedLogistic\\u589e\\u957f\", \"system\": \"logistic\", \"initial\": 100.0, \"rate\": 0.2, \"equilibrium\": 1000.5, \"duration\": 30.0, \"rate_unit\": \"1/day\", \"state_unit\": \"\\u4e2a\", \"duration_unit\": \"day\", \"assumptions\": [\"\\u5c01\\u95ed\\u79cd\\u7fa4\\uff0c\\u65e0\\u8fc1\\u5165\\u8fc1\\u51fa\\u3002\", \"\\u6309\\u8fde\\u7eedLogistic\\u6a21\\u578b dN/dt = r N (1 - N/K) \\u5efa\\u6a21\\u3002\", \"\\u73af\\u5883\\u5bb9\\u91cfK\\u4e3a\\u6052\\u5b9a\\u503c1000.5\\u4e2a\\uff0cK\\u662f\\u5e73\\u8861\\u503c\\uff0c\\u4e0d\\u662f\\u521d\\u503c\\u4e0a\\u9650\\u3002\", \"\\u521d\\u503cN(0)=100\\u4e2a\\uff0c\\u901f\\u7387r=0.2\\u6bcf\\u5929\\uff0c\\u6a21\\u62df\\u65f6\\u957f30\\u5929\\u3002\", \"\\u79cd\\u7fa4\\u6570\\u91cf\\u6309\\u8fde\\u7eed\\u5b9e\\u6570\\u5904\\u7406\\uff0c\\u5141\\u8bb8\\u5c0f\\u6570\\u4e2a\\u4f53\\u3002\"], \"source_quotes\": {\"initial\": \"\\u521d\\u59cb100\\u4e2a\", \"equilibrium\": \"\\u73af\\u5883\\u5bb9\\u91cf\\u6052\\u5b9a1000.5\\u4e2a\", \"rate\": \"\\u589e\\u957f\\u73870.2\\u6bcf\\u5929\", \"duration\": \"\\u6a21\\u62df0\\u523030\\u5929\"}}}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

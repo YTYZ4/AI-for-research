@@ -1,0 +1,286 @@
+{
+  "case": "T04",
+  "arm": "ledger_self_check",
+  "repeat": 1,
+  "step": 1,
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "核对生产计划的原题与当前候选模型，必要时修改；候选可能正确，正确时保持不变。\n只返回完整模型JSON，不输出答案或解释，不生成代码。保留A、B变量标识符，允许改模型内容。不要因为给了检查结果就假定一定有错，也不要把未检出视为正确证明。\n模型须符合以下Schema：\n{\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"variables\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"description\": {\"type\": \"string\"}, \"unit\": {\"type\": \"string\"}, \"kind\": {\"type\": \"string\", \"enum\": [\"integer\", \"continuous\"]}, \"lower\": {\"type\": \"number\"}, \"upper\": {\"type\": [\"number\", \"null\"]}}, \"required\": [\"name\", \"description\", \"unit\", \"kind\", \"lower\", \"upper\"], \"additionalProperties\": false}}, \"objective\": {\"type\": \"object\", \"properties\": {\"sense\": {\"type\": \"string\", \"enum\": [\"max\", \"min\"]}, \"terms\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"variable\": {\"type\": \"string\"}, \"coefficient\": {\"type\": \"number\"}}, \"required\": [\"variable\", \"coefficient\"], \"additionalProperties\": false}}, \"unit\": {\"type\": \"string\"}}, \"required\": [\"sense\", \"terms\", \"unit\"], \"additionalProperties\": false}, \"constraints\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"terms\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"variable\": {\"type\": \"string\"}, \"coefficient\": {\"type\": \"number\"}}, \"required\": [\"variable\", \"coefficient\"], \"additionalProperties\": false}}, \"sense\": {\"type\": \"string\", \"enum\": [\"<=\", \">=\", \"=\"]}, \"rhs\": {\"type\": \"number\"}, \"unit\": {\"type\": \"string\"}}, \"required\": [\"name\", \"terms\", \"sense\", \"rhs\", \"unit\"], \"additionalProperties\": false}}}, \"required\": [\"name\", \"assumptions\", \"variables\", \"objective\", \"constraints\"], \"additionalProperties\": false}"
+      },
+      {
+        "role": "user",
+        "content": "{\"problem\": \"一家工厂计划生产 A、B 两种产品，产量均为非负整数件。\\n每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；\\n每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。\\n本期最多有 100 小时工时、80 千克原料。没有其他约束。\\n请确定两种产品的产量，使本期总利润最大。\\n\", \"current_model\": {\"name\": \"生产计划\", \"assumptions\": [\"单位利润和资源消耗固定，收益与产量线性相加。\", \"仅考虑输入中列出的限制；现实条件完整性需用户确认。\"], \"variables\": [{\"name\": \"A\", \"description\": \"产品 A 产量\", \"unit\": \"件\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}, {\"name\": \"B\", \"description\": \"产品 B 产量\", \"unit\": \"件\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}], \"objective\": {\"sense\": \"max\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 40.0}, {\"variable\": \"B\", \"coefficient\": 30.0}], \"unit\": \"元\"}, \"constraints\": [{\"name\": \"工时\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1}, {\"variable\": \"B\", \"coefficient\": 1.0}], \"sense\": \"<=\", \"rhs\": 100.0, \"unit\": \"工时\"}, {\"name\": \"原料\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1.0}, {\"variable\": \"B\", \"coefficient\": 2.0}], \"sense\": \"<=\", \"rhs\": 80.0, \"unit\": \"原料\"}]}, \"solver_result\": {\"status\": \"optimal\", \"values\": {\"A\": 80.0, \"B\": -0.0}, \"objective\": 3200.0}, \"instruction\": \"请核对原题，必要时修改；正确时保持。\", \"source_ledger\": {\"version\": \"manual_production_v1\", \"provenance\": \"开发助手逐项按原题人工整理；非自动抽取，非独立人工复核\", \"problem_sha256\": \"a450a996e0da07b11eac1b917dc035439c110d407cc624b6dcc674ac82615427\", \"variables\": [{\"name\": \"A\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null, \"unit\": \"件\", \"quotes\": [\"一家工厂计划生产 A、B 两种产品，产量均为非负整数件。\"]}, {\"name\": \"B\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null, \"unit\": \"件\", \"quotes\": [\"一家工厂计划生产 A、B 两种产品，产量均为非负整数件。\"]}], \"objective\": {\"sense\": \"max\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 40}, {\"variable\": \"B\", \"coefficient\": 30}], \"unit\": \"元\", \"quotes\": [\"每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；\", \"每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。\", \"请确定两种产品的产量，使本期总利润最大。\"]}, \"constraints\": [{\"name\": \"工时\", \"sense\": \"<=\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 2}, {\"variable\": \"B\", \"coefficient\": 1}], \"rhs\": 100, \"unit\": \"小时\", \"quotes\": [\"每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；\", \"每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。\", \"本期最多有 100 小时工时、80 千克原料。没有其他约束。\"]}, {\"name\": \"原料\", \"sense\": \"<=\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1}, {\"variable\": \"B\", \"coefficient\": 2}], \"rhs\": 80, \"unit\": \"千克\", \"quotes\": [\"每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；\", \"每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。\", \"本期最多有 100 小时工时、80 千克原料。没有其他约束。\"]}], \"unit_aliases\": {\"工时\": \"小时\", \"小时\": \"小时\", \"原料\": \"千克\", \"千克\": \"千克\", \"件\": \"件\", \"元\": \"元\"}, \"allowed_assumptions\": [\"单位利润和资源消耗固定，收益与产量线性相加。\", \"仅考虑输入中列出的限制；现实条件完整性需用户确认。\"]}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false
+  },
+  "response": {
+    "model": "SIMULATED-NOT-API",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "message": {
+          "content": "{\"name\": \"\\u751f\\u4ea7\\u8ba1\\u5212\", \"assumptions\": [\"\\u5355\\u4f4d\\u5229\\u6da6\\u548c\\u8d44\\u6e90\\u6d88\\u8017\\u56fa\\u5b9a\\uff0c\\u6536\\u76ca\\u4e0e\\u4ea7\\u91cf\\u7ebf\\u6027\\u76f8\\u52a0\\u3002\", \"\\u4ec5\\u8003\\u8651\\u8f93\\u5165\\u4e2d\\u5217\\u51fa\\u7684\\u9650\\u5236\\uff1b\\u73b0\\u5b9e\\u6761\\u4ef6\\u5b8c\\u6574\\u6027\\u9700\\u7528\\u6237\\u786e\\u8ba4\\u3002\"], \"variables\": [{\"name\": \"A\", \"description\": \"\\u4ea7\\u54c1 A \\u4ea7\\u91cf\", \"unit\": \"\\u4ef6\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}, {\"name\": \"B\", \"description\": \"\\u4ea7\\u54c1 B \\u4ea7\\u91cf\", \"unit\": \"\\u4ef6\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}], \"objective\": {\"sense\": \"max\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 40.0}, {\"variable\": \"B\", \"coefficient\": 30.0}], \"unit\": \"\\u5143\"}, \"constraints\": [{\"name\": \"\\u5de5\\u65f6\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 2.0}, {\"variable\": \"B\", \"coefficient\": 1.0}], \"sense\": \"<=\", \"rhs\": 100.0, \"unit\": \"\\u5de5\\u65f6\"}, {\"name\": \"\\u539f\\u6599\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1.0}, {\"variable\": \"B\", \"coefficient\": 2.0}], \"sense\": \"<=\", \"rhs\": 80.0, \"unit\": \"\\u539f\\u6599\"}]}"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 10,
+      "total_tokens": 20
+    }
+  },
+  "error": null,
+  "before": {
+    "name": "生产计划",
+    "assumptions": [
+      "单位利润和资源消耗固定，收益与产量线性相加。",
+      "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+    ],
+    "variables": [
+      {
+        "name": "A",
+        "description": "产品 A 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      },
+      {
+        "name": "B",
+        "description": "产品 B 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      }
+    ],
+    "objective": {
+      "sense": "max",
+      "terms": [
+        {
+          "variable": "A",
+          "coefficient": 40.0
+        },
+        {
+          "variable": "B",
+          "coefficient": 30.0
+        }
+      ],
+      "unit": "元"
+    },
+    "constraints": [
+      {
+        "name": "工时",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 1
+          },
+          {
+            "variable": "B",
+            "coefficient": 1.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 100.0,
+        "unit": "工时"
+      },
+      {
+        "name": "原料",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 1.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 2.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 80.0,
+        "unit": "原料"
+      }
+    ]
+  },
+  "submission": {
+    "name": "生产计划",
+    "assumptions": [
+      "单位利润和资源消耗固定，收益与产量线性相加。",
+      "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+    ],
+    "variables": [
+      {
+        "name": "A",
+        "description": "产品 A 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      },
+      {
+        "name": "B",
+        "description": "产品 B 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      }
+    ],
+    "objective": {
+      "sense": "max",
+      "terms": [
+        {
+          "variable": "A",
+          "coefficient": 40.0
+        },
+        {
+          "variable": "B",
+          "coefficient": 30.0
+        }
+      ],
+      "unit": "元"
+    },
+    "constraints": [
+      {
+        "name": "工时",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 2.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 1.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 100.0,
+        "unit": "工时"
+      },
+      {
+        "name": "原料",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 1.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 2.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 80.0,
+        "unit": "原料"
+      }
+    ]
+  },
+  "current": {
+    "name": "生产计划",
+    "assumptions": [
+      "单位利润和资源消耗固定，收益与产量线性相加。",
+      "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+    ],
+    "variables": [
+      {
+        "name": "A",
+        "description": "产品 A 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      },
+      {
+        "name": "B",
+        "description": "产品 B 产量",
+        "unit": "件",
+        "kind": "integer",
+        "lower": 0,
+        "upper": null
+      }
+    ],
+    "objective": {
+      "sense": "max",
+      "terms": [
+        {
+          "variable": "A",
+          "coefficient": 40.0
+        },
+        {
+          "variable": "B",
+          "coefficient": 30.0
+        }
+      ],
+      "unit": "元"
+    },
+    "constraints": [
+      {
+        "name": "工时",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 2.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 1.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 100.0,
+        "unit": "工时"
+      },
+      {
+        "name": "原料",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 1.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 2.0
+          }
+        ],
+        "sense": "<=",
+        "rhs": 80.0,
+        "unit": "原料"
+      }
+    ]
+  },
+  "public_after": {
+    "status": "optimal",
+    "values": {
+      "A": 40.0,
+      "B": 20.0
+    },
+    "objective": 2200.0
+  },
+  "changes": [
+    {
+      "path": "/constraints/0/terms/0/coefficient",
+      "before": 1,
+      "after": 2.0
+    }
+  ],
+  "direct_corrections": 0,
+  "elapsed_seconds": 0.006187708990182728,
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

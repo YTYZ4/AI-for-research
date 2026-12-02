@@ -1,0 +1,28 @@
+{
+  "id": "86dc4e45-4139-4cba-a01a-d156ad8aea17",
+  "object": "chat.completion",
+  "created": 1792243666,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"原题给定环境容量K=0且明确不得替换该数值；Logistic模型要求K>0，K=0时方程退化且无法形成有效轨迹，因此无法按原参数求解。\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2618,
+    "completion_tokens": 59,
+    "total_tokens": 2677,
+    "prompt_tokens_details": {
+      "cached_tokens": 2304
+    },
+    "prompt_cache_hit_tokens": 2304,
+    "prompt_cache_miss_tokens": 314
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

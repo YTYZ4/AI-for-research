@@ -1,0 +1,28 @@
+{
+  "id": "3119d3da-1c3f-4a70-8aaf-d15cab17709a",
+  "object": "chat.completion",
+  "created": 1792243642,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"原题给定环境容量K为0个（另一记录K=0.0个，数值等价），Logistic模型要求K>0；且原题明确不得改动参数，因此无法在保持原参数的前提下给出轨迹及最终数量。\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2489,
+    "completion_tokens": 68,
+    "total_tokens": 2557,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 569
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

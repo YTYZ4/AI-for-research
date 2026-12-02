@@ -1,0 +1,10 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"ready\", \"questions\": [], \"model\": {\"facts\": {\"population\": \"1000\", \"beta\": \"0.3/day\", \"gamma\": \"0.1/day\", \"S0\": \"990\", \"I0\": \"10\", \"R0\": \"0\"}, \"formulation\": \"dS/dt=-beta*S*I/N\\uff1bdI/dt=beta*S*I/N-gamma*I\\uff1bdR/dt=gamma*I\\uff1b\\u603b\\u4eba\\u53e3\\u5b88\\u6052\\u3002\", \"assumptions\": []}}"
+      }
+    }
+  ]
+}

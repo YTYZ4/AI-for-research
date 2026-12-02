@@ -1,0 +1,4754 @@
+[
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/1/round_1.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 305,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1872
+    },
+    "tariff_usd": "0.0004638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/1/round_2.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 234,
+      "total_tokens": 1990,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1116
+    },
+    "tariff_usd": "0.00030972",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/3/round_1.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 1191
+    },
+    "tariff_usd": "0.000363186",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/3/round_2.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 234,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000170058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/2/round_1.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 393
+    },
+    "tariff_usd": "0.00020127",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/2/round_2.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 265
+    },
+    "tariff_usd": "0.000182454",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/2/round_1.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      },
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 732
+    },
+    "tariff_usd": "0.000295872",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/2/round_2.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/1/round_1.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 218,
+      "total_tokens": 1249,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000153738",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/1/round_2.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 218,
+      "total_tokens": 1235,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 377
+    },
+    "tariff_usd": "0.00018927",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/3/round_1.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 971,
+      "completion_tokens": 234,
+      "total_tokens": 1205,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 203
+    },
+    "tariff_usd": "0.000173154",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/3/round_2.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/3/round_1.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 305,
+      "total_tokens": 2134,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 933
+    },
+    "tariff_usd": "0.000325638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/3/round_2.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/2/round_1.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/2/round_2.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/3/round_1.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 218,
+      "total_tokens": 1251,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000154038",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/3/round_2.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 289,
+      "total_tokens": 1306,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.000213054",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/3/round_1.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/3/round_2.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/2/round_1.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1024
+      },
+      "prompt_cache_hit_tokens": 1024,
+      "prompt_cache_miss_tokens": 679
+    },
+    "tariff_usd": "0.000235722",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/2/round_2.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 791
+    },
+    "tariff_usd": "0.000294738",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/3/round_1.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/3/round_2.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/3/round_1.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/3/round_2.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/1/round_1.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 1061
+    },
+    "tariff_usd": "0.00029187",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/1/round_2.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/2/round_1.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1766,
+      "completion_tokens": 218,
+      "total_tokens": 1984,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 230
+    },
+    "tariff_usd": "0.000169908",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/2/round_2.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/1/round_1.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 305,
+      "total_tokens": 2134,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000212742",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/1/round_2.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/1/round_1.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/1/round_2.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/3/round_1.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 234,
+      "total_tokens": 1990,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000178008",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/3/round_2.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/2/round_1.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/2/round_2.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/1/round_1.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1766,
+      "completion_tokens": 234,
+      "total_tokens": 2000,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 230
+    },
+    "tariff_usd": "0.000179508",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/1/round_2.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 234,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000170058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/2/round_1.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 305,
+      "total_tokens": 2134,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000212742",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_diagnostic/2/round_2.json",
+    "case": "T08",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 234,
+      "total_tokens": 1990,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000178008",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/1/round_1.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/1/round_2.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/3/round_1.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 305,
+      "total_tokens": 2006,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 805
+    },
+    "tariff_usd": "0.000306438",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/3/round_2.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 234,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000170058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/1/round_1.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 218,
+      "total_tokens": 1974,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000168408",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_diagnostic/1/round_2.json",
+    "case": "T02",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 289,
+      "total_tokens": 2029,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 204
+    },
+    "tariff_usd": "0.000208608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/3/round_1.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1816,
+      "completion_tokens": 305,
+      "total_tokens": 2121,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 152
+    },
+    "tariff_usd": "0.000210792",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/3/round_2.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/2/round_1.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000212658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/2/round_2.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/2/round_1.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 234,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000163338",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/2/round_2.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/3/round_1.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 234,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000163338",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/3/round_2.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/1/round_1.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 234,
+      "total_tokens": 2106,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 208
+    },
+    "tariff_usd": "0.000176592",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/1/round_2.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/1/round_1.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1861,
+      "completion_tokens": 289,
+      "total_tokens": 2150,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 197
+    },
+    "tariff_usd": "0.000207942",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/1/round_2.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 289,
+      "total_tokens": 2029,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 204
+    },
+    "tariff_usd": "0.000208608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/1/round_1.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 218,
+      "total_tokens": 1249,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000153738",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/1/round_2.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 218,
+      "total_tokens": 1235,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.000170454",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/1/round_1.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1816,
+      "completion_tokens": 305,
+      "total_tokens": 2121,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 152
+    },
+    "tariff_usd": "0.000210792",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/1/round_2.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/2/round_1.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 971,
+      "completion_tokens": 234,
+      "total_tokens": 1205,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 203
+    },
+    "tariff_usd": "0.000173154",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/2/round_2.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/1/round_1.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 305,
+      "total_tokens": 2116,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 915
+    },
+    "tariff_usd": "0.000322938",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/1/round_2.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/2/round_1.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 218,
+      "total_tokens": 2090,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 208
+    },
+    "tariff_usd": "0.000166992",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/2/round_2.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 289,
+      "total_tokens": 2029,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 204
+    },
+    "tariff_usd": "0.000208608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/1/round_1.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/1/round_2.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/3/round_1.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/3/round_2.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/1/round_1.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/1/round_2.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/1/round_1.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000212658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/1/round_2.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 234,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000170058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/3/round_1.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 218,
+      "total_tokens": 1249,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000153738",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/3/round_2.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 218,
+      "total_tokens": 1235,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.000170454",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/3/round_1.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000212658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/3/round_2.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 234,
+      "total_tokens": 1937,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000170058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/3/round_1.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1766,
+      "completion_tokens": 218,
+      "total_tokens": 1984,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 230
+    },
+    "tariff_usd": "0.000169908",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/ledger_self_check/3/round_2.json",
+    "case": "T08",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/2/round_1.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 305,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 208
+    },
+    "tariff_usd": "0.000219192",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/2/round_2.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/3/round_1.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_self_check/3/round_2.json",
+    "case": "T06",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/3/round_1.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 234,
+      "total_tokens": 2045,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 147
+    },
+    "tariff_usd": "0.000167442",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/3/round_2.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/2/round_1.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1816,
+      "completion_tokens": 305,
+      "total_tokens": 2121,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 152
+    },
+    "tariff_usd": "0.000210792",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_diagnostic/2/round_2.json",
+    "case": "T05",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/2/round_1.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 218,
+      "total_tokens": 1859,
+      "prompt_tokens_details": {
+        "cached_tokens": 1408
+      },
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 233
+    },
+    "tariff_usd": "0.000169974",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/2/round_2.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/2/round_1.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 305,
+      "total_tokens": 2116,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 147
+    },
+    "tariff_usd": "0.000210042",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_diagnostic/2/round_2.json",
+    "case": "T03",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/3/round_1.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1096,
+      "completion_tokens": 234,
+      "total_tokens": 1330,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 200
+    },
+    "tariff_usd": "0.000173088",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/3/round_2.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/3/round_1.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 234,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000163338",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/self_check/3/round_2.json",
+    "case": "T04",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/1/round_1.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/ledger_self_check/1/round_2.json",
+    "case": "T05",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/1/round_1.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/self_check/1/round_2.json",
+    "case": "T01",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/2/round_1.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_self_check/2/round_2.json",
+    "case": "T04",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 218,
+      "total_tokens": 1905,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000158058",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/3/round_1.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 305,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 208
+    },
+    "tariff_usd": "0.000219192",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T04/ledger_diagnostic/3/round_2.json",
+    "case": "T04",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/1/round_1.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1096,
+      "completion_tokens": 234,
+      "total_tokens": 1330,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 200
+    },
+    "tariff_usd": "0.000173088",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/1/round_2.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/1/round_1.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 234,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000163338",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/1/round_2.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/1/round_1.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 218,
+      "total_tokens": 1251,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000154038",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/self_check/1/round_2.json",
+    "case": "T02",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 289,
+      "total_tokens": 1306,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.000213054",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/1/round_1.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/1/round_2.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/3/round_1.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1861,
+      "completion_tokens": 289,
+      "total_tokens": 2150,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 197
+    },
+    "tariff_usd": "0.000207942",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/3/round_2.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 289,
+      "total_tokens": 2029,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 204
+    },
+    "tariff_usd": "0.000208608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/2/round_1.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000212658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T02/ledger_self_check/2/round_2.json",
+    "case": "T02",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/1/round_1.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 971,
+      "completion_tokens": 234,
+      "total_tokens": 1205,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 203
+    },
+    "tariff_usd": "0.000173154",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/self_check/1/round_2.json",
+    "case": "T03",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/3/round_1.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1872,
+      "completion_tokens": 305,
+      "total_tokens": 2177,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 208
+    },
+    "tariff_usd": "0.000219192",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_diagnostic/3/round_2.json",
+    "case": "T07",
+    "arm": "ledger_diagnostic",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/2/round_1.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 234,
+      "total_tokens": 1265,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000163338",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/self_check/2/round_2.json",
+    "case": "T07",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/2/round_1.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1031,
+      "completion_tokens": 218,
+      "total_tokens": 1249,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 135
+    },
+    "tariff_usd": "0.000153738",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/self_check/2/round_2.json",
+    "case": "T06",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1017,
+      "completion_tokens": 218,
+      "total_tokens": 1235,
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      },
+      "prompt_cache_hit_tokens": 768,
+      "prompt_cache_miss_tokens": 249
+    },
+    "tariff_usd": "0.000170454",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/2/round_1.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T05/self_check/2/round_2.json",
+    "case": "T05",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/3/round_1.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 305,
+      "total_tokens": 1946,
+      "prompt_tokens_details": {
+        "cached_tokens": 1408
+      },
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 233
+    },
+    "tariff_usd": "0.000222174",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/3/round_2.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/2/round_1.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 234,
+      "total_tokens": 1990,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000178008",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_diagnostic/2/round_2.json",
+    "case": "T01",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1756,
+      "completion_tokens": 305,
+      "total_tokens": 2061,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 220
+    },
+    "tariff_usd": "0.000220608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/1/round_1.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1641,
+      "completion_tokens": 305,
+      "total_tokens": 1946,
+      "prompt_tokens_details": {
+        "cached_tokens": 1408
+      },
+      "prompt_cache_hit_tokens": 1408,
+      "prompt_cache_miss_tokens": 233
+    },
+    "tariff_usd": "0.000222174",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T03/ledger_self_check/1/round_2.json",
+    "case": "T03",
+    "arm": "ledger_self_check",
+    "repeat": 1,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/2/round_1.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 218,
+      "total_tokens": 1919,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 165
+    },
+    "tariff_usd": "0.000160158",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T07/ledger_self_check/2/round_2.json",
+    "case": "T07",
+    "arm": "ledger_self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1687,
+      "completion_tokens": 289,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 151
+    },
+    "tariff_usd": "0.000200658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/2/round_1.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1096,
+      "completion_tokens": 234,
+      "total_tokens": 1330,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 200
+    },
+    "tariff_usd": "0.000173088",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T08/self_check/2/round_2.json",
+    "case": "T08",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1033,
+      "completion_tokens": 234,
+      "total_tokens": 1267,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 137
+    },
+    "tariff_usd": "0.000163638",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "工时",
+      "原料"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/2/round_1.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1861,
+      "completion_tokens": 289,
+      "total_tokens": 2150,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664
+      },
+      "prompt_cache_hit_tokens": 1664,
+      "prompt_cache_miss_tokens": 197
+    },
+    "tariff_usd": "0.000207942",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T06/ledger_diagnostic/2/round_2.json",
+    "case": "T06",
+    "arm": "ledger_diagnostic",
+    "repeat": 2,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1740,
+      "completion_tokens": 289,
+      "total_tokens": 2029,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 204
+    },
+    "tariff_usd": "0.000208608",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/3/round_1.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 1,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 305,
+      "total_tokens": 2008,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000212658",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  },
+  {
+    "path": "outputs/three_arm_prepared/20261017_v1/T01/ledger_self_check/3/round_2.json",
+    "case": "T01",
+    "arm": "ledger_self_check",
+    "repeat": 3,
+    "step": 2,
+    "error": null,
+    "usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 218,
+      "total_tokens": 1921,
+      "prompt_tokens_details": {
+        "cached_tokens": 1536
+      },
+      "prompt_cache_hit_tokens": 1536,
+      "prompt_cache_miss_tokens": 167
+    },
+    "tariff_usd": "0.000160458",
+    "response_model": "deepseek-flash",
+    "fingerprint": "e72d3c7f663d3e1383b00b3884cb4501",
+    "post_diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "assumptions_match": true,
+    "units": [
+      "小时",
+      "千克"
+    ]
+  }
+]

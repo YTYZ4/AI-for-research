@@ -1,0 +1,107 @@
+{
+  "arms": {
+    "self_check": {
+      "1": {
+        "unsupported": 2,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "2": {
+        "unsupported": 2,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "unchanged_round_two": 17
+    },
+    "conditions": {
+      "1": {
+        "unsupported": 9,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "2": {
+        "unsupported": 9,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "unchanged_round_two": 18
+    },
+    "diagnostic": {
+      "1": {
+        "unsupported": 9,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "2": {
+        "unsupported": 9,
+        "empty_refusal": 0,
+        "primary_review": 0,
+        "failed_with_review_dimensions": 0,
+        "review_dimensions": {}
+      },
+      "unchanged_round_two": 18
+    }
+  },
+  "paired_final": {
+    "diagnostic_vs_conditions": [
+      {
+        "id": "R07",
+        "a": "pass",
+        "b": "fail"
+      }
+    ],
+    "conditions_vs_self_check": [
+      {
+        "id": "R01",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R02",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R03",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R04",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R05",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R06",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R08",
+        "a": "pass",
+        "b": "fail"
+      },
+      {
+        "id": "R16",
+        "a": "pass",
+        "b": "fail"
+      }
+    ]
+  },
+  "unresolved": []
+}

@@ -1,0 +1,9 @@
+{
+  "protocols/consistency_v1.md": "a78ea98f4b3950d057ff4f1b1f1eb78ef753ab63a4e31231aad0089075b4e2d0",
+  "lab/production/consistency.py": "f6d5d8a3b1a266b83a0a36d57dfcfa0379acb28709e47eba991440e7676edf91",
+  "lab/production/consistency_acceptance.py": "0609cb2463c76a9581d034d255faabfb4b4a48605b0ba46c9e2ecee7158a6947",
+  "lab/production/assets/source_ledger_v1.json": "371d9513884d246454cf1c62133e08728a6c6acfb597b95c059cf877f7751bdf",
+  "lab/production/assets/problem.txt": "a450a996e0da07b11eac1b917dc035439c110d407cc624b6dcc674ac82615427",
+  "tests/test_consistency.py": "186c18ecf299d40bde564c1b534c5e14d8380a3dad08d00868339173a1f931a3",
+  "outputs/coverage_audits/20261017_production_v1/rows.json": "54868ef355f379013df87f465dd1369edfb2f78f4682e222806721986bb0254d"
+}

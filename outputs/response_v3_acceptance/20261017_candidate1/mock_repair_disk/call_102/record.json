@@ -1,0 +1,48 @@
+{
+  "id": "DEVELOPMENT_MOCK_15",
+  "arm": "self_check",
+  "repeat": 1,
+  "step": 2,
+  "before": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "assumptions": []
+    }
+  },
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "assumptions": []
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "assumptions": []
+    }
+  },
+  "error": null,
+  "usage": null,
+  "direct_corrections": 0
+}

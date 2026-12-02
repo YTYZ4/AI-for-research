@@ -1,0 +1,10 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"ready\", \"questions\": [], \"model\": {\"facts\": {\"A\": \"2day\", \"B_after_A\": \"3day\", \"C_after_A\": \"1day\"}, \"formulation\": \"A\\u6700\\u65e9\\u5b8c\\u62102\\uff1bB\\u5b8c\\u62105\\uff1bC\\u5b8c\\u62103\\uff1b\\u9879\\u76ee\\u5de5\\u671f5\\u5929\\uff0c\\u5173\\u952e\\u8def\\u5f84A-B\\u3002\", \"assumptions\": []}}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "file": "普通审阅表_A.xlsx",
+      "cases": 60,
+      "examples": 2,
+      "all_choices_blank": true,
+      "uncertainty_options_present": true,
+      "formula_free": true
+    },
+    {
+      "file": "普通审阅表_B.xlsx",
+      "cases": 60,
+      "examples": 2,
+      "all_choices_blank": true,
+      "uncertainty_options_present": true,
+      "formula_free": true
+    },
+    {
+      "file": "专业数学预审_待分配.xlsx",
+      "cases": 60,
+      "examples": 2,
+      "all_choices_blank": true,
+      "uncertainty_options_present": true,
+      "formula_free": true
+    }
+  ],
+  "ordinary_does_not_approve_math": true,
+  "real_reviews": 0
+}

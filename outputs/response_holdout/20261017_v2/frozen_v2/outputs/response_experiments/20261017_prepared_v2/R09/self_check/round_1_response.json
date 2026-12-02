@@ -1,0 +1,28 @@
+{
+  "id": "536a3be9-6776-4ecf-acc9-22ecf7fd6f27",
+  "object": "chat.completion",
+  "created": 1792243503,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"原题给定环境容量K=0，而连续Logistic模型要求K>0；该参数与模型定义冲突，且不允许修改参数或索要替代值，因此无法建立有效模型。\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2191,
+    "completion_tokens": 59,
+    "total_tokens": 2250,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 271
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

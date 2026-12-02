@@ -1,75 +1,45 @@
-# 数学建模实验
+# 数学建模助手
 
-用大模型把题目转成数学模型，再用本地程序求解和检查。目前支持优化、拟合、动态系统和图网络，命令行助手版本为 **0.11.10**。
+把一道文字题转成数学模型，在本地求解，再逐项检查答案。命令行助手支持生产与运输、曲线拟合、动态系统和图网络中的基础题型。
 
-现在的重点是研究：**同一份初稿下，程序检查反馈是否比 AI 自查更容易修好错误？** 暂不扩题，也不继续逐条打补丁。
+## 最近做出了什么
 
-生产计划小实验已完成。两组都修好了三个错误版本，暂未观察到程序反馈的额外收益。这里只用了一个开发题，不能作为新题泛化结论。详见[实验报告](docs/pilot.md)和[实验协议](protocols/pilot_v1.md)。
+- **做了三组改错实验。** 给 AI 同样的 9 份错误初稿，让它自己检查，修好了 1 份。给它一张原题条件表，修好了 8 份。再让程序指出具体错误，修好了 9 份。另有 9 份正确初稿作对照，未观察到改错。程序多修好 1 份的结果还要在新题上验证。[实验结果](docs/response_v2_results.md)
+- **准备了 60 道新题。** 涵盖排班、选址、生成树、检测概率、排队和几何。36 道有完整条件，24 道需要补充或核对信息。已经用程序核对参考解和待澄清的条件，正式实验还在等独立审阅。[阶段报告](docs/progress.md) · [题库](lab/responses_v3/assets/holdout_frame_candidate3.json)
 
-## 从这里看
+## 跑一次演示
 
-| 目录 | 内容 |
-|---|---|
-| `assistant` | 建模助手、求解器和检查逻辑 |
-| `lab/production` | 生产计划双组修复实验 |
-| `evaluation` | 开发回归和评分程序 |
-| `examples` | 开发题、数据和边界样例 |
-| `tests` | 本地测试 |
-| `docs` | 计划、报告、评分说明；旧回归报告在 `history` |
-| `protocols` | 实验和回归协议 |
-| `outputs` | 原始响应、结果、失败记录与冻结快照 |
-| `archive` | 前期 A1/A2 材料的可恢复归档 |
-
-## 使用
-
-在项目根目录执行；本机已有 `.venv` 可以直接使用。新安装使用 Python 3.13（本机验证版本）：
+在仓库根目录运行。首次安装用 Python 3.13 创建环境。已有 `.venv` 时，直接运行第三行。
 
 ```bash
-python3 -m venv .venv
+python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
+.venv/bin/python -m assistant --demo
 ```
 
-自由输入题目（会调用 API）：
+这个例子在本地计算工厂怎么排产。最优方案是 A 做 40 件、B 做 20 件，利润 2200 元。追加「A 最多做 20 件」后，方案变成 A 做 20 件、B 做 30 件，利润 1700 元。终端会打印报告位置，打开其中的 `report.md` 就能看每条约束的检查结果。[演示题目](examples/production/problem.txt)
+
+想自己输入一道题，可以用下面的交互模式。第一次使用时先配置 DeepSeek 密钥。输入题目后空一行提交，会产生模型调用费用。
 
 ```bash
+.venv/bin/python -m assistant.configure --provider deepseek
 .venv/bin/python -m assistant --backend deepseek --interactive
 ```
 
-读取问题文件（会调用 API）：
+## 去哪里找
 
-```bash
-.venv/bin/python -m assistant --backend deepseek --problem examples/transport/problem.txt
-```
+| 想做什么 | 入口 |
+|---|---|
+| 看助手怎样读题、求解、写报告 | [助手源码导览](assistant/modules.md) · [使用手册](assistant/README.md) |
+| 换一道题跑 | [示例与数据](examples/README.md) |
+| 看改错实验怎么做 | [实验代码](lab/README.md) · [实验方案](protocols/) |
+| 看研究进展、准备结题材料 | [阶段报告](docs/progress.md) · [全部报告](docs/README.md) |
+| 核对某次实验的数字或原始回答 | [实验记录索引](outputs/README.md) |
+| 查评测程序或单元测试 | [评测代码](evaluation/README.md) · [测试](tests/) |
+| 找前期图像算法项目 | [A1/A2 归档说明](archive/README.md) |
 
-[使用说明](assistant/README.md)包含配置与更多输入方式。本机 API 配置保存在项目之外，整理目录不会改变它；密钥不提交 GitHub。
-
-## 检查和实验
-
-本地测试，不调用真实 API：
+运行本地测试
 
 ```bash
 .venv/bin/python -m unittest discover -s tests -q
 ```
-
-生产计划修复实验（固定 48 次真实调用；每次另建结果目录）：
-
-```bash
-.venv/bin/python -m lab.production.experiment
-```
-
-完整开发回归（会真实调用 API）：
-
-```bash
-.venv/bin/python -m evaluation.full
-```
-
-[最近实验的证据](outputs/research_pilots/20261017_003738_6f89af40/summary.md)保留每次请求、响应、模型差异和独立评分。程序直接修正与 AI 反馈修复分开统计；历史回归的原始、格式修复后、本地处理后三个口径也不合并。
-
-## 文档与旧材料
-
-- [当前计划](docs/plan.md)、[交付清单](docs/delivery.md)、[题库说明](docs/tasks.md)、[评分规则](docs/scoring.md)
-- [历史回归报告](docs/history/README.md)
-- [旧 A1/A2 材料及恢复方法](archive/README.md)
-- [目录整理说明](docs/layout.md)、[旧路径对应表](docs/paths.json)
-
-原始证据中的批次号、文件名和内容保持原样。它们记录当时的运行环境，不随当前目录改名而改写；阅读旧路径时可查对应表。

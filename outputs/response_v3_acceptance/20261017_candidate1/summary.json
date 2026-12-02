@@ -1,0 +1,24 @@
+{
+  "version": "v3_candidate1",
+  "offline_implementation_checks": "passed",
+  "mock_calls": 324,
+  "real_api_calls": 0,
+  "development_families": 2,
+  "holdout_candidate_families": 6,
+  "candidate_problems": 60,
+  "natural_drafts": 0,
+  "independent_reference_approvals": 0,
+  "independent_response_reviews": 0,
+  "ready_to_collect": false,
+  "ready_for_324": false,
+  "blockers": [
+    "60题的独立族划分与参考预审未签署",
+    "尚未签署并冻结获批真实采集批次",
+    "自然初稿及9/9盲审标签尚不存在"
+  ],
+  "limits": [
+    "文字建模实验，不是新增可执行求解器",
+    "程序仅确认有限违规，数学语义需独立评审",
+    "落盘调用器已用模拟transport验收，真实服务尚未调用"
+  ]
+}

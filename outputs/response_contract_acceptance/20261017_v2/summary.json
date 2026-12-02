@@ -1,0 +1,11 @@
+{
+  "cases": 41,
+  "passed": 41,
+  "natural_errors": 9,
+  "correct_controls": 9,
+  "boundaries": 2,
+  "challenges": 21,
+  "api_calls": 0,
+  "failures": [],
+  "limits": "开发验收；非独立作者或通用自然语言语义评审；诊断器不完整核对附加假设，裁判对改写假设转人工复核。"
+}

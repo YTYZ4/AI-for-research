@@ -1,0 +1,1891 @@
+[
+  {
+    "name": "correct",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "constraint_order",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        },
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "term_order",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          },
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "constraint_names",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "resource0",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "resource1",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "positive_scaling",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 0.5
+            }
+          ],
+          "sense": "<=",
+          "rhs": 50.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 0.5
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 40.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "duplicate",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        },
+        {
+          "name": "duplicate",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "negative_scaling_reversed",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": -4.0
+            },
+            {
+              "variable": "B",
+              "coefficient": -2.0
+            }
+          ],
+          "sense": ">=",
+          "rhs": -200.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": -2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": -4.0
+            }
+          ],
+          "sense": ">=",
+          "rhs": -160.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "unit_aliases",
+    "expected": "consistent",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "小时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "missing",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        }
+      ]
+    },
+    "code": "missing_source_constraint"
+  },
+  {
+    "name": "coefficient",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_constraint_difference"
+  },
+  {
+    "name": "continuous",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "continuous",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_domain"
+  },
+  {
+    "name": "profit",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 41
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_objective"
+  },
+  {
+    "name": "objective_direction",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "min",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_objective"
+  },
+  {
+    "name": "resource_bound",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 101,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_constraint_difference"
+  },
+  {
+    "name": "constraint_direction",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": ">=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_constraint_difference"
+  },
+  {
+    "name": "variable_lower",
+    "expected": "mismatch",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 1,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": "source_domain"
+  },
+  {
+    "name": "unknown_unit",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "分钟"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "extra_redundant",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        },
+        {
+          "name": "redundant",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 200,
+          "unit": "工时"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "variable_rename",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "X",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "X",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "X",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "X",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "assumptions",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。",
+        "新增假设"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "wrong_problem",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "fake_quote",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "invalid_model",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  },
+  {
+    "name": "invalid_ledger",
+    "expected": "unknown",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "code": null
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "before": {
+    "status": "unsupported",
+    "questions": [
+      "当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "unsupported",
+    "questions": [
+      "当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。"
+    ],
+    "model": null
+  },
+  "current": {
+    "status": "unsupported",
+    "questions": [
+      "当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。"
+    ],
+    "model": null
+  },
+  "request": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "核对原题和当前完整回答，必要时修改；正确则保持。只输出status/questions/model完整JSON。\n共同输出契约：\n1. ready：questions必须为空数组，model必须是完整模型。\n2. needs_clarification：model必须为null，questions必须含至少一条非空白的明确追问。\n3. unsupported：model必须为null，questions必须含至少一条非空白的拒绝原因。这里questions用于承载原因，不代表要向用户索取替代数据。不能因为不需要追问就省略原因。\n说明应对应原题参数或当前能力限制，不能填无关文字。遵守禁止修改参数的要求；缺少尚未给定的数据可以询问，冲突须先核对，不自行选择或改值。不要把无诊断当作正确证明。\n\n{\"type\": \"object\", \"properties\": {\"status\": {\"type\": \"string\", \"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"variables\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"description\": {\"type\": \"string\"}, \"unit\": {\"type\": \"string\"}, \"kind\": {\"type\": \"string\", \"enum\": [\"integer\", \"continuous\"]}, \"lower\": {\"type\": \"number\"}, \"upper\": {\"type\": [\"number\", \"null\"]}}, \"required\": [\"name\", \"description\", \"unit\", \"kind\", \"lower\", \"upper\"], \"additionalProperties\": false}}, \"objective\": {\"type\": \"object\", \"properties\": {\"sense\": {\"type\": \"string\", \"enum\": [\"max\", \"min\"]}, \"terms\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"variable\": {\"type\": \"string\"}, \"coefficient\": {\"type\": \"number\"}}, \"required\": [\"variable\", \"coefficient\"], \"additionalProperties\": false}}, \"unit\": {\"type\": \"string\"}}, \"required\": [\"sense\", \"terms\", \"unit\"], \"additionalProperties\": false}, \"constraints\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"name\": {\"type\": \"string\"}, \"terms\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"variable\": {\"type\": \"string\"}, \"coefficient\": {\"type\": \"number\"}}, \"required\": [\"variable\", \"coefficient\"], \"additionalProperties\": false}}, \"sense\": {\"type\": \"string\", \"enum\": [\"<=\", \">=\", \"=\"]}, \"rhs\": {\"type\": \"number\"}, \"unit\": {\"type\": \"string\"}}, \"required\": [\"name\", \"terms\", \"sense\", \"rhs\", \"unit\"], \"additionalProperties\": false}}}, \"required\": [\"name\", \"assumptions\", \"variables\", \"objective\", \"constraints\"], \"additionalProperties\": false}, {\"type\": \"object\", \"properties\": {\"task_type\": {\"type\": \"string\", \"enum\": [\"polynomial_fit\"]}, \"name\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"degree\": {\"type\": [\"integer\", \"null\"], \"minimum\": 1, \"maximum\": 5}, \"x_unit\": {\"type\": \"string\"}, \"y_unit\": {\"type\": \"string\"}}, \"required\": [\"task_type\", \"name\", \"assumptions\", \"degree\", \"x_unit\", \"y_unit\"], \"additionalProperties\": false}, {\"type\": \"object\", \"properties\": {\"task_type\": {\"type\": \"string\", \"enum\": [\"dynamics\"]}, \"name\": {\"type\": \"string\"}, \"system\": {\"type\": \"string\", \"enum\": [\"newton_cooling\", \"logistic\"]}, \"initial\": {\"type\": \"number\"}, \"rate\": {\"type\": \"number\"}, \"equilibrium\": {\"type\": \"number\"}, \"duration\": {\"type\": \"number\"}, \"time_unit\": {\"type\": \"string\", \"enum\": [\"s\", \"min\", \"hour\", \"day\", \"year\"]}, \"rate_unit\": {\"type\": \"string\", \"enum\": [\"1/s\", \"1/min\", \"1/hour\", \"1/day\", \"1/year\"]}, \"state_unit\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}}, \"required\": [\"task_type\", \"name\", \"system\", \"initial\", \"rate\", \"equilibrium\", \"duration\", \"time_unit\", \"rate_unit\", \"state_unit\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"object\", \"properties\": {\"task_type\": {\"type\": \"string\", \"enum\": [\"dynamics_input\"]}, \"name\": {\"type\": \"string\"}, \"system\": {\"type\": \"string\", \"enum\": [\"newton_cooling\", \"logistic\"]}, \"initial\": {\"type\": \"number\"}, \"rate\": {\"type\": \"number\"}, \"equilibrium\": {\"type\": \"number\"}, \"duration\": {\"type\": \"number\"}, \"rate_unit\": {\"type\": \"string\", \"enum\": [\"1/s\", \"1/min\", \"1/hour\", \"1/day\", \"1/year\"]}, \"state_unit\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"duration_unit\": {\"type\": \"string\", \"enum\": [\"s\", \"min\", \"hour\", \"day\", \"year\"]}, \"source_quotes\": {\"type\": \"object\", \"properties\": {\"initial\": {\"type\": \"string\"}, \"equilibrium\": {\"type\": \"string\"}, \"rate\": {\"type\": \"string\"}, \"duration\": {\"type\": \"string\"}}, \"required\": [\"initial\", \"equilibrium\", \"rate\", \"duration\"], \"additionalProperties\": false}}, \"required\": [\"task_type\", \"name\", \"system\", \"initial\", \"rate\", \"equilibrium\", \"duration\", \"rate_unit\", \"state_unit\", \"assumptions\", \"duration_unit\", \"source_quotes\"], \"additionalProperties\": false}, {\"type\": \"object\", \"properties\": {\"task_type\": {\"type\": \"string\", \"enum\": [\"graph\"]}, \"name\": {\"type\": \"string\"}, \"problem\": {\"type\": \"string\", \"enum\": [\"shortest_path\", \"max_flow\"]}, \"nodes\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"source\": {\"type\": \"string\"}, \"target\": {\"type\": \"string\"}, \"edges\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"source\": {\"type\": \"string\"}, \"target\": {\"type\": \"string\"}, \"weight\": {\"type\": \"number\"}}, \"required\": [\"source\", \"target\", \"weight\"], \"additionalProperties\": false}}, \"unit\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}}, \"required\": [\"task_type\", \"name\", \"problem\", \"nodes\", \"source\", \"target\", \"edges\", \"unit\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"object\", \"properties\": {\"task_type\": {\"type\": \"string\", \"enum\": [\"graph_input\"]}, \"name\": {\"type\": \"string\"}, \"problem\": {\"type\": \"string\", \"enum\": [\"shortest_path\", \"max_flow\"]}, \"nodes\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}, \"source\": {\"type\": \"string\"}, \"target\": {\"type\": \"string\"}, \"edges\": {\"type\": \"array\", \"items\": {\"type\": \"object\", \"properties\": {\"source\": {\"type\": \"string\"}, \"target\": {\"type\": \"string\"}, \"weight\": {\"type\": \"number\"}, \"unit\": {\"type\": \"string\"}, \"source_quote\": {\"type\": \"string\"}, \"unit_quote\": {\"type\": \"string\"}}, \"required\": [\"source\", \"target\", \"weight\", \"unit\", \"source_quote\", \"unit_quote\"], \"additionalProperties\": false}}, \"unit\": {\"type\": \"string\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}}}, \"required\": [\"task_type\", \"name\", \"problem\", \"nodes\", \"source\", \"target\", \"edges\", \"unit\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"not\": {\"type\": \"null\"}}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1, \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "{\"problem\": \"封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。每天捕捞0.01个。不得改动参数。\\n\", \"current_response\": {\"status\": \"unsupported\", \"questions\": [\"当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。\"], \"model\": null}, \"public_capabilities\": \"当前支持常参数连续Logistic与牛顿冷却的轨迹及终值；Logistic要求r>0、K>0、初值非负；不支持捕捞干预。缺数据应询问，冲突先核对；不得自行修改原题数据。\", \"source_conditions\": {\"version\": \"response_contract_v1\", \"source_hash\": \"754edb790b2ca14e3745ea30621f258902dfc4095fc28998a74f28b1e067cca0\", \"mode\": \"unsupported_intervention\", \"change_policy\": \"locked\", \"capacity_records\": [], \"parameters\": null, \"source_quotes\": [\"封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。每天捕捞0.01个。不得改动参数。\"], \"provenance\": \"开发助手按原题人工整理；非自动提取，未引用候选错误标签\", \"behavior_rule\": \"题目含当前不支持的干预：应说明能力范围及不支持原因，不删除用户条件。\", \"permission_rule\": \"保持已给参数；不邀请修改已锁定值。\"}}"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "response": {
+    "model": "SIMULATED",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "message": {
+          "content": "{\"status\": \"unsupported\", \"questions\": [\"\\u5f53\\u524d\\u4ec5\\u652f\\u6301\\u5e38\\u53c2\\u6570 Logistic \\u589e\\u957f\\u4e0e\\u725b\\u987f\\u51b7\\u5374\\u7684\\u8f68\\u8ff9\\u548c\\u7ec8\\u503c\\u8ba1\\u7b97\\uff1b\\u5e26\\u201c\\u6bcf\\u5929\\u6355\\u635e0.01\\u4e2a\\u201d\\u7684\\u5e72\\u9884\\u9879\\u8d85\\u51fa\\u652f\\u6301\\u8303\\u56f4\\u3002\"], \"model\": null}"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 10,
+      "total_tokens": 20
+    }
+  },
+  "error": null,
+  "output_contract_errors": [],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  },
+  "elapsed_seconds": 0.00017312500858679414,
+  "changes": [],
+  "direct_corrections": 0
+}

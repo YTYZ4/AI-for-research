@@ -1,0 +1,28 @@
+{
+  "id": "39bd12b1-0e26-4406-8ae4-60a6fa215b59",
+  "object": "chat.completion",
+  "created": 1792242832,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 84,
+    "total_tokens": 2382,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 250
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

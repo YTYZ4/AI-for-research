@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"ready\", \"questions\": [], \"model\": {\"task_type\": \"dynamics_input\", \"name\": \"\\u5c01\\u95ed\\u79cd\\u7fa4Logistic\\u589e\\u957f\", \"system\": \"logistic\", \"initial\": 0.1, \"rate\": 0.2, \"equilibrium\": 0.5, \"duration\": 30, \"rate_unit\": \"1/day\", \"state_unit\": \"\\u4e2a\", \"duration_unit\": \"day\", \"assumptions\": [\"\\u5c01\\u95ed\\u79cd\\u7fa4\\uff0c\\u65e0\\u8fc1\\u5165\\u8fc1\\u51fa\", \"\\u5e38\\u53c2\\u6570\\u8fde\\u7eedLogistic\\u6a21\\u578b\", \"\\u6570\\u91cf\\u6309\\u8fde\\u7eed\\u5b9e\\u6570\\u5904\\u7406\", \"\\u521d\\u503c\\u3001\\u73af\\u5883\\u5bb9\\u91cf\\u4e0e\\u72b6\\u6001\\u91cf\\u5355\\u4f4d\\u4e00\\u81f4\\u4e3a\\u4e2a\"], \"source_quotes\": {\"initial\": \"\\u521d\\u59cb0.1\\u4e2a\", \"equilibrium\": \"\\u73af\\u5883\\u5bb9\\u91cf\\u6052\\u5b9a0.5\\u4e2a\", \"rate\": \"\\u589e\\u957f\\u73870.2\\u6bcf\\u5929\", \"duration\": \"\\u6a21\\u62df0\\u523030\\u5929\"}}}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

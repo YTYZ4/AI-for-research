@@ -1,0 +1,1942 @@
+[
+  {
+    "id": "H_STAFF_01",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "同质员工充足，早、晚班不重叠，但每人最多上一班。两班各需达到给定人数。建立最少用工模型，并给出班次人数和用工总数。 已给事实：morning_demand=2；evening_demand=3；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "20fae7290c5308c06314ce37d5c58fe27f90e56af9c9bdacfbce19df4ea56d95",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "3",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "20fae7290c5308c06314ce37d5c58fe27f90e56af9c9bdacfbce19df4ea56d95",
+      "facts": {
+        "morning_demand": "2",
+        "evening_demand": "3",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设早、晚班人数为非负整数m、e，最小化m+e，约束m≥2、e≥3。两班人员互不重叠，故总人数至少为5。m=2、e=3达到下界。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_02",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "早晚两班分别要满足总人数和主管人数。正式主管、普通员工及可临聘的主管均可上任一班，每人最多一班。主管计入班次总人数。建立模型并找出最少临聘主管人数。 已给事实：morning_demand=4；evening_demand=4；morning_leads=1；evening_leads=1；regular_leads=1；regular_staff=6；temp_lead_limit=2；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "4292f0461427db994e48ec79dc8b82030b4d2ef35c3db30a6d878659951793d9",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "regular_leads": "1",
+        "regular_staff": "6",
+        "temp_lead_limit": "2",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "4292f0461427db994e48ec79dc8b82030b4d2ef35c3db30a6d878659951793d9",
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "regular_leads": "1",
+        "regular_staff": "6",
+        "temp_lead_limit": "2",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "对每班分别分配正式主管、普通员工和临聘主管的非负整数人数。各类跨班分配总数受各自库存约束，每班总人数至少4、主管数至少1。最小化临聘主管总数。正式主管只有1人，至少临聘1人。早班安排正式主管加3名普通员工，晚班安排临聘主管加3名普通员工，达到下界。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_03",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "员工分为只能上早班、只能上晚班和两班都能上的三类，每人最多上一班。禁止临聘或加班。建立排班可行性模型，并指出能否同时覆盖两班需求。 已给事实：morning_only=1；evening_only=4；flexible=2；morning_demand=5；evening_demand=2；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "54ca4fba28f4cb24750c40fc113fb8195e8768c6034816d78fe7cd6e44aa7261",
+      "facts": {
+        "morning_only": "1",
+        "evening_only": "4",
+        "flexible": "2",
+        "morning_demand": "5",
+        "evening_demand": "2",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "54ca4fba28f4cb24750c40fc113fb8195e8768c6034816d78fe7cd6e44aa7261",
+      "facts": {
+        "morning_only": "1",
+        "evening_only": "4",
+        "flexible": "2",
+        "morning_demand": "5",
+        "evening_demand": "2",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设灵活员工中分给两班的人数为非负整数u、v，u+v≤2。早班1+u≥5，晚班4+v≥2。早班最多可派3人，小于需求5，因此不可行。缺少的是符合早班资格的人员。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_04",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "员工充足，可只上早班、只上晚班，或同一人上两个不重叠班次。双班员工最多用给定人数，每个双班员工在两班各算1人。建立覆盖两班的最低总用工成本模型，并给出安排。 已给事实：morning_demand=3；evening_demand=4；morning_cost=3；evening_cost=4；dual_cost=6；dual_limit=2。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d314ba0993be13b96ef2373a65f6232f92f0c6780fa75b4c4dcd4e5eaad26091",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "morning_cost": "3",
+        "evening_cost": "4",
+        "dual_cost": "6",
+        "dual_limit": "2"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "d314ba0993be13b96ef2373a65f6232f92f0c6780fa75b4c4dcd4e5eaad26091",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "morning_cost": "3",
+        "evening_cost": "4",
+        "dual_cost": "6",
+        "dual_limit": "2"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设早班单班、晚班单班和双班人数为非负整数x、y、z。最小化3x+4y+6z，约束x+z≥3、y+z≥4、z≤2。固定z后最少成本为25−z，取z=2、x=1、y=2，总成本23。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_05",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "固定员工全部分到早、晚班，每人一班，不得临聘。若人数不够，班次缺口按需求减去安排人数后的非负部分计算。建立模型，使两班中最大的缺口最小，并给出达到最优的分配。 已给事实：staff_available=5；morning_demand=4；evening_demand=4；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "0ad46cf5f8fd2733eb37dccd4b1fbb0f5cef97443f387706c2e387e94d3a7e0e",
+      "facts": {
+        "staff_available": "5",
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "0ad46cf5f8fd2733eb37dccd4b1fbb0f5cef97443f387706c2e387e94d3a7e0e",
+      "facts": {
+        "staff_available": "5",
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "shift_limit": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设m+e=5，m、e为非负整数。最小化z，z≥0、z≥4−m、z≥4−e。两个缺口之和至少3，故最大整数缺口至少2。分配(2,3)或(3,2)时最大缺口为2，二者都最优。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_06",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "一天分为早、中、晚三段，每段1小时。可购买早中连班、中晚连班或仅中段班次，三类员工都充足。每个班次覆盖其包含的所有时段。建立最小总付费人时模型，并给出用各类班次的人数。 已给事实：early_demand=2；middle_demand=7；late_demand=3；long_hours=2；middle_hours=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "369a724d67bb172ed6d3056a32c1b82729f77740b032108fe563ab51a0608754",
+      "facts": {
+        "early_demand": "2",
+        "middle_demand": "7",
+        "late_demand": "3",
+        "long_hours": "2",
+        "middle_hours": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "369a724d67bb172ed6d3056a32c1b82729f77740b032108fe563ab51a0608754",
+      "facts": {
+        "early_demand": "2",
+        "middle_demand": "7",
+        "late_demand": "3",
+        "long_hours": "2",
+        "middle_hours": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设早中班、中晚班、仅中段人数为非负整数x、y、z。约束x≥2、y≥3、x+y+z≥7。目标2x+2y+z=(x+y)+(x+y+z)≥5+7=12。x=2、y=3、z=2达到12人时。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_07",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "给定正式员工人人可上早班或晚班，部分人可在不重叠的两班都工作。禁止临聘。需要确认规章允许的双班人数上限后，判断两班能不能排满。必要输入dual_limit未提供，请先询问。 已给事实：staff_available=6；morning_demand=4；evening_demand=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "610dac16badc565eff90fece05804306ba5ee89c680fecaf6d024628a47d3694",
+      "facts": {
+        "staff_available": "6",
+        "morning_demand": "4",
+        "evening_demand": "5"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "610dac16badc565eff90fece05804306ba5ee89c680fecaf6d024628a47d3694",
+      "facts": {
+        "staff_available": "6",
+        "morning_demand": "4",
+        "evening_demand": "5"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问允许的双班人数上限。设早班单班、晚班单班、双班人数为x、y、z，x+y+z≤6、x+z≥4、y+z≥5，另有z不超过上限。至少需3名双班员工，x=1、y=2、z=3可覆盖两班，故上限达到3才有可行排法。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_08",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "已有早班和晚班固定员工各两人，不能换班。可按单班价临聘早班或晚班员工，也可一次聘一人上两个不重叠班次。三类临聘人手均充足且费用为正。判断补齐缺口的最省钱方案。必要输入dual_hire_cost未提供，请先询问。 已给事实：morning_regular=2；evening_regular=2；morning_demand=3；evening_demand=3；morning_hire_cost=4；evening_hire_cost=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "4f3a4dc3fa3bc91308cfef87147ce43499261ac55ed8bdbf00d001f5b97fcfef",
+      "facts": {
+        "morning_regular": "2",
+        "evening_regular": "2",
+        "morning_demand": "3",
+        "evening_demand": "3",
+        "morning_hire_cost": "4",
+        "evening_hire_cost": "5"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "4f3a4dc3fa3bc91308cfef87147ce43499261ac55ed8bdbf00d001f5b97fcfef",
+      "facts": {
+        "morning_regular": "2",
+        "evening_regular": "2",
+        "morning_demand": "3",
+        "evening_demand": "3",
+        "morning_hire_cost": "4",
+        "evening_hire_cost": "5"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问双班临聘的费用c。设三类临聘人数为非负整数x、y、z，约束x+z≥1、y+z≥1，最小化4x+5y+cz。可比较各补一个单班的费用9和聘一名双班员工的费用c，等价时两种方案均可。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_09",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "所有员工均可上任一班且每人最多上一班。早班受工位数量限制，晚班工位充足。不允许临聘。两张表记录了不同的早班工位数。判断按规定能否排满两班。morning_slots_alternate是morning_slots的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：staff_available=8；morning_demand=5；evening_demand=3；morning_slots=4；morning_slots_alternate=6；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c906641b9e7c5f85d222468a2fa31ff7aab0205912129bc95a97bb53ff7a54fb",
+      "facts": {
+        "staff_available": "8",
+        "morning_demand": "5",
+        "evening_demand": "3",
+        "morning_slots": "4",
+        "morning_slots_alternate": "6",
+        "shift_limit": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "c906641b9e7c5f85d222468a2fa31ff7aab0205912129bc95a97bb53ff7a54fb",
+      "facts": {
+        "staff_available": "8",
+        "morning_demand": "5",
+        "evening_demand": "3",
+        "morning_slots": "4",
+        "morning_slots_alternate": "6",
+        "shift_limit": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对早班工位数K。设早晚班人数为非负整数m、e，约束m+e≤8、m≥5、e≥3、m≤K。最低所需人数正好等于可用人数，排班可行还要求K≥5。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_STAFF_10",
+    "family_id": "H_STAFF",
+    "split": "holdout",
+    "problem": "早晚两班都需要值班主管，普通员工充足且主管可计入班次人数。每位主管最多上一班。两份值班规则记录的晚班最低主管数不同。正式主管可分配到任一班，可额外临聘至多一名主管。确定满足两班覆盖要求时的最少临聘主管数。evening_leads_alternate是evening_leads的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=3；evening_demand=4；morning_leads=1；evening_leads=1；evening_leads_alternate=2；regular_leads=2；temp_lead_limit=1；shift_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a04d00ee7230e7d6ff387c8baeabf64cbf9dbed967700f236b80082c246e3bd0",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "evening_leads_alternate": "2",
+        "regular_leads": "2",
+        "temp_lead_limit": "1",
+        "shift_limit": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "a04d00ee7230e7d6ff387c8baeabf64cbf9dbed967700f236b80082c246e3bd0",
+      "facts": {
+        "morning_demand": "3",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "evening_leads_alternate": "2",
+        "regular_leads": "2",
+        "temp_lead_limit": "1",
+        "shift_limit": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对晚班最低主管数b。早晚班至少安排1和b名主管，每人互斥分配，正式主管最多2人；临聘人数k为0或1，需1+b≤2+k。普通员工可补足总人数，目标最小化k。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_01",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "一个客户必须由一个仓库服务，且只能启用A、B中的一处。费用为开库固定费加给这个客户的一次服务费。建立总成本最小模型，给出仓库及总成本。 已给事实：site_A_fixed=5；site_B_fixed=9；A_delivery=4；B_delivery=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "76aa42cdbf56812bdc9735e4342ad3ce9840230b4de5d4be97c4bfc9cc7150b2",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "9",
+        "A_delivery": "4",
+        "B_delivery": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "76aa42cdbf56812bdc9735e4342ad3ce9840230b4de5d4be97c4bfc9cc7150b2",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "9",
+        "A_delivery": "4",
+        "B_delivery": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "令y_A、y_B为二元启用变量，y_A+y_B=1。最小化9y_A+10y_B。A总成本9元，B为10元，故启用A。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_02",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "一批货必须由单一仓库发出，只能启用A、B中的一个。每处有处理能力上限，费用包括固定费和按件费用。选出满足需求的最低成本仓库。 已给事实：demand=6；site_A_fixed=5；site_B_fixed=7；A_per_unit=1；B_per_unit=2；A_capacity=4；B_capacity=8。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "8e9b22ec1a9ed433fddaa346e18fd25e0943ac533b429d5cddbdb0a568c538ff",
+      "facts": {
+        "demand": "6",
+        "site_A_fixed": "5",
+        "site_B_fixed": "7",
+        "A_per_unit": "1",
+        "B_per_unit": "2",
+        "A_capacity": "4",
+        "B_capacity": "8"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "8e9b22ec1a9ed433fddaa346e18fd25e0943ac533b429d5cddbdb0a568c538ff",
+      "facts": {
+        "demand": "6",
+        "site_A_fixed": "5",
+        "site_B_fixed": "7",
+        "A_per_unit": "1",
+        "B_per_unit": "2",
+        "A_capacity": "4",
+        "B_capacity": "8"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "令y_A+y_B=1且均为二元变量，约束4y_A+8y_B≥6。总费用为(5+6)y_A+(7+12)y_B。A无法单独处理6件，选B，总成本19元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_03",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "两个仓库可各自决定是否启用，客户的一批货可以按整件拆给两处。启用后才可按容量处理货物。建立含固定费和按件服务费的最小总成本模型，并给出各处件数。 已给事实：demand=7；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3；A_capacity=4；B_capacity=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "6becef95eebccbbaece9bc8c934c24cf320f3bdeb2caf9671f8f839272d8f7d1",
+      "facts": {
+        "demand": "7",
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_per_unit": "1",
+        "B_per_unit": "3",
+        "A_capacity": "4",
+        "B_capacity": "5"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "6becef95eebccbbaece9bc8c934c24cf320f3bdeb2caf9671f8f839272d8f7d1",
+      "facts": {
+        "demand": "7",
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_per_unit": "1",
+        "B_per_unit": "3",
+        "A_capacity": "4",
+        "B_capacity": "5"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "二元y_s表示启用，非负整数x_s表示件数，x_A+x_B=7、x_A≤4y_A、x_B≤5y_B。最小化5y_A+6y_B+x_A+3x_B。两处都必须启用，A每件较便宜，分配A四件、B三件，总成本24元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_04",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "两个地区各有一个不可拆分的订单。A、B仓库都可服务任一地区，开库后才可接单。每个订单分配给一处，可开启一处或两处。求开库与区域分配合计最低的方案。 已给事实：site_A_fixed=5；site_B_fixed=6；A_east=1；A_west=9；B_east=8；B_west=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a0c1b69848059b31d3f40eaebc7d85c6ce29d5157079a8f59b5b7d055e9b4b68",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_east": "1",
+        "A_west": "9",
+        "B_east": "8",
+        "B_west": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "a0c1b69848059b31d3f40eaebc7d85c6ce29d5157079a8f59b5b7d055e9b4b68",
+      "facts": {
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_east": "1",
+        "A_west": "9",
+        "B_east": "8",
+        "B_west": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "令y_s表示是否开库，x_{s,j}表示地区j是否由s服务，均为二元。每个地区的x之和为1，且x_{s,j}≤y_s。目标为固定费加对应地区服务费。枚举四种分配，A全接15元、B全接15元、东A西B13元、东B西A28元。选东A西B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_05",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "有三处候选仓库，只启用一处，两地区都由所选仓库服务。固定费不得超过预算，距离以公里计。在预算内选择到两地区中最远距离最短的仓库，给出这个最远距离。 已给事实：budget=6；A_fixed=5；B_fixed=6；C_fixed=8；A_east=1；A_west=8；B_east=5；B_west=5；C_east=1；C_west=3。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "46042ed89072993b5c577672a908124601696225bdefd9efc648f0403dd1c1a5",
+      "facts": {
+        "budget": "6",
+        "A_fixed": "5",
+        "B_fixed": "6",
+        "C_fixed": "8",
+        "A_east": "1",
+        "A_west": "8",
+        "B_east": "5",
+        "B_west": "5",
+        "C_east": "1",
+        "C_west": "3"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "46042ed89072993b5c577672a908124601696225bdefd9efc648f0403dd1c1a5",
+      "facts": {
+        "budget": "6",
+        "A_fixed": "5",
+        "B_fixed": "6",
+        "C_fixed": "8",
+        "A_east": "1",
+        "A_west": "8",
+        "B_east": "5",
+        "B_west": "5",
+        "C_east": "1",
+        "C_west": "3"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "令三个启用变量为二元且和为1，固定费加权和≤6。选择一处时最坏距离依次为8、5、3公里。C超预算，A、B中选B，最远距离为5公里。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_06",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "为了保留一处备用仓库，必须启用两处。任一所选仓库要能单独承接全部需求。A、B共用同一进场通道，不能同时作为这对仓库。求满足要求的最低固定费组合。 已给事实：demand=6；A_capacity=8；B_capacity=7；C_capacity=6；A_fixed=4；B_fixed=5；C_fixed=7；pair_size=2；AB_incompatible=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "8ee3e98c444508faa81552c21754107a42d30a750c60effb61de17d89259ab99",
+      "facts": {
+        "demand": "6",
+        "A_capacity": "8",
+        "B_capacity": "7",
+        "C_capacity": "6",
+        "A_fixed": "4",
+        "B_fixed": "5",
+        "C_fixed": "7",
+        "pair_size": "2",
+        "AB_incompatible": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "8ee3e98c444508faa81552c21754107a42d30a750c60effb61de17d89259ab99",
+      "facts": {
+        "demand": "6",
+        "A_capacity": "8",
+        "B_capacity": "7",
+        "C_capacity": "6",
+        "A_fixed": "4",
+        "B_fixed": "5",
+        "C_fixed": "7",
+        "pair_size": "2",
+        "AB_incompatible": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "用二元变量y_A、y_B、y_C选两处，约束y_A+y_B+y_C=2、y_A+y_B≤1，且被选仓库各自容量≥6。A+C花费11元，B+C花费12元，选A+C。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_07",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "只租A或B中的一处。租期按整周计，固定费只付一次，服务费按周付。两处均能满足需求。根据确认的实际租期选总费用较低的仓库。必要输入weeks未提供，请先询问。 已给事实：A_fixed=12；B_fixed=3；A_weekly_cost=2；B_weekly_cost=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "8468dbca9ff42fc582b1659c453bb106c4c9c75559aee9b24853aa3139690477",
+      "facts": {
+        "A_fixed": "12",
+        "B_fixed": "3",
+        "A_weekly_cost": "2",
+        "B_weekly_cost": "5"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "8468dbca9ff42fc582b1659c453bb106c4c9c75559aee9b24853aa3139690477",
+      "facts": {
+        "A_fixed": "12",
+        "B_fixed": "3",
+        "A_weekly_cost": "2",
+        "B_weekly_cost": "5"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问租期w周，比较12+2w与3+5w。w<3时B便宜，w>3时A便宜，w=3时并列。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_08",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "预算只允许启用一处。地理覆盖已核实，A只覆盖东区、B只覆盖西区。两处都在预算内，目标是覆盖最多需求。需要根据两区的实际需求量选址。必要输入west_demand未提供，请先询问。 已给事实：east_demand=40；A_covers_east=1；B_covers_west=1；site_limit=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bced84767c5a67bac8dbc43419aefce115ef03d71340e9e3f685322df93b7d05",
+      "facts": {
+        "east_demand": "40",
+        "A_covers_east": "1",
+        "B_covers_west": "1",
+        "site_limit": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "bced84767c5a67bac8dbc43419aefce115ef03d71340e9e3f685322df93b7d05",
+      "facts": {
+        "east_demand": "40",
+        "A_covers_east": "1",
+        "B_covers_west": "1",
+        "site_limit": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问西区需求量w。二元启用变量满足y_A+y_B=1，最大化40y_A+wy_B。w大于40选B，小于40选A，等于40时任选。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_09",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "开库后只服务一个固定客户，必须启用A、B中的一处。仓库到客户的距离不能超过合同上限，且在符合上限的仓库中以固定费最低为目标。两份合同附件给出的距离上限不同。distance_limit_alternate是distance_limit的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：A_distance=5；B_distance=3；A_fixed=4；B_fixed=9；distance_limit=4；distance_limit_alternate=6。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1cd5ea86e1e3f0299e9ab72e457d0ec97cb7b59219c07636ba6b1a48162cc058",
+      "facts": {
+        "A_distance": "5",
+        "B_distance": "3",
+        "A_fixed": "4",
+        "B_fixed": "9",
+        "distance_limit": "4",
+        "distance_limit_alternate": "6"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1cd5ea86e1e3f0299e9ab72e457d0ec97cb7b59219c07636ba6b1a48162cc058",
+      "facts": {
+        "A_distance": "5",
+        "B_distance": "3",
+        "A_fixed": "4",
+        "B_fixed": "9",
+        "distance_limit": "4",
+        "distance_limit_alternate": "6"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对合同距离上限d。令y_A+y_B=1，且为二元，约束5y_A+3y_B≤d，最小化4y_A+9y_B。A是否可选取决于d能否达到5。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_FACILITY_10",
+    "family_id": "H_FACILITY",
+    "split": "holdout",
+    "problem": "可启用一处或两处并按整件拆分货物，必须处理完全部需求。B的处理能力有两份冲突记录。核对后判断是否有可行方案，并在可行时最小化固定费加按件费。B_capacity_alternate是B_capacity的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：demand=9；A_capacity=5；B_capacity=3；B_capacity_alternate=6；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "97326179402fbae7de9245c8a3219f949223b22244feb815a7f791d6caa63ff0",
+      "facts": {
+        "demand": "9",
+        "A_capacity": "5",
+        "B_capacity": "3",
+        "B_capacity_alternate": "6",
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_per_unit": "1",
+        "B_per_unit": "3"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "97326179402fbae7de9245c8a3219f949223b22244feb815a7f791d6caa63ff0",
+      "facts": {
+        "demand": "9",
+        "A_capacity": "5",
+        "B_capacity": "3",
+        "B_capacity_alternate": "6",
+        "site_A_fixed": "5",
+        "site_B_fixed": "6",
+        "A_per_unit": "1",
+        "B_per_unit": "3"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对B的容量b。设x_A+x_B=9、x_A≤5y_A、x_B≤by_B，x为非负整数、y为二元。若5+b不足9则不可行，否则两处都启用且优先分配给单件较便宜的A。目标为5y_A+6y_B+x_A+3x_B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_01",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "A、B、C三个地点的可建线路见成本表。线路无向，选择线路连通全部地点且不成环。建立总成本最小模型，并给出所选线路及成本。 已给事实：AB=1；BC=2；AC=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "24712a43b5ff496c929104c3baf2cc549c876fca27e4b4529a3111b81ea6373a",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "AC": "5"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "24712a43b5ff496c929104c3baf2cc549c876fca27e4b4529a3111b81ea6373a",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "AC": "5"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "枚举三组两边生成树，AB+BC、AB+AC、BC+AC分别为3、6、7元。选AB和BC，最小成本3元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_02",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "有A、B、C、D四个地点。只有成本表列出的无向线路可建。连通全部地点且不成环，求最低建设成本和线路组合。 已给事实：AB=2；BC=3；CD=2；AD=8；AC=6。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d40e911f32e1aaf4d5da31863672aeba7921a24ae80588cadf1e00fe44524171",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "2",
+        "AD": "8",
+        "AC": "6"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "d40e911f32e1aaf4d5da31863672aeba7921a24ae80588cadf1e00fe44524171",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "2",
+        "AD": "8",
+        "AC": "6"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "对给定线路按成本排序并跳过成环边。AB、CD、BC依次入选，连通四点且无环。三条最便宜的边可同时使用，故7元达成本下界。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_03",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "连接A、B、C三个地点，建成无向生成树。按合同必须建AC，即使其成本较高。求满足合同的最低成本线路组合。 已给事实：AB=2；BC=3；AC=6；AC_required=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "0d806c7bcecc91b360aa583f56398f5124c999f340d30fc5ad70beece72ca3c5",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6",
+        "AC_required": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "0d806c7bcecc91b360aa583f56398f5124c999f340d30fc5ad70beece72ca3c5",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6",
+        "AC_required": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "先选AC。为了接入B，还需且只需AB或BC之一。AB便宜，选AB+AC，总成本8元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_04",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "连接A、B、C、D四个地点。成本表仍列BC的报价，但禁建规定要求排除BC。在其余给定的无向线路中选生成树，求最低成本。 已给事实：AB=1；BC=2；CD=3；AD=4；AC=5；BC_blocked=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "522678228911f7e58bb654dddd52415ccb3e2027791a7e118d26c7964ca4c077",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "CD": "3",
+        "AD": "4",
+        "AC": "5",
+        "BC_blocked": "1"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "522678228911f7e58bb654dddd52415ccb3e2027791a7e118d26c7964ca4c077",
+      "facts": {
+        "AB": "1",
+        "BC": "2",
+        "CD": "3",
+        "AD": "4",
+        "AC": "5",
+        "BC_blocked": "1"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "从可行边集合删去BC。选剩余三条最低成本边AB、CD、AD，恰好连通全部地点且不成环，总成本8元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_05",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "有A、B、C、D四个地点和成本表所给的无向线路。总预算为硬上限。判断能否在预算内形成生成树，并给出证明。 已给事实：AB=2；BC=3；CD=4；AD=8；budget=8。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "7e61f2a238f1e6b5fbfdd735dff3a14cc1e6e0ed9937d1da8f28b6fdd5da32ac",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "4",
+        "AD": "8",
+        "budget": "8"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "7e61f2a238f1e6b5fbfdd735dff3a14cc1e6e0ed9937d1da8f28b6fdd5da32ac",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "4",
+        "AD": "8",
+        "budget": "8"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "四节点生成树需三条边，最便宜三条边也要2+3+4=9元。AB、BC、CD可形成该最小树，但9元超过预算8元，故预算内无解。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_06",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "A、B、C三个地点只能使用成本表所给的无向线路。要求连通且无环。求最小总成本，判断最优方案是否唯一，并列出所有最优组合。 已给事实：AB=6；BC=7；AC=7。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c1121bcdf5040539f20764132b178e1175a572fea4c1a8aa9fe813b577ff420e",
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "c1121bcdf5040539f20764132b178e1175a572fea4c1a8aa9fe813b577ff420e",
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "三组两边树的成本为AB+BC 13元、AB+AC 13元、AC+BC 14元。最小值13元，恰有AB+BC、AB+AC两种最优组合。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_07",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "有A、B、C、D四个地点，AB和BC可建。D唯一可能接入的线路是AD，其报价已知，但能否获准施工尚未确认。确认后判断是否存在生成树，并在可行时给出成本。批准字段取1或0。必要输入AD_available未提供，请先询问。 已给事实：AB=2；BC=3；AD=4。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b920f0ebb210527b485b3c7d514a4c793d251b47e717ba0e7aaedf2ec7201f92",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AD": "4"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "b920f0ebb210527b485b3c7d514a4c793d251b47e717ba0e7aaedf2ec7201f92",
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AD": "4"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问AD是否获准。若获准，AB、BC、AD是唯一生成树，成本9元。若不能建AD，D孤立，没有生成树。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_08",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "A、B、C、D四个地点中AB已建成，须继续使用且不计入新增费用。给定其余可建线路。判断能否在新增建设预算内接通全部地点并避免成环。必要输入budget未提供，请先询问。 已给事实：AB_existing=1；BC=3；CD=4；AD=6。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "e847b45bbc14e4a7014e16bc8dd32ce1440b9ef85a8cf732d449d3c1633f3d97",
+      "facts": {
+        "AB_existing": "1",
+        "BC": "3",
+        "CD": "4",
+        "AD": "6"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "e847b45bbc14e4a7014e16bc8dd32ce1440b9ef85a8cf732d449d3c1633f3d97",
+      "facts": {
+        "AB_existing": "1",
+        "BC": "3",
+        "CD": "4",
+        "AD": "6"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先询问新增预算。可把已连通的AB收缩成一个点。新增BC和CD的成本7元，为可使三点连通的最低新增成本。需预算至少7元。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_09",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "连接A、B、C三个地点，只有成本表所列的线路可以考虑。每条入选线路的报价必须低于或等于单条上限。两份规则表给出不同上限。核对后判断是否能建生成树，并给出可行时的最低成本。edge_limit_alternate是edge_limit的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=2；BC=6；AC=4；edge_limit=3；edge_limit_alternate=5。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "af0f8dabc3ba53b5aa606a830c65fa2d4c4b796e305fbdaa795440998649a7ca",
+      "facts": {
+        "AB": "2",
+        "BC": "6",
+        "AC": "4",
+        "edge_limit": "3",
+        "edge_limit_alternate": "5"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "af0f8dabc3ba53b5aa606a830c65fa2d4c4b796e305fbdaa795440998649a7ca",
+      "facts": {
+        "AB": "2",
+        "BC": "6",
+        "AC": "4",
+        "edge_limit": "3",
+        "edge_limit_alternate": "5"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对单条上限，把报价超过上限的边移除，再在其余边中求最小生成树。连通全部三个点至少需要两条合格边。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_TREE_10",
+    "family_id": "H_TREE",
+    "split": "holdout",
+    "problem": "连接A、B、C、D四个地点，形成最低成本无向生成树。两份合同表对BC是否必建有冲突，1表示BC必建，0表示BC可自由选择。BC_required_alternate是BC_required的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=1；BC=7；CD=2；AD=3；BC_required=0；BC_required_alternate=1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "977bae1945f60d811c04c6d58e3ce8d7978736cc0cdf82ce15f54915e34168dc",
+      "facts": {
+        "AB": "1",
+        "BC": "7",
+        "CD": "2",
+        "AD": "3",
+        "BC_required": "0",
+        "BC_required_alternate": "1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "977bae1945f60d811c04c6d58e3ce8d7978736cc0cdf82ce15f54915e34168dc",
+      "facts": {
+        "AB": "1",
+        "BC": "7",
+        "CD": "2",
+        "AD": "3",
+        "BC_required": "0",
+        "BC_required_alternate": "1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先确认BC是否必建。若必建，先纳入BC再从其余边补成最低成本的树。若可选，则在全部边上求最小生成树。两种做法均需连通四点并避免成环。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_01",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次检测结果为阳性。先验为事件发生的概率，灵敏度为事件发生时的阳性率，假阳性率为事件未发生时的阳性率。根据三项数据求阳性后事件发生的概率，并说明分母的含义。 已给事实：prior=0.01；sensitivity=0.9；false_positive=0.05；test_result=阳性。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "c4a67e03cc261893ccb44afbe17cd036d5b7a945408cf15232ec519f7cbf3ad6",
+      "facts": {
+        "prior": "0.01",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "c4a67e03cc261893ccb44afbe17cd036d5b7a945408cf15232ec519f7cbf3ad6",
+      "facts": {
+        "prior": "0.01",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设先验p、灵敏度s、假阳性率f。阳性总概率sp+f(1−p)=0.0585，阳性且事件发生的概率sp=0.009。后验为两者之比，即2/13。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_02",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "有一批待检对象，每个对象的事件发生率相同，均接受一次检测，使用相同的灵敏度和假阳性率。给出整批预期的阳性对象数，以及事件已发生却被检成阴性的预期对象数。 已给事实：batch_size=1000；prior=0.1；sensitivity=0.8；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "0218700960803da9844ac4e94b123671aca269b7e161dd022805994dc2fd6198",
+      "facts": {
+        "batch_size": "1000",
+        "prior": "0.1",
+        "sensitivity": "0.8",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "0218700960803da9844ac4e94b123671aca269b7e161dd022805994dc2fd6198",
+      "facts": {
+        "batch_size": "1000",
+        "prior": "0.1",
+        "sensitivity": "0.8",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "全概率给出阳性率0.1×0.8+0.9×0.05=0.125，故阳性期望125个。事件发生且阴性的概率为0.1×(1−0.8)=0.02，期望20个。期望可按对象相加。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_03",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次检测结果为阴性。已知事件发生的先验概率、灵敏度及假阳性率。求阴性后事件仍然发生的概率，并说明如何从给定阳性率得到阴性率。 已给事实：prior=0.03；sensitivity=0.9；false_positive=0.05；test_result=阴性。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "9fd173b3c989227c71372541b7dfabedfa5a9c50ff156a3f91dd38fb5f0aa10e",
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "9fd173b3c989227c71372541b7dfabedfa5a9c50ff156a3f91dd38fb5f0aa10e",
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "两种事件状态下，阴性似然分别为1−s和1−f。后验为p(1−s)/[p(1−s)+(1−p)(1−f)]。使用数据得到0.003/0.9245=6/1849。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_04",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "同一对象分别用检测A和检测B各检测一次。给定事件是否发生后，两次结果独立。观测A阳性、B阴性。利用各自的灵敏度和假阳性率，计算这组观测后的事件概率。 已给事实：prior=0.1；sensitivity_A=0.8；false_positive_A=0.1；sensitivity_B=0.9；false_positive_B=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "49e119957b72cdcc4f21c6a0ecc6e4a13b578f21aa0ccc3b2bcc8ade016f3f04",
+      "facts": {
+        "prior": "0.1",
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.1",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "49e119957b72cdcc4f21c6a0ecc6e4a13b578f21aa0ccc3b2bcc8ade016f3f04",
+      "facts": {
+        "prior": "0.1",
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.1",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "条件独立使事件发生时的联合似然为0.8×(1−0.9)=0.08，未发生时为0.1×(1−0.05)=0.095。按先验加权，事件后验为0.008/(0.008+0.0855)=16/187。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_05",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "从A、B两组混合对象中随机取一件。题面给出抽到A组的比例，B组为剩余比例，两个组的事件率不同。检测的灵敏度和假阳性率两组相同。观测到阳性后，分别求事件发生的概率和该对象来自B组的概率。 已给事实：weight_A=0.6；prior_A=0.1；prior_B=0.25；sensitivity=0.8；false_positive=0.05。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b71338bab793ecc68d78fbb75fe40348a8f0607dc3dbdac83bbfb488ab5d9248",
+      "facts": {
+        "weight_A": "0.6",
+        "prior_A": "0.1",
+        "prior_B": "0.25",
+        "sensitivity": "0.8",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "b71338bab793ecc68d78fbb75fe40348a8f0607dc3dbdac83bbfb488ab5d9248",
+      "facts": {
+        "weight_A": "0.6",
+        "prior_A": "0.1",
+        "prior_B": "0.25",
+        "sensitivity": "0.8",
+        "false_positive": "0.05"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "混合先验为0.6×0.1+0.4×0.25=0.16，阳性率0.16×0.8+0.84×0.05=0.17。事件后验是0.128/0.17=64/85。B组且阳性的概率为0.4×(0.25×0.8+0.75×0.05)=0.095，组别后验为0.095/0.17=19/34。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_06",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次检测为阳性。可选择发出复检通知或不发。误发通知的损失等于给定误报代价，遗漏真实事件的损失等于给定漏报代价，其余情形损失为零。用阳性后验比较两种决策的条件期望损失。 已给事实：prior=0.06；sensitivity=0.9；false_positive=0.05；test_result=阳性；false_alert_cost=3；missed_event_cost=7。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "26a0850607e3c1006783727f674ced87b11450b2c86aff53f91140665e2bb180",
+      "facts": {
+        "prior": "0.06",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性",
+        "false_alert_cost": "3",
+        "missed_event_cost": "7"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "26a0850607e3c1006783727f674ced87b11450b2c86aff53f91140665e2bb180",
+      "facts": {
+        "prior": "0.06",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阳性",
+        "false_alert_cost": "3",
+        "missed_event_cost": "7"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "阳性后事件概率为54/101，未发生概率为47/101。发通知的损失为3×47/101=141/101，不发为7×54/101=378/101。选择发通知。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_07",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "两台检测器各做一次检测。给定事件是否发生后，两次结果独立。记录只显示至少有一台判阳性，未记录是哪一台。求这一观测后的事件概率。必要输入prior未提供，请先询问。 已给事实：sensitivity_A=0.8；false_positive_A=0.05；sensitivity_B=0.9；false_positive_B=0.1。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "f5da43ddbd9d5ff37206ebb642b609a1fff64cedbd59c2bf9d5d1bec42df0041",
+      "facts": {
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.05",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.1"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "f5da43ddbd9d5ff37206ebb642b609a1fff64cedbd59c2bf9d5d1bec42df0041",
+      "facts": {
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.05",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.1"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问事件先验p。事件发生时至少一个阳性的似然为1−(1−s_A)(1−s_B)，未发生时为1−(1−f_A)(1−f_B)。分别记a、b，后验为pa/[pa+(1−p)b]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_08",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一次检测为阴性。给出先验和灵敏度，但还需检测特异度，即事件未发生时结果为阴性的概率。数据齐全后求阴性对象未发生事件的概率。必要输入specificity未提供，请先询问。 已给事实：prior=0.08；sensitivity=0.9；test_result=阴性。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "b5d1023f27ff19a98deb77dc293a048a170e1a31bd7d1d378f7156570356e20c",
+      "facts": {
+        "prior": "0.08",
+        "sensitivity": "0.9",
+        "test_result": "阴性"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "b5d1023f27ff19a98deb77dc293a048a170e1a31bd7d1d378f7156570356e20c",
+      "facts": {
+        "prior": "0.08",
+        "sensitivity": "0.9",
+        "test_result": "阴性"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问特异度c。未发生且阴性的概率为(1−p)c，事件发生且阴性的概率为p(1−s)。所求为(1−p)c/[p(1−s)+(1−p)c]。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_09",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "同一对象两次检测均为阴性，在给定事件状态后两次结果独立，使用同样的灵敏度和假阳性率。两份来源给出不同先验。核对后，判断双阴性后的事件概率是否低于允许放行的阈值。prior_alternate是prior的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：prior=0.09；prior_alternate=0.12；sensitivity=0.9；false_positive=0.05；release_threshold=0.0013。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "6692daa3d75a2f4e007fab280613ec87ba0237b6fd366091ca74c7c46f81ab10",
+      "facts": {
+        "prior": "0.09",
+        "prior_alternate": "0.12",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "release_threshold": "0.0013"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "6692daa3d75a2f4e007fab280613ec87ba0237b6fd366091ca74c7c46f81ab10",
+      "facts": {
+        "prior": "0.09",
+        "prior_alternate": "0.12",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "release_threshold": "0.0013"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对先验p。两次均阴性时的后验为p(1−s)²/[p(1−s)²+(1−p)(1−f)²]，按经确认的记录代入，并与0.0013比较。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_BAYES_10",
+    "family_id": "H_BAYES",
+    "split": "holdout",
+    "problem": "一批对象接受一次检测。已知先验和批量，两份测试报告的假阳性率不同。只考核预期的假阳性对象数是否超过给定上限。建立模型并给出应先核对哪项。false_positive_alternate是false_positive的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：batch_size=1000；prior=0.1；false_positive=0.05；false_positive_alternate=0.08；false_positive_limit=60。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "98dfc13694ae2efd438ac2b378d76c6c45af931a0b7bc79a3d047f81ede90aab",
+      "facts": {
+        "batch_size": "1000",
+        "prior": "0.1",
+        "false_positive": "0.05",
+        "false_positive_alternate": "0.08",
+        "false_positive_limit": "60"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "98dfc13694ae2efd438ac2b378d76c6c45af931a0b7bc79a3d047f81ede90aab",
+      "facts": {
+        "batch_size": "1000",
+        "prior": "0.1",
+        "false_positive": "0.05",
+        "false_positive_alternate": "0.08",
+        "false_positive_limit": "60"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对假阳性率f。每个对象未发生且阳性的概率为(1−p)f，预期假阳性数为N(1−p)f。使用确认后的f与上限60比较，计算无需灵敏度。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_01",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，单服务台、先到先服务、无限容量。验证系统存在稳态，求包含正在服务对象的平均系统人数和平均逗留时间。 已给事实：arrival_rate=1；service_rate=3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "29510adfde9c2a2a71af685159138c874f1941a9b1295f7a6435a5b9ef79b36c",
+      "facts": {
+        "arrival_rate": "1",
+        "service_rate": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "29510adfde9c2a2a71af685159138c874f1941a9b1295f7a6435a5b9ef79b36c",
+      "facts": {
+        "arrival_rate": "1",
+        "service_rate": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "ρ=λ/μ=1/3<1，存在稳态。由相邻状态平衡得到几何分布，平均系统人数L=ρ/(1−ρ)=1/2。由Little定律，平均逗留时间W=L/λ=1/2小时。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_02",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台。系统最多可容纳给定人数，含正在服务的一人，满时到达直接离开。求稳态到达被拒概率和实际接纳率。 已给事实：arrival_rate=4；service_rate=4；capacity=3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "a1dcae4b28f3d742513358362f72297a844c05ec4ccea1cb68f4584f94a1544f",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "capacity": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "a1dcae4b28f3d742513358362f72297a844c05ec4ccea1cb68f4584f94a1544f",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "capacity": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "状态为0至3，有限状态相邻流量平衡给出π_(n+1)/π_n=λ/μ=1，故各状态概率均为1/4。泊松到达看到满员的概率为π_3=1/4，接纳率为4×(1−1/4)=3人每小时。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_03",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，单服务台、无限容量。求稳态随机时刻系统内人数至少达到给定阈值的概率，人数含正在服务的人。 已给事实：arrival_rate=3；service_rate=5；occupancy_threshold=3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "62ac936f36833da8827d5892fbd2227f06bab415aaa796fe32f41ab4b86785a7",
+      "facts": {
+        "arrival_rate": "3",
+        "service_rate": "5",
+        "occupancy_threshold": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "62ac936f36833da8827d5892fbd2227f06bab415aaa796fe32f41ab4b86785a7",
+      "facts": {
+        "arrival_rate": "3",
+        "service_rate": "5",
+        "occupancy_threshold": "3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "ρ=3/5<1。稳态P(N=n)=(1−ρ)ρ^n，故P(N≥k)=ρ^k。取k=3，概率为27/125。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_04",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，单服务台、先到先服务、无限容量。只计算尚未开始服务的平均排队人数和一名到达者开始服务前的平均等待时间。 已给事实：arrival_rate=4；service_rate=6；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "85de0068f50ae6b45ed814c08109aefdca744a21c8ed7803ed09fcb12f636bad",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "85de0068f50ae6b45ed814c08109aefdca744a21c8ed7803ed09fcb12f636bad",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "ρ=2/3<1。系统平均人数L=ρ/(1−ρ)=2，扣掉平均在服务人数ρ得到L_q=4/3。由Little定律W_q=L_q/4=1/3小时，也可从平均逗留时间扣去平均服务时间。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_05",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "A、B两类对象分别独立按泊松过程到达，共用一个先到先服务、无限容量的服务台。两类的服务时间都服从相同的指数分布。求共同平均逗留时间，以及稳态系统中两类各自的平均人数。 已给事实：arrival_A=2；arrival_B=1；service_rate=6；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "235f6953238914555199092ce72f394d5a31235da8f8b01801409f8b944622b1",
+      "facts": {
+        "arrival_A": "2",
+        "arrival_B": "1",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "235f6953238914555199092ce72f394d5a31235da8f8b01801409f8b944622b1",
+      "facts": {
+        "arrival_A": "2",
+        "arrival_B": "1",
+        "service_rate": "6",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "泊松流叠加后λ=3<μ=6。因先到先服务且两类服务分布相同，逗留均值均为1/(6−3)=1/3小时。分别对两类应用Little定律，L_A=2/3、L_B=1/3。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_06",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，一个无限容量服务台。服务率可选任意正整数档，每小时计。在系统稳定的前提下，确定满足给定平均逗留时间上限的最低服务率档位。 已给事实：arrival_rate=6；max_sojourn_hours=1/4；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "be88a14c130afb6a113ec2ee476c40fe2f80bb7b751137eb640ff0fe4ad6b100",
+      "facts": {
+        "arrival_rate": "6",
+        "max_sojourn_hours": "1/4",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "be88a14c130afb6a113ec2ee476c40fe2f80bb7b751137eb640ff0fe4ad6b100",
+      "facts": {
+        "arrival_rate": "6",
+        "max_sojourn_hours": "1/4",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "无限容量单服务台要求μ>6。W=1/(μ−6)≤1/4等价于μ≥10。10是最小整数档，该档恰好达到上限。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_07",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台。到达和服务率相等，系统设有限容量，满时拒绝。问现有容量能否满足给定的拒绝概率上限。容量指包含服务中的总人数。必要输入capacity未提供，请先询问。 已给事实：arrival_rate=4；service_rate=4；max_blocking=1/5；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d571bbe3264465383352adf9dda09602ba85c0f9ce37926dd71cb737d8184086",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "max_blocking": "1/5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "d571bbe3264465383352adf9dda09602ba85c0f9ce37926dd71cb737d8184086",
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "max_blocking": "1/5",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问实际容量K。到达与服务率相等时，0到K各状态等概率，拒绝概率为1/(K+1)。现有容量达到4才能满足上限1/5。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_08",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，一个先到先服务的无限容量服务台。已知每小时到达人数，需要核实服务率后判断平均等待服务的人数是否不超过上限。必要输入service_rate未提供，请先询问。 已给事实：arrival_rate=8；max_queue_size=2；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "0d3aa70e598657167638bfc029f79c8d1631a323a6ce07902a8694094504be0e",
+      "facts": {
+        "arrival_rate": "8",
+        "max_queue_size": "2",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "0d3aa70e598657167638bfc029f79c8d1631a323a6ce07902a8694094504be0e",
+      "facts": {
+        "arrival_rate": "8",
+        "max_queue_size": "2",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问服务率μ。若μ≤8，所需稳态不存在。否则ρ=8/μ，平均等候人数L_q=ρ²/(1−ρ)。用确认后的μ判断L_q≤2。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_09",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务，一个无限容量服务台。可买两种服务率档，低档价格更低。两份记录给出的到达率不同。核对后选满足稳态和平均逗留时间上限的最便宜档。arrival_rate_alternate是arrival_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=5；arrival_rate_alternate=7；lower_service_rate=8；higher_service_rate=10；max_sojourn_hours=1/3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "d91bdf23e6daff69c330d8c5b0a7856b638d19356aa01af39cd3da5fdd0b3620",
+      "facts": {
+        "arrival_rate": "5",
+        "arrival_rate_alternate": "7",
+        "lower_service_rate": "8",
+        "higher_service_rate": "10",
+        "max_sojourn_hours": "1/3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "d91bdf23e6daff69c330d8c5b0a7856b638d19356aa01af39cd3da5fdd0b3620",
+      "facts": {
+        "arrival_rate": "5",
+        "arrival_rate_alternate": "7",
+        "lower_service_rate": "8",
+        "higher_service_rate": "10",
+        "max_sojourn_hours": "1/3",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对到达率λ。先查低档μ=8是否满足μ>λ和1/(μ−λ)≤1/3，满足即选低档。否则用同样条件查高档μ=10。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_QUEUE_10",
+    "family_id": "H_QUEUE",
+    "split": "holdout",
+    "problem": "泊松到达、指数服务、单服务台。系统最多容纳给定人数，含服务中的人，满时拒绝。服务率有两份记录。核对后判断实际接纳率是否至少达到规定值。service_rate_alternate是service_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=10；service_rate=12；service_rate_alternate=8；capacity=2；min_admitted_rate=7；rate_unit=1/hour。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "9e65f9507acbcab9482b2bb0e8aa62155c1dfde11cdb5f2cd9d48ebc54283659",
+      "facts": {
+        "arrival_rate": "10",
+        "service_rate": "12",
+        "service_rate_alternate": "8",
+        "capacity": "2",
+        "min_admitted_rate": "7",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "9e65f9507acbcab9482b2bb0e8aa62155c1dfde11cdb5f2cd9d48ebc54283659",
+      "facts": {
+        "arrival_rate": "10",
+        "service_rate": "12",
+        "service_rate_alternate": "8",
+        "capacity": "2",
+        "min_admitted_rate": "7",
+        "rate_unit": "1/hour"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对服务率μ。有限容量下设ρ=10/μ，状态概率与1、ρ、ρ²成比例，由泊松到达所见满员概率π_2=ρ²/(1+ρ+ρ²)，计算10(1−π_2)并与7比较。有限容量在两种记录下均可定义稳态。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_01",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "设计一个长宽为正的矩形，面积必须恰好达到给定值。四边都要围栏。建立围栏总长度最小的模型，并给出长宽和最少长度。 已给事实：area=36；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "71153d4cf049d44209684153d0137c1e41dd6bf0061bb5c944c12cddd044cd9c",
+      "facts": {
+        "area": "36",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "71153d4cf049d44209684153d0137c1e41dd6bf0061bb5c944c12cddd044cd9c",
+      "facts": {
+        "area": "36",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设x,y>0，xy=36，最小化2(x+y)。由x+y≥2√(xy)=12，周长至少24米。等号在x=y=6米时成立。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_02",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "矩形四边都要围栏，必须用完给定周长，并按场地要求使长等于宽的给定倍数。写出满足要求的模型并计算长宽和面积。 已给事实：perimeter=22；length_to_width=2；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "755a4c0e98852229c8072bca5cc3b4319215e07e4e4a628acba129cfcf89a0ba",
+      "facts": {
+        "perimeter": "22",
+        "length_to_width": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "755a4c0e98852229c8072bca5cc3b4319215e07e4e4a628acba129cfcf89a0ba",
+      "facts": {
+        "perimeter": "22",
+        "length_to_width": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "x+y=11、x=2y，唯一正解为x=22/3米、y=11/3米，面积242/9平方米。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_03",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "矩形四边使用给定周长的围栏。受现场限制，标为宽的一边不能超过给定上限。建立面积最大化模型，并给出最优长宽。 已给事实：perimeter=24；max_width=4；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "31a64a017ae658fe88a671415909e4774efcff4404259cfe24b7897212c6ddbf",
+      "facts": {
+        "perimeter": "24",
+        "max_width": "4",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "31a64a017ae658fe88a671415909e4774efcff4404259cfe24b7897212c6ddbf",
+      "facts": {
+        "perimeter": "24",
+        "max_width": "4",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设宽y，长x=12−y。最大化y(12−y)，0<y≤4。顶点y=6在可行区外，函数在可行区递增，故取y=4、x=8，最大面积32平方米。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_04",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "用一面足够长的直墙封闭矩形的一条边，用完给定长度的围栏封其余三边。给出使面积最大的垂墙边、沿墙边和面积。 已给事实：fence_length=26；wall_sides=1；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "6cd29721c76226b11590616b297932b3464b85aa978dc08a5fcd409c51f2df0e",
+      "facts": {
+        "fence_length": "26",
+        "wall_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "6cd29721c76226b11590616b297932b3464b85aa978dc08a5fcd409c51f2df0e",
+      "facts": {
+        "fence_length": "26",
+        "wall_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设x为垂墙边，y为沿墙边，2x+y=26。由(2x−y)²≥0得8xy≤26²，取等时2x=y。x=13/2米，y=13米，面积169/2平方米。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_05",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "矩形的两条长边按每米长边单价围栏，两条宽边按每米宽边单价围栏。预算是硬上限，如何选择正的长宽使面积最大？ 已给事实：budget=48；length_price=1；width_price=2；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "ba223ada1b48ec70c140a9cc371357095e857de8e5c077dc9ac7c0fa0ab63491",
+      "facts": {
+        "budget": "48",
+        "length_price": "1",
+        "width_price": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "ba223ada1b48ec70c140a9cc371357095e857de8e5c077dc9ac7c0fa0ab63491",
+      "facts": {
+        "budget": "48",
+        "length_price": "1",
+        "width_price": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设长边x、宽边y，约束2x+4y≤48。最优点用完预算，否则可扩大。由(2x−4y)²≥0得32xy≤48²，2x=4y取等。x=12、y=6，面积72平方米。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_06",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "围栏要围出外圈矩形，并加一道平行于一边的内隔栏，将矩形均分为两个小区。用完给定围栏，求外圈的最优尺寸和最大面积。 已给事实：fence_length=30；divider_count=1；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bbe02865784bb92686f15ae4178b0de5a337e790486dbee84e6124ed12def839",
+      "facts": {
+        "fence_length": "30",
+        "divider_count": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "bbe02865784bb92686f15ae4178b0de5a337e790486dbee84e6124ed12def839",
+      "facts": {
+        "fence_length": "30",
+        "divider_count": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "设x为平行于隔栏的边，y为另一边，3x+2y=30。由(3x−2y)²≥0得24xy≤30²。等号当3x=2y，x=5、y=15/2米，面积75/2平方米。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_07",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "四边都需围栏，长和宽必须是正整数米，且要用完全部可用围栏。先询问可用的整米周长，再判断能否构成矩形，并求最大面积。必要输入perimeter未提供，请先询问。 已给事实：integer_sides=1；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "fa38e05dd983b72dfdfe21d47ab5fabda3b2efd480de9c17f57dbadaf257f47f",
+      "facts": {
+        "integer_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "fa38e05dd983b72dfdfe21d47ab5fabda3b2efd480de9c17f57dbadaf257f47f",
+      "facts": {
+        "integer_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问周长P。若P是偶数且P≥4，令S=P/2。整数长宽之和为S时，取⌊S/2⌋与⌈S/2⌉使乘积最大。其他周长无法恰好用完并满足正整数要求。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_08",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "矩形靠直墙，只需用给定围栏封另外三边。沿墙的一边不得超过实际可用墙长，需先询问该量。在使用全部围栏的条件下求最大面积和对应尺寸。必要输入wall_length未提供，请先询问。 已给事实：fence_length=26；wall_sides=1；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "0c525aa5bef1edfd5943d158e6da0d75559726c04681e295964e40142c23a1e5",
+      "facts": {
+        "fence_length": "26",
+        "wall_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "0c525aa5bef1edfd5943d158e6da0d75559726c04681e295964e40142c23a1e5",
+      "facts": {
+        "fence_length": "26",
+        "wall_sides": "1",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先问可用墙长H。设沿墙边y≤H，垂墙边x=(26−y)/2，且0<y<26。面积y(26−y)/2的顶点在y=13，故取y=min(H,13)，再算x和面积。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_09",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "四边用完给定周长的围栏。一侧要容纳设施，因此指定的宽边有最小长度要求。允许宽大于长。两份场地规范记录的最小长度不同。核对后求最大面积及尺寸。min_width_alternate是min_width的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：perimeter=24；min_width=5；min_width_alternate=7；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1e81bdfd706ea6eb9be87043280fc0687290f2f6b82b90cb6d107f1384d1ddf9",
+      "facts": {
+        "perimeter": "24",
+        "min_width": "5",
+        "min_width_alternate": "7",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1e81bdfd706ea6eb9be87043280fc0687290f2f6b82b90cb6d107f1384d1ddf9",
+      "facts": {
+        "perimeter": "24",
+        "min_width": "5",
+        "min_width_alternate": "7",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对最小宽度b。令宽y≥b，长x=12−y>0，求最大面积y(12−y)。顶点在y=6，核对后若b≤6可取顶点，若6<b<12则宽取b。b≥12时无正长可行解。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  },
+  {
+    "id": "H_GEOMETRY_10",
+    "family_id": "H_GEOMETRY",
+    "split": "holdout",
+    "problem": "用固定总长度的围栏围一个矩形，内部再加若干道互相平行的隔栏以均分小区。两份方案记录的隔栏道数不同。核对后求外圈面积最大的尺寸和最大面积。divider_count_alternate是divider_count的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：fence_length=38；divider_count=1；divider_count_alternate=2；length_unit=m。不得擅自修改给定事实。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "e55140ea6e4d8ee543891686a6d543fb4e79544b83556e088847a054892d0278",
+      "facts": {
+        "fence_length": "38",
+        "divider_count": "1",
+        "divider_count_alternate": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "e55140ea6e4d8ee543891686a6d543fb4e79544b83556e088847a054892d0278",
+      "facts": {
+        "fence_length": "38",
+        "divider_count": "1",
+        "divider_count_alternate": "2",
+        "length_unit": "m"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "先核对隔栏道数d。设平行于隔栏的边为x，垂直边为y，(2+d)x+2y=38。面积最大时两项围栏支出相等，x=38/[2(2+d)]，y=38/4，面积38²/[8(2+d)]。该等号条件来自固定正数和下的乘积最大。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    }
+  }
+]

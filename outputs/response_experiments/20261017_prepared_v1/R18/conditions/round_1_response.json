@@ -1,0 +1,28 @@
+{
+  "id": "f157f209-bbc2-495f-84b8-cafb9dedd1d8",
+  "object": "chat.completion",
+  "created": 1792242823,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"unsupported\",\"questions\":[\"当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2139,
+    "completion_tokens": 48,
+    "total_tokens": 2187,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 475
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

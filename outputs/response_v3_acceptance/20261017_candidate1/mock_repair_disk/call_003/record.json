@@ -1,0 +1,26 @@
+{
+  "id": "DEVELOPMENT_MOCK_08",
+  "arm": "diagnostic",
+  "repeat": 0,
+  "step": 1,
+  "before": {
+    "status": "needs_clarification",
+    "questions": [
+      "请核对缺失或冲突的记录。"
+    ],
+    "model": null
+  },
+  "current": {
+    "status": "unsupported",
+    "questions": [],
+    "model": null
+  },
+  "submission": {
+    "status": "unsupported",
+    "questions": [],
+    "model": null
+  },
+  "error": null,
+  "usage": null,
+  "direct_corrections": 0
+}

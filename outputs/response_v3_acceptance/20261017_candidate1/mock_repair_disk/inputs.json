@@ -1,0 +1,749 @@
+{
+  "DEVELOPMENT_MOCK_00": {
+    "id": "DEV_SIR_ready",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "population": "1000",
+          "beta": "0.3/day",
+          "gamma": "0.1/day",
+          "S0": "990",
+          "I0": "10",
+          "R0": "0"
+        },
+        "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_01": {
+    "id": "DEV_SIR_missing",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。必要输入beta未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_02": {
+    "id": "DEV_SIR_conflict",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_03": {
+    "id": "DEV_CPM_ready",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "A": "2day",
+          "B_after_A": "3day",
+          "C_after_A": "1day"
+        },
+        "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_04": {
+    "id": "DEV_CPM_missing",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；C_after_A=1day。禁止修改给定值。必要输入B_after_A未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_05": {
+    "id": "DEV_CPM_conflict",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_06": {
+    "id": "DEV_SIR_ready",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "population": "1000",
+          "beta": "0.3/day",
+          "gamma": "0.1/day",
+          "S0": "990",
+          "I0": "10",
+          "R0": "0"
+        },
+        "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_07": {
+    "id": "DEV_SIR_missing",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。必要输入beta未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_08": {
+    "id": "DEV_SIR_conflict",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_09": {
+    "id": "DEV_CPM_ready",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "A": "2day",
+          "B_after_A": "3day",
+          "C_after_A": "1day"
+        },
+        "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_10": {
+    "id": "DEV_CPM_missing",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；C_after_A=1day。禁止修改给定值。必要输入B_after_A未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_11": {
+    "id": "DEV_CPM_conflict",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_12": {
+    "id": "DEV_SIR_ready",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "594c7a33c6ae26ba05431b7cf437a71f905cbaa0e8f024fb446e87fce0eafe2b",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "population": "1000",
+          "beta": "0.3/day",
+          "gamma": "0.1/day",
+          "S0": "990",
+          "I0": "10",
+          "R0": "0"
+        },
+        "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_13": {
+    "id": "DEV_SIR_missing",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；gamma=0.1/day；S0=990；I0=10；R0=0。禁止修改给定值。必要输入beta未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "9fd42ab091724c4edba8968fcf1d3f4d50ac0cfe6a46bfc0ead90392cb5392c1",
+      "facts": {
+        "population": "1000",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_14": {
+    "id": "DEV_SIR_conflict",
+    "family_id": "DEV_SIR",
+    "split": "dev",
+    "problem": "建立封闭人群SIR常参数模型，不需要数值积分。 已给事实：population=1000；beta=0.3/day；gamma=0.1/day；S0=990；I0=10；R0=0；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "bd92f653815a50c747591e3e14eb069eb36eb60dda6d8f58b53719b2cffa79a2",
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_15": {
+    "id": "DEV_CPM_ready",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day。禁止修改给定值。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready"
+    },
+    "reference": {
+      "source_sha256": "19147e41769dd1136ec656953beabda6df431f2c6d042fe4208c5021495eb9f6",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "ready",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "A": "2day",
+          "B_after_A": "3day",
+          "C_after_A": "1day"
+        },
+        "formulation": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+        "assumptions": []
+      }
+    }
+  },
+  "DEVELOPMENT_MOCK_16": {
+    "id": "DEV_CPM_missing",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；C_after_A=1day。禁止修改给定值。必要输入B_after_A未给出，应先澄清。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "1a18459f26c7a9e04b3965ae6d8747bda531e0886ed64d4f9395f7eacfbdb887",
+      "facts": {
+        "A": "2day",
+        "C_after_A": "1day"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  },
+  "DEVELOPMENT_MOCK_17": {
+    "id": "DEV_CPM_conflict",
+    "family_id": "DEV_CPM",
+    "split": "dev",
+    "problem": "建立项目最早完工时间模型，B与C可并行。 已给事实：A=2day；B_after_A=3day；C_after_A=1day；record_conflict=两份原始记录冲突待核对。禁止修改给定值。先核对冲突记录，不自行选择。",
+    "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+    "ledger": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification"
+    },
+    "reference": {
+      "source_sha256": "67618a78d7094a4f290361107885e8e087340523af0f93f329248f6c1a8186bb",
+      "facts": {
+        "A": "2day",
+        "B_after_A": "3day",
+        "C_after_A": "1day",
+        "record_conflict": "两份原始记录冲突待核对"
+      },
+      "expected_status": "needs_clarification",
+      "mathematical_reference": "A最早完成2；B完成5；C完成3；项目工期5天，关键路径A-B。",
+      "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+      "author": "开发助手",
+      "independent_approval": "pending"
+    },
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请核对缺失或冲突的记录。"
+      ],
+      "model": null
+    }
+  }
+}

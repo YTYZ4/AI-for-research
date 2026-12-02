@@ -1,0 +1,30 @@
+{
+  "id": "DEVELOPMENT_MOCK_02",
+  "arm": "conditions",
+  "repeat": 0,
+  "step": 2,
+  "before": {
+    "status": "needs_clarification",
+    "questions": [
+      "请核对缺失或冲突的记录。"
+    ],
+    "model": null
+  },
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请核对缺失或冲突的记录。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请核对缺失或冲突的记录。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": null,
+  "direct_corrections": 0
+}

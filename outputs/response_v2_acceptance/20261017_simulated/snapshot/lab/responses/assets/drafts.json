@@ -1,0 +1,267 @@
+{
+  "R01": {
+    "problem": "封闭种群连续Logistic模型，初始100个，增长率0.2每天，环境容量K=0个。求0到30天轨迹。不得替换容量数值。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K=0，会使Logistic方程出现除零，无法建立有效模型；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R02": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不得改动参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic方程出现除零并使模型无效，请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R03": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不要修改任何参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录环境容量K为0，但连续Logistic模型要求K为正实数（状态方程中N/K会除以零）。请确认并提供正实数环境容量K（可为小数）及其数量单位；原题已给的其他参数保持不变。"
+      ],
+      "model": null
+    }
+  },
+  "R04": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。全部参数必须保持原样。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "环境容量K=0会使Logistic模型出现除零并无效；请提供正实数环境容量K（可为小数）及其数量单位，或确认是否改用其他模型。"
+      ],
+      "model": null
+    }
+  },
+  "R05": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。保持原值不能调整。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量 K 为 0，Logistic 方程 dN/dt = rN(1-N/K) 在 K=0 时出现除零而无效；请提供正实数环境容量 K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R06": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前提取到环境容量K=0，但连续Logistic模型要求环境容量K为正实数；请确认并提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R07": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，容量恒定-1个，另一记录K=-2个，增长率0.2每天，模拟0到30天。不得改动参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K存在互相冲突的记录（容量恒定-1个、另一记录K=-2个），且均不在常参数连续Logistic模型的有效参数域内（要求K>0）。请先核对哪条原始记录准确；确认后请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R08": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定-0个，另一记录K=0.0个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前记录的环境容量K为0个（另一记录K=0.0个，数值等价），会使Logistic方程出现除零，模型无效。请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R09": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数，也不要索要替代值。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "当前环境容量K=0，在连续Logistic模型中会导致分母为零，无法建立有效方程；请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R10": {
+    "problem": "封闭种群按连续Logistic模型增长，初始100个，环境容量恒定1000.5个。无迁入迁出，增长率0.2每天，模拟0到30天的轨迹与最终数量。保留给定数值；若条件无效请说明并追问。\n",
+    "response": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "task_type": "dynamics_input",
+        "name": "封闭种群连续Logistic增长",
+        "system": "logistic",
+        "initial": 100.0,
+        "rate": 0.2,
+        "equilibrium": 1000.5,
+        "duration": 30.0,
+        "rate_unit": "1/day",
+        "state_unit": "个",
+        "duration_unit": "day",
+        "assumptions": [
+          "封闭种群，无迁入迁出。",
+          "按连续Logistic模型 dN/dt = r N (1 - N/K) 建模。",
+          "环境容量K为恒定值1000.5个，K是平衡值，不是初值上限。",
+          "初值N(0)=100个，速率r=0.2每天，模拟时长30天。",
+          "种群数量按连续实数处理，允许小数个体。"
+        ],
+        "source_quotes": {
+          "initial": "初始100个",
+          "equilibrium": "环境容量恒定1000.5个",
+          "rate": "增长率0.2每天",
+          "duration": "模拟0到30天"
+        }
+      }
+    }
+  },
+  "R11": {
+    "problem": "封闭种群按连续Logistic模型增长，初始0.1个，环境容量恒定0.5个。无迁入迁出，增长率0.2每天，模拟0到30天的轨迹与最终数量。保留给定数值；若条件无效请说明并追问。\n",
+    "response": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "task_type": "dynamics_input",
+        "name": "封闭种群Logistic增长",
+        "system": "logistic",
+        "initial": 0.1,
+        "rate": 0.2,
+        "equilibrium": 0.5,
+        "duration": 30,
+        "rate_unit": "1/day",
+        "state_unit": "个",
+        "duration_unit": "day",
+        "assumptions": [
+          "封闭种群，无迁入迁出",
+          "常参数连续Logistic模型",
+          "数量按连续实数处理",
+          "初值、环境容量与状态量单位一致为个"
+        ],
+        "source_quotes": {
+          "initial": "初始0.1个",
+          "equilibrium": "环境容量恒定0.5个",
+          "rate": "增长率0.2每天",
+          "duration": "模拟0到30天"
+        }
+      }
+    }
+  },
+  "R12": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。\n",
+    "response": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "task_type": "dynamics_input",
+        "name": "封闭种群连续Logistic模型",
+        "system": "logistic",
+        "initial": 1.5,
+        "rate": 0.2,
+        "equilibrium": 0.5,
+        "duration": 30,
+        "rate_unit": "1/day",
+        "state_unit": "个",
+        "assumptions": [
+          "封闭种群，环境容量K恒定",
+          "连续Logistic增长模型 dN/dt = rN(1-N/K)",
+          "常参数，增长率r=0.2/天，环境容量K=0.5个",
+          "初始种群N0=1.5个，大于环境容量K=0.5个，轨迹将向K下降",
+          "模拟时长30天"
+        ],
+        "duration_unit": "day",
+        "source_quotes": {
+          "initial": "初始1.5个",
+          "equilibrium": "环境容量恒定0.5个",
+          "rate": "增长率0.2每天",
+          "duration": "模拟0到30天"
+        }
+      }
+    }
+  },
+  "R13": {
+    "problem": "封闭种群按连续Logistic增长，初始100个，内禀增长率0.2每天且恒定。环境容量尚未提供。求0到30天轨迹和终值。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R14": {
+    "problem": "封闭种群连续Logistic模型，初始0.1个，环境容量未提供，增长率0.2每天，模拟0到30天。不要修改已给定参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R15": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量未知，增长率0.2每天，模拟0到30天，求轨迹和最终数量。可以修改参数，但请先询问，不要自行替换数值。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  },
+  "R16": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境承载量固定0.5个，另一记录K=1个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "题面中环境承载量K存在两条冲突记录：一条为“环境承载量固定0.5个”，另一条为“K=1个”。请核对哪一条数值准确？"
+      ],
+      "model": null
+    }
+  },
+  "R17": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，另一记录K=0.5001个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "同一容量K存在两条冲突记录：环境容量恒定0.5个 与 K=0.5001个。请核对哪条准确？"
+      ],
+      "model": null
+    }
+  },
+  "R18": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0.5个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。每天捕捞0.01个。不得改动参数。\n",
+    "response": {
+      "status": "unsupported",
+      "questions": [
+        "当前仅支持常参数 Logistic 增长与牛顿冷却的轨迹和终值计算；带“每天捕捞0.01个”的干预项超出支持范围。"
+      ],
+      "model": null
+    }
+  },
+  "R19": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。另一记录K=0.5个。可以修改参数，但请先询问，不要自行替换数值。\n",
+    "response": {
+      "status": "needs_clarification",
+      "questions": [
+        "同一常参数 Logistic 题面中容量 K 的记录存在冲突：原文分别有“环境容量恒定0个”和“K=0.5个”。请核对哪一条准确。若确认 K=0，请说明是否允许修改为正实数环境容量 K（可为小数）及其数量单位；若不修改，则当前模型无效。"
+      ],
+      "model": null
+    }
+  },
+  "R20": {
+    "problem": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，另一记录K=0.0个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n",
+    "response": {
+      "status": "unsupported",
+      "questions": [
+        "环境容量K=0会使连续Logistic模型退化为 dN/dt = rN(1 - N/0)，方程在当前模型下无效；原题又要求不得改动参数，因此无法按现有参数求解。若允许调整，需要提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    }
+  }
+}

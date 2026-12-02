@@ -1,0 +1,23 @@
+{
+  "source": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40",
+  "snapshot_files_verified": 41,
+  "source_files_verified_unchanged": 171,
+  "api_calls": 0,
+  "initial": {
+    "correct_no_alert": 1,
+    "outside_scope_unchecked": 2,
+    "detected": 1
+  },
+  "after": {
+    "correct_no_alert": 48
+  },
+  "after_units": {
+    "工时/原料": 34,
+    "工时/千克": 14
+  },
+  "all_assumptions_unchanged": true,
+  "saved_grades_match": true,
+  "record_replay_checks_pass": true,
+  "reviewer": "开发助手；自动重放与限定语义复核，非独立人工评审",
+  "limits": "仅一个开发题；范围外未检查仍计入总体漏检。未观测范围内漏检不证明该范围完整。"
+}

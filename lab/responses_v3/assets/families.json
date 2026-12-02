@@ -1,0 +1,55 @@
+{
+  "version": "v3_candidate_1",
+  "families": [
+    {
+      "id": "DEV_SIR",
+      "split": "dev",
+      "name": "SIR传播",
+      "reason": "已明确转开发；不再作为该版本保留族"
+    },
+    {
+      "id": "DEV_CPM",
+      "split": "dev",
+      "name": "项目关键路径",
+      "reason": "已明确转开发；不再作为该版本保留族"
+    },
+    {
+      "id": "H_STAFF",
+      "split": "holdout",
+      "name": "覆盖排班/任务分配",
+      "reason": "保守合并人员排班与匹配，禁止分别当独立族"
+    },
+    {
+      "id": "H_FACILITY",
+      "split": "holdout",
+      "name": "带固定启用成本的设施选址",
+      "reason": "含离散启用决策，不等于旧固定设施运输"
+    },
+    {
+      "id": "H_TREE",
+      "split": "holdout",
+      "name": "无向最小生成树",
+      "reason": "选择连通无环子图，不是最短路径或最大流"
+    },
+    {
+      "id": "H_BAYES",
+      "split": "holdout",
+      "name": "贝叶斯检测推断",
+      "reason": "新概率推断族"
+    },
+    {
+      "id": "H_QUEUE",
+      "split": "holdout",
+      "name": "稳态单服务台排队",
+      "reason": "新随机服务系统族"
+    },
+    {
+      "id": "H_GEOMETRY",
+      "split": "holdout",
+      "name": "几何约束极值",
+      "reason": "几何非线性目标，不是旧线性生产规划"
+    }
+  ],
+  "excluded": "旧8开发族、饲料混合、同构单位/措辞变体；指数衰减与双室暂不纳入，避免与旧冷却线性动态族混淆",
+  "holdout_status": "仅题面/参考已编制；独立来源与族划分审查待签署，尚未形成获批保留集"
+}

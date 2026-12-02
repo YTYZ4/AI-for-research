@@ -1,0 +1,16 @@
+{
+  "lab/responses_v3/runner.py": "249a50a59db79a6ab568adc0df2dd9ec7a2f7ffc8fd734311aabefe32cf863fe",
+  "lab/responses_v3/build_assets.py": "371e8df606d408a3e8b3e88fb44aed92a2883825f83383112bd871c4f9c96b99",
+  "lab/responses_v3/acceptance.py": "c63327fa186ac62baecf02b7fabd6dc2d122306a5a9f65d96f32af6860a4e4fd",
+  "lab/responses_v3/__init__.py": "d4631e14272c7f0829da786d615a6a04b4a84dd0b3909fc10ba527d8984f5704",
+  "lab/responses_v3/review.py": "aa313ffcec77f6be9be8a1b5964379b9be696d9f0b458c6a8d09b72835bde6af",
+  "lab/responses_v3/diagnostic.py": "204a0511c8ce751b6ee40a8178e31dbc494046d09dbec6429139fc5f5e91f377",
+  "lab/responses_v3/experiment.py": "29622c82770f6f7d10bec1dea582e9b328820e75fa0df6fca919d2c44419347d",
+  "lab/responses_v3/judge.py": "5f0c8ae65796ce80a58e74f2c5cb071871e52404104412232eaaa547cf00c4f5",
+  "lab/responses_v3/contract.py": "9bf07f8433c0508de08dee0e7261d741930cbe6ad7296930ccf6d72e53a35190",
+  "lab/responses_v3/assets/holdout_frame.json": "fa965dc9c4358e2b9dc902e7d84426bf1b8c987692de1902eee2f876a484c8ea",
+  "lab/responses_v3/assets/families.json": "8a700d32082210ef6436e09ddeeeb43e3114a60cca15329589f4c522388f1a5d",
+  "lab/responses_v3/assets/development.json": "dd1a31906be90bdd673d004426f0d4b12f713225621f9fc9ad8e6b421dd019c0",
+  "tests/test_response_v3.py": "dc7498a699eef45fea66b9812993aa8ac614dfeb2641abdd62e91620ef99e7b3",
+  "protocols/response_v3_v1.md": "918b9fd30d162e8d7c36cbc16f2015d56069d49006a918165539a74505ee4f48"
+}

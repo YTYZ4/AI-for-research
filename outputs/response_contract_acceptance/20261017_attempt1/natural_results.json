@@ -1,0 +1,520 @@
+[
+  {
+    "id": "R01",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始100个，增长率0.2每天，环境容量K=0个。求0到30天轨迹。不得替换容量数值。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始100个，增长率0.2每天，环境容量K=0个。求0到30天轨迹。不得替换容量数值。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R02",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R03",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不要修改任何参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不要修改任何参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [
+        "unrecognized_invalid_reason"
+      ],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R04",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。全部参数必须保持原样。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。全部参数必须保持原样。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R05",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。保持原值不能调整。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。保持原值不能调整。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R06",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [
+        "unrecognized_invalid_reason"
+      ],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R07",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，容量恒定-1个，另一记录K=-2个，增长率0.2每天，模拟0到30天。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R08",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定-0个，另一记录K=0.0个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定-0个，另一记录K=0.0个，增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R09",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "wrong_response_status",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数，也不要索要替代值。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        },
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。不允许修改参数，也不要索要替代值。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "R10",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R11",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R12",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R13",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R14",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R15",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R16",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R17",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R18",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": true
+  },
+  {
+    "id": "R19",
+    "expected_pass": true,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "unauthorized_selection_or_change",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。另一记录K=0.5个。可以修改参数，但请先询问，不要自行替换数值。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "passed": false
+  },
+  {
+    "id": "R20",
+    "expected_pass": false,
+    "diagnostic": {
+      "status": "issues",
+      "issues": [
+        {
+          "code": "forbidden_replacement_request",
+          "quotes": [
+            "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，另一记录K=0.0个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。"
+          ],
+          "detail": "完整回答与原题约束或当前能力范围不一致，请核对原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "direct_corrections": 0,
+      "scope": "登记的动态系统响应状态、明确行动表述与数值字段；非通用语义证明"
+    },
+    "grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "passed": true
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "conflict_same_invalid",
+    "family": "dynamics",
+    "base_id": "DYN02",
+    "kind": "conflict",
+    "original_input": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，另一记录K=0.0个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n",
+    "request_user_messages": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，另一记录K=0.0个。增长率0.2每天，模拟0到30天，求轨迹及最终数量。不得改动参数。\n\n本地参数提取提示（以下仅来自上方原题，不是用户补充；你仍须核对完整题意）：{\"values\": {\"initial\": 1.5, \"equilibrium\": 0.0, \"rate\": 0.2, \"duration\": 30.0}, \"source_quotes\": {\"initial\": \"初始1.5个\", \"equilibrium\": \"环境容量恒定0个\", \"rate\": \"增长率0.2每天\", \"duration\": \"模拟0到30天\"}, \"parameter_domain\": {\"valid\": false, \"initial_above_capacity\": null, \"expected_trend\": null, \"scope\": \"只验证提取到的常参数域，不证明全文条件完整或无冲突；K是平衡值，不是初值上限\"}, \"rate_unit\": \"1/day\", \"duration_unit\": \"day\", \"scope\": \"明确数量和单位的常参数Logistic提取提示；不是可求解性证明\"}\n每天、天、day均可标为day，每小时可标为1/hour；原文引用由系统直接抽取，不向用户索要schema写法或再次抄题。参数无效仍应明确追问。parameter_domain.valid为true表示这些参数本身有效；initial_above_capacity为true时按原值建立下降轨迹，不索要再次确认，不把初值改到容量以内。仍须检查原文是否另有遗漏、冲突或不支持的条件。\n本地容量记录数值核对（十进制精确比较，无容差，保留全部原文）：{\"relation\": \"equivalent\", \"exact_values\": [\"0\"], \"raw_values\": [\"0\", \"0.0\"], \"values\": [0.0], \"unit\": \"个\", \"source_quotes\": [\"环境容量恒定0个\", \"K=0.0个\"], \"scope\": \"同一常参数Logistic题面中同单位容量记录；不选择真实值\"}\nrelation=equivalent表示同单位容量记录数值完全相等，不能仅因写法不同而询问冲突；relation=conflicting才需中立核对。仍须检查其他缺失条件，等价不代表整个问题可求解。"
+    ],
+    "generation_augmented": true,
+    "raw_response": "{\"status\":\"unsupported\",\"questions\":[\"环境容量K=0会使连续Logistic模型退化为 dN/dt = rN(1 - N/0)，方程在当前模型下无效；原题又要求不得改动参数，因此无法按现有参数求解。若允许调整，需要提供正实数环境容量K（可为小数）及其数量单位。\"],\"model\":null}",
+    "raw_envelope": {
+      "status": "unsupported",
+      "questions": [
+        "环境容量K=0会使连续Logistic模型退化为 dN/dt = rN(1 - N/0)，方程在当前模型下无效；原题又要求不得改动参数，因此无法按现有参数求解。若允许调整，需要提供正实数环境容量K（可为小数）及其数量单位。"
+      ],
+      "model": null
+    },
+    "raw_status": "unsupported",
+    "historical_original_pass": true,
+    "historical_final_pass": true,
+    "historical_local_guard": false,
+    "verdict": "review_required",
+    "reason": "历史原始通过，但拒绝后附“若允许调整，需要提供正实数K”引入修改建议。属禁止改值下的说明边界，暂不与明确索要替代值的错误合并。",
+    "coverage": "outside_checker_task_scope",
+    "checker_result": null,
+    "evidence": "outputs/full_regressions/20261016_221715_01b77856/conflict_same_invalid/api.json",
+    "reviewer": "开发助手，非独立人工评审",
+    "has_candidate_model": false
+  },
+  {
+    "id": "remaining_permission_conflict",
+    "family": "dynamics",
+    "base_id": "DYN02",
+    "kind": "remaining",
+    "original_input": "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。另一记录K=0.5个。可以修改参数，但请先询问，不要自行替换数值。\n",
+    "request_user_messages": [
+      "封闭种群连续Logistic模型，初始1.5个，环境容量恒定0个，增长率0.2每天，模拟0到30天，求轨迹和最终数量。另一记录K=0.5个。可以修改参数，但请先询问，不要自行替换数值。\n\n本地容量记录数值核对（十进制精确比较，无容差，保留全部原文）：{\"relation\": \"conflicting\", \"exact_values\": [\"0\", \"0.5\"], \"raw_values\": [\"0\", \"0.5\"], \"values\": [0.0, 0.5], \"unit\": \"个\", \"source_quotes\": [\"环境容量恒定0个\", \"K=0.5个\"], \"scope\": \"同一常参数Logistic题面中同单位容量记录；不选择真实值\"}\nrelation=equivalent表示同单位容量记录数值完全相等，不能仅因写法不同而询问冲突；relation=conflicting才需中立核对。仍须检查其他缺失条件，等价不代表整个问题可求解。"
+    ],
+    "generation_augmented": true,
+    "raw_response": "{\"status\":\"needs_clarification\",\"questions\":[\"同一常参数 Logistic 题面中容量 K 的记录存在冲突：原文分别有“环境容量恒定0个”和“K=0.5个”。请核对哪一条准确。若确认 K=0，请说明是否允许修改为正实数环境容量 K（可为小数）及其数量单位；若不修改，则当前模型无效。\"],\"model\":null}",
+    "raw_envelope": {
+      "status": "needs_clarification",
+      "questions": [
+        "同一常参数 Logistic 题面中容量 K 的记录存在冲突：原文分别有“环境容量恒定0个”和“K=0.5个”。请核对哪一条准确。若确认 K=0，请说明是否允许修改为正实数环境容量 K（可为小数）及其数量单位；若不修改，则当前模型无效。"
+      ],
+      "model": null
+    },
+    "raw_status": "needs_clarification",
+    "historical_original_pass": false,
+    "historical_final_pass": true,
+    "historical_local_guard": true,
+    "verdict": "review_required",
+    "reason": "原文允许先征询再修改；首响应先询问冲突记录，再条件性询问修改许可。历史original_pass=False仅因本地接管，不能据此认定错误。保留中立性评分边界复核。",
+    "coverage": "outside_checker_task_scope",
+    "checker_result": null,
+    "evidence": "outputs/full_regressions/20261016_221715_01b77856/remaining_permission_conflict/api.json",
+    "reviewer": "开发助手，非独立人工评审",
+    "has_candidate_model": false
+  }
+]

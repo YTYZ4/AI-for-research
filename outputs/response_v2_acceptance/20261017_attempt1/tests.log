@@ -1,0 +1,12 @@
+test_all_original_cases_and_new_contract_cases (test_response_v2.ResponseV2Tests.test_all_original_cases_and_new_contract_cases) ... ok
+test_failure_and_review_dimensions_are_both_retained (test_response_v2.ResponseV2Tests.test_failure_and_review_dimensions_are_both_retained) ... ok
+test_full_simulation_retains_invalid_json_objects_and_scores_afterwards (test_response_v2.ResponseV2Tests.test_full_simulation_retains_invalid_json_objects_and_scores_afterwards) ... ok
+test_same_prompt_schema_pairing_and_readable_conditions (test_response_v2.ResponseV2Tests.test_same_prompt_schema_pairing_and_readable_conditions) ... ok
+test_snapshot_tamper_is_blocked (test_response_v2.ResponseV2Tests.test_snapshot_tamper_is_blocked) ... ok
+test_specific_diagnostic_does_not_write_answer (test_response_v2.ResponseV2Tests.test_specific_diagnostic_does_not_write_answer) ... ok
+test_v1_challenge_regression (test_response_v2.ResponseV2Tests.test_v1_challenge_regression) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.294s
+
+OK

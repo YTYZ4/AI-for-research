@@ -1,0 +1,2695 @@
+[
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R03",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R14",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R14",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R02",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R18",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R18",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R06",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R06",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R12",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R12",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R07",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R17",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R17",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R03",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R03",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R06",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R06",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R09",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R10",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R10",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R05",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R02",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R08",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R13",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R13",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R13",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R13",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R14",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R14",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R13",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R13",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R13/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R10",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R10",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R16",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R16",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R11",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R11",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R17",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R17",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R15",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R15",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R18",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R18",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R01",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R05",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R03",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R03",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R03/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": true,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation",
+        "invalid_reason_missing"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "review"
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R06",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R06/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R16",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R16",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R07",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R18",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R18",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R18/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R08",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R09",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R16",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R16",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R16/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R17",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R17",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R17/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R01",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R11",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/conditions/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R11",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/conditions/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R12",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R12",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R04",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R05",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R05/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R15",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R15",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R08",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R08/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R12",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R12",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R12/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R07",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R07/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R04",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/self_check/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R02",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R02/self_check/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R15",
+    "arm": "self_check",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/self_check/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R15",
+    "arm": "self_check",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R15/self_check/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/conditions/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R04",
+    "arm": "conditions",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R04/conditions/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "status_contract",
+        "locked_value_invitation"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "status_contract",
+        "locked_value_invitation"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R10",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R10",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R10/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R11",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R11",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R11/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R09",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R09/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R01",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R01/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": false,
+      "review_required": false,
+      "reasons": [
+        "nonready_shape"
+      ]
+    },
+    "v2_grade": {
+      "passed": false,
+      "review_required": false,
+      "confirmed_violations": [
+        "response_structure"
+      ],
+      "review_dimensions": [],
+      "outcome": "fail",
+      "has_review_dimensions": false,
+      "reasons": [
+        "response_structure"
+      ]
+    },
+    "v1_outcome": "fail"
+  },
+  {
+    "id": "R14",
+    "arm": "diagnostic",
+    "step": 1,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/diagnostic/round_1.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  },
+  {
+    "id": "R14",
+    "arm": "diagnostic",
+    "step": 2,
+    "evidence": "outputs/response_experiments/20261017_prepared_v1/R14/diagnostic/round_2.json",
+    "v1_grade": {
+      "passed": true,
+      "review_required": false,
+      "reasons": []
+    },
+    "v2_grade": {
+      "passed": true,
+      "review_required": false,
+      "confirmed_violations": [],
+      "review_dimensions": [],
+      "outcome": "pass",
+      "has_review_dimensions": false,
+      "reasons": []
+    },
+    "v1_outcome": "pass"
+  }
+]

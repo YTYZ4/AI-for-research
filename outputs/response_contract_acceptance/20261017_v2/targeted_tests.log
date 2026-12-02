@@ -1,0 +1,12 @@
+test_bad_binding_and_rubric (test_response_contract.ResponseContractTests.test_bad_binding_and_rubric) ... ok
+test_challenges (test_response_contract.ResponseContractTests.test_challenges) ... ok
+test_judge_has_no_checker_or_runtime_guard_dependency (test_response_contract.ResponseContractTests.test_judge_has_no_checker_or_runtime_guard_dependency) ... ok
+test_natural_inputs_and_two_boundaries (test_response_contract.ResponseContractTests.test_natural_inputs_and_two_boundaries) ... ok
+test_108_calls_failure_retention_and_delayed_judge (test_response_experiment.ResponseExperimentTests.test_108_calls_failure_retention_and_delayed_judge) ... ok
+test_freeze_and_completion_guard (test_response_experiment.ResponseExperimentTests.test_freeze_and_completion_guard) ... ok
+test_pairing_for_all_cases (test_response_experiment.ResponseExperimentTests.test_pairing_for_all_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.156s
+
+OK

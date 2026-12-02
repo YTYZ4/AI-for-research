@@ -1,0 +1,24 @@
+{
+  "presentation_only": true,
+  "source_directory": "outputs/response_reference_review/20261017_chinese_forms",
+  "results": [
+    {
+      "file": "专业数学预审_待分配.xlsx",
+      "original_nonempty_cells_preserved": 1565,
+      "dropdowns_preserved": true,
+      "sha256": "0172a25542f3c76e44b74e15dc6691920e4a15a8358e74bd13853a4b0466c5f8"
+    },
+    {
+      "file": "普通审阅表_A.xlsx",
+      "original_nonempty_cells_preserved": 905,
+      "dropdowns_preserved": true,
+      "sha256": "819588d7506e042169ddb3d42d52967d0b5ea9d7f1d622a86f70329ce5a8d952"
+    },
+    {
+      "file": "普通审阅表_B.xlsx",
+      "original_nonempty_cells_preserved": 905,
+      "dropdowns_preserved": true,
+      "sha256": "1acd38f4d971634f0285788fd18bb2f0c92dca53b1a09d7ce5f8d0bf81039806"
+    }
+  ]
+}

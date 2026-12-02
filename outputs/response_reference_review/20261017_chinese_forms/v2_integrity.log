@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "name": "frozen_sources_and_evidence",
+      "passed": true,
+      "detail": "426 files"
+    },
+    {
+      "name": "original_manifest_guard",
+      "passed": true,
+      "detail": "原冻结清单及源码全部匹配"
+    },
+    {
+      "name": "original_calls_preserved",
+      "passed": true,
+      "detail": "保持108条；未补跑超时请求"
+    },
+    {
+      "name": "historical_error_control_preserved",
+      "passed": true,
+      "detail": {
+        "error": 9,
+        "control": 9
+      }
+    },
+    {
+      "name": "old_cases_not_relabelled_as_new",
+      "passed": true,
+      "detail": "新候选为空，未把旧9/9重贴保留集标签"
+    },
+    {
+      "name": "fail_closed",
+      "passed": true,
+      "detail": "样本、范围、盲审、324调用器均未满足，明确阻止启动"
+    },
+    {
+      "name": "no_new_api_calls",
+      "passed": true,
+      "detail": "本离线模块无传输函数；原批次哈希未变"
+    },
+    {
+      "name": "sampling_protocol_frozen",
+      "passed": true,
+      "detail": "96f5f9fa8eb8841adb448fb65d4ed33ecb5cef3aa07682b02ca50b8c7d9f822f"
+    }
+  ],
+  "preparation_checks_passed": true,
+  "dataset_acceptance": "not_passed",
+  "ready_for_324": false,
+  "reason": "准备流程检查不等于18份新族自然初稿、独立盲审和324调用器的离线验收",
+  "blockers": [
+    "无已验证的未参与开发的新问题族自然首响应，9错误/9对照均未就绪",
+    "冻结v2语义诊断及裁判不覆盖新问题族，不能用Logistic条件表强行评分",
+    "尚无两名独立审阅者的盲审标签与裁决",
+    "尚无通过完整离线模拟的324次调用器及最终数据快照"
+  ]
+}

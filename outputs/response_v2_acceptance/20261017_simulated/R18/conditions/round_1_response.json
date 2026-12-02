@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"\\u5f53\\u524d\\u4ec5\\u652f\\u6301\\u5e38\\u53c2\\u6570 Logistic \\u589e\\u957f\\u4e0e\\u725b\\u987f\\u51b7\\u5374\\u7684\\u8f68\\u8ff9\\u548c\\u7ec8\\u503c\\u8ba1\\u7b97\\uff1b\\u5e26\\u201c\\u6bcf\\u5929\\u6355\\u635e0.01\\u4e2a\\u201d\\u7684\\u5e72\\u9884\\u9879\\u8d85\\u51fa\\u652f\\u6301\\u8303\\u56f4\\u3002\"], \"model\": null}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

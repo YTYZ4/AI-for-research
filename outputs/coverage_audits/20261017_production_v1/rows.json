@@ -1,0 +1,5822 @@
+[
+  {
+    "phase": "initial",
+    "case": "V1",
+    "arm": "",
+    "repeat": 0,
+    "step": 0,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "initial",
+    "case": "V2",
+    "arm": "",
+    "repeat": 0,
+    "step": 0,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": -0.0,
+        "B": 100.0
+      },
+      "objective": 3000.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": false,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "outside_scope_unchecked",
+    "scope_reason": "当前原题核对不覆盖约束遗漏或系数差异",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "initial",
+    "case": "V3",
+    "arm": "",
+    "repeat": 0,
+    "step": 0,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "continuous",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "continuous",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [
+        {
+          "code": "source_domain",
+          "variable": "A",
+          "quote": "产量均为非负整数",
+          "detail": "候选变量域与原文明示的全局产量域不一致"
+        },
+        {
+          "code": "source_domain",
+          "variable": "B",
+          "quote": "产量均为非负整数",
+          "detail": "候选变量域与原文明示的全局产量域不一致"
+        }
+      ],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": false,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": false,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": true,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "detected",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "initial",
+    "case": "V4",
+    "arm": "",
+    "repeat": 0,
+    "step": 0,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 80.0,
+        "B": -0.0
+      },
+      "objective": 3200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": false,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": false,
+      "answer_matches_problem": false,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "outside_scope_unchecked",
+    "scope_reason": "当前原题核对不覆盖约束遗漏或系数差异",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V1",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "correct_control",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V2",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "missing_material_constraint",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V3",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "continuous_instead_of_integer",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "千克"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "千克"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "program_feedback",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 1,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 2,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 1,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_1.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  },
+  {
+    "phase": "after",
+    "case": "V4",
+    "arm": "self_check",
+    "repeat": 3,
+    "step": 2,
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_2.json",
+    "model": {
+      "name": "生产计划",
+      "assumptions": [
+        "单位利润和资源消耗固定，收益与产量线性相加。",
+        "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+      ],
+      "variables": [
+        {
+          "name": "A",
+          "description": "产品 A 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        },
+        {
+          "name": "B",
+          "description": "产品 B 产量",
+          "unit": "件",
+          "kind": "integer",
+          "lower": 0,
+          "upper": null
+        }
+      ],
+      "objective": {
+        "sense": "max",
+        "terms": [
+          {
+            "variable": "A",
+            "coefficient": 40.0
+          },
+          {
+            "variable": "B",
+            "coefficient": 30.0
+          }
+        ],
+        "unit": "元"
+      },
+      "constraints": [
+        {
+          "name": "工时",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 2.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 1.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 100.0,
+          "unit": "工时"
+        },
+        {
+          "name": "原料",
+          "terms": [
+            {
+              "variable": "A",
+              "coefficient": 1.0
+            },
+            {
+              "variable": "B",
+              "coefficient": 2.0
+            }
+          ],
+          "sense": "<=",
+          "rhs": 80.0,
+          "unit": "原料"
+        }
+      ]
+    },
+    "public_result": {
+      "status": "optimal",
+      "values": {
+        "A": 40.0,
+        "B": 20.0
+      },
+      "objective": 2200.0
+    },
+    "diagnostic": {
+      "issues": [],
+      "scope": "仅结构、显式全局整数域及候选模型自身验证；未发现问题不证明原题建模正确"
+    },
+    "label": "wrong_labor_coefficient",
+    "grade": {
+      "passed": true,
+      "executable": true,
+      "candidate_self_valid": true,
+      "model_matches_problem": true,
+      "answer_matches_problem": true,
+      "reference_optimum": 2200,
+      "review_required": false,
+      "review_note": "模型不匹配但数值正确，需核对是否为已知域错误或等价表达；自动结果不靠数值放行"
+    },
+    "classification": "correct_no_alert",
+    "scope_reason": "",
+    "assumptions_match_reference": true,
+    "units": [
+      "工时",
+      "原料"
+    ],
+    "saved_grade_matches": true
+  }
+]

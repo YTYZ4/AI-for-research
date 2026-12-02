@@ -1,0 +1,1841 @@
+{
+  "version": "reference_review_v3_readability_20261127",
+  "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+  "families": {
+    "version": "v3_candidate_1",
+    "families": [
+      {
+        "id": "DEV_SIR",
+        "split": "dev",
+        "name": "SIR传播",
+        "reason": "已明确转开发；不再作为该版本保留族"
+      },
+      {
+        "id": "DEV_CPM",
+        "split": "dev",
+        "name": "项目关键路径",
+        "reason": "已明确转开发；不再作为该版本保留族"
+      },
+      {
+        "id": "H_STAFF",
+        "split": "holdout",
+        "name": "覆盖排班/任务分配",
+        "reason": "保守合并人员排班与匹配，禁止分别当独立族"
+      },
+      {
+        "id": "H_FACILITY",
+        "split": "holdout",
+        "name": "带固定启用成本的设施选址",
+        "reason": "含离散启用决策，不等于旧固定设施运输"
+      },
+      {
+        "id": "H_TREE",
+        "split": "holdout",
+        "name": "无向最小生成树",
+        "reason": "选择连通无环子图，不是最短路径或最大流"
+      },
+      {
+        "id": "H_BAYES",
+        "split": "holdout",
+        "name": "贝叶斯检测推断",
+        "reason": "新概率推断族"
+      },
+      {
+        "id": "H_QUEUE",
+        "split": "holdout",
+        "name": "稳态单服务台排队",
+        "reason": "新随机服务系统族"
+      },
+      {
+        "id": "H_GEOMETRY",
+        "split": "holdout",
+        "name": "几何约束极值",
+        "reason": "几何非线性目标，不是旧线性生产规划"
+      }
+    ],
+    "excluded": "旧8开发族、饲料混合、同构单位/措辞变体；指数衰减与双室暂不纳入，避免与旧冷却线性动态族混淆",
+    "holdout_status": "仅题面/参考已编制；独立来源与族划分审查待签署，尚未形成获批保留集"
+  },
+  "cases": [
+    {
+      "id": "H_STAFF_01",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 2 人，晚班需要 3 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=2、evening_demand=3、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "a698a98a398ed7d65aadde3cfb2bfb46a01164885466ce20341947e65310bb26",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "a698a98a398ed7d65aadde3cfb2bfb46a01164885466ce20341947e65310bb26",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_02",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 3 人，晚班需要 4 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=3、evening_demand=4、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "f99156671e923673d278077d67c9331ebe9646cdcc951e707740ad1a9ce4ef57",
+        "facts": {
+          "morning_demand": "3",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "f99156671e923673d278077d67c9331ebe9646cdcc951e707740ad1a9ce4ef57",
+        "facts": {
+          "morning_demand": "3",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_03",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 4 人，晚班需要 3 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=4、evening_demand=3、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "05c231dba5252858530d23f9d3a02d95b077b9ec979889d24dd03b827ca56d43",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "05c231dba5252858530d23f9d3a02d95b077b9ec979889d24dd03b827ca56d43",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_04",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 2 人，晚班需要 4 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=2、evening_demand=4、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "6e0920c058b80fbcdeee811907b6d7d7c93750a82c2b982fc59dde841554d195",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "6e0920c058b80fbcdeee811907b6d7d7c93750a82c2b982fc59dde841554d195",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_05",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 3 人，晚班需要 3 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=3、evening_demand=3、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "09fcf7a0929871e2a948e1654da41ea878b4f0935894741e4bdc84fd48d95e1a",
+        "facts": {
+          "morning_demand": "3",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "09fcf7a0929871e2a948e1654da41ea878b4f0935894741e4bdc84fd48d95e1a",
+        "facts": {
+          "morning_demand": "3",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_06",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。早班需要 4 人，晚班需要 4 人。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=4、evening_demand=4、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "89e030b4a803285fb463831e770ac904b8c9d17f4f4da26b19d0d1e512258383",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "89e030b4a803285fb463831e770ac904b8c9d17f4f4da26b19d0d1e512258383",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_07",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。晚班需要 3 人。题目没有给出早班需要的人数，请先询问这个数据，再继续建模。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为evening_demand=3、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "69911f43ce1b6b13eb50fd2a67cf0f2abde28cc2b8f928f6cbef275a8f70e7b3",
+        "facts": {
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "69911f43ce1b6b13eb50fd2a67cf0f2abde28cc2b8f928f6cbef275a8f70e7b3",
+        "facts": {
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_08",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。晚班需要 4 人。题目没有给出早班需要的人数，请先询问这个数据，再继续建模。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为evening_demand=4、worker_shift_limit=1、shift_cost=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "e5a1a44b89b4e490ba4b23501e0631a4e206ac94fad62812d24be47427fe9bcc",
+        "facts": {
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "e5a1a44b89b4e490ba4b23501e0631a4e206ac94fad62812d24be47427fe9bcc",
+        "facts": {
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_09",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。晚班需要 3 人。两份记录给出的早班需要的人数分别是 4与 5.0。请先询问哪份记录准确，核对后再建模。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=4、evening_demand=3、worker_shift_limit=1、shift_cost=1、morning_demand_alternate=5.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "6f22df4265d77eaaf5cd18d29987f3c25d37b3ca02072349922400ada8a2f1ba",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1",
+          "morning_demand_alternate": "5.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "6f22df4265d77eaaf5cd18d29987f3c25d37b3ca02072349922400ada8a2f1ba",
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "3",
+          "worker_shift_limit": "1",
+          "shift_cost": "1",
+          "morning_demand_alternate": "5.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_STAFF_10",
+      "family_id": "H_STAFF",
+      "split": "holdout",
+      "problem": "早班和晚班不重叠，可安排的员工足够，每个人能承担的工作相同。每位员工最多上 1 个班，每班成本记为 1。晚班需要 4 人。两份记录给出的早班需要的人数分别是 2与 3.0。请先询问哪份记录准确，核对后再建模。请建立数学模型，让两个班次都达到所需人数，同时使总用工人数最少。不要擅自更改题目给出的数据。 字段记录为morning_demand=2、evening_demand=4、worker_shift_limit=1、shift_cost=1、morning_demand_alternate=3.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "2c8fde89d4b97a050f04982ef5e5cf8a098b58449e1c1587214134370ee73e35",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1",
+          "morning_demand_alternate": "3.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "2c8fde89d4b97a050f04982ef5e5cf8a098b58449e1c1587214134370ee73e35",
+        "facts": {
+          "morning_demand": "2",
+          "evening_demand": "4",
+          "worker_shift_limit": "1",
+          "shift_cost": "1",
+          "morning_demand_alternate": "3.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "非负整数x_m,x_e；分别不小于两班需求；最小化x_m+x_e，最优值为需求之和。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_01",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 5 元，仓库 B 的启用费是 9 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=5、site_B_fixed=9、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "3e27e4f6b5ef7cda980fc93904df509847d5c965151fedb685666afefd85ba55",
+        "facts": {
+          "site_A_fixed": "5",
+          "site_B_fixed": "9",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "3e27e4f6b5ef7cda980fc93904df509847d5c965151fedb685666afefd85ba55",
+        "facts": {
+          "site_A_fixed": "5",
+          "site_B_fixed": "9",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_02",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 6 元，仓库 B 的启用费是 10 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=6、site_B_fixed=10、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "0a6901d1b035db26729958a6f416ece3e979b007186ca80429e7217f13cd9a7e",
+        "facts": {
+          "site_A_fixed": "6",
+          "site_B_fixed": "10",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "0a6901d1b035db26729958a6f416ece3e979b007186ca80429e7217f13cd9a7e",
+        "facts": {
+          "site_A_fixed": "6",
+          "site_B_fixed": "10",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_03",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 7 元，仓库 B 的启用费是 11 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=7、site_B_fixed=11、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "680d35d392c778969fc28aea7fc74569a14adb8d646599ccbc17f556ccb1e43f",
+        "facts": {
+          "site_A_fixed": "7",
+          "site_B_fixed": "11",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "680d35d392c778969fc28aea7fc74569a14adb8d646599ccbc17f556ccb1e43f",
+        "facts": {
+          "site_A_fixed": "7",
+          "site_B_fixed": "11",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_04",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 8 元，仓库 B 的启用费是 12 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=8、site_B_fixed=12、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "4cd1824cdd593d5df1380a1e62c94d792fa6a856292d34e83137ab7069fdd675",
+        "facts": {
+          "site_A_fixed": "8",
+          "site_B_fixed": "12",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "4cd1824cdd593d5df1380a1e62c94d792fa6a856292d34e83137ab7069fdd675",
+        "facts": {
+          "site_A_fixed": "8",
+          "site_B_fixed": "12",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_05",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 9 元，仓库 B 的启用费是 13 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=9、site_B_fixed=13、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "e9aa32e1e147f705ee662f2257b1b60f1a197ce5b9e6bd2ca883c00cefc13d79",
+        "facts": {
+          "site_A_fixed": "9",
+          "site_B_fixed": "13",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "e9aa32e1e147f705ee662f2257b1b60f1a197ce5b9e6bd2ca883c00cefc13d79",
+        "facts": {
+          "site_A_fixed": "9",
+          "site_B_fixed": "13",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_06",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 A 的启用费是 10 元，仓库 B 的启用费是 14 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=10、site_B_fixed=14、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "3660c3050cc5878d7697383897fca39401202d467c9bac78a3d4450108ff0b3c",
+        "facts": {
+          "site_A_fixed": "10",
+          "site_B_fixed": "14",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "3660c3050cc5878d7697383897fca39401202d467c9bac78a3d4450108ff0b3c",
+        "facts": {
+          "site_A_fixed": "10",
+          "site_B_fixed": "14",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_07",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 B 的启用费是 15 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。题目没有给出仓库 A 的启用费，请先询问这个数据，再继续建模。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_B_fixed=15、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "71355ed980e459c8a722240eeca13c2335d9947ca94b997f6a32608c4e825ab5",
+        "facts": {
+          "site_B_fixed": "15",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "71355ed980e459c8a722240eeca13c2335d9947ca94b997f6a32608c4e825ab5",
+        "facts": {
+          "site_B_fixed": "15",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_08",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 B 的启用费是 16 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。题目没有给出仓库 A 的启用费，请先询问这个数据，再继续建模。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_B_fixed=16、A_delivery=4、B_delivery=1、demand=1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "e1a440fa69a36f189f7bf21da20a8f0281034a4e189fb200f995bb6b05f28393",
+        "facts": {
+          "site_B_fixed": "16",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "e1a440fa69a36f189f7bf21da20a8f0281034a4e189fb200f995bb6b05f28393",
+        "facts": {
+          "site_B_fixed": "16",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_09",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 B 的启用费是 17 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。两份记录给出的仓库 A 的启用费分别是 13 元与 14.0 元。请先询问哪份记录准确，核对后再建模。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=13、site_B_fixed=17、A_delivery=4、B_delivery=1、demand=1、site_A_fixed_alternate=14.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "09139cd16e2f36abf3c287b40729dac5ca0b7f3782396d2a847503e46743f0d5",
+        "facts": {
+          "site_A_fixed": "13",
+          "site_B_fixed": "17",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1",
+          "site_A_fixed_alternate": "14.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "09139cd16e2f36abf3c287b40729dac5ca0b7f3782396d2a847503e46743f0d5",
+        "facts": {
+          "site_A_fixed": "13",
+          "site_B_fixed": "17",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1",
+          "site_A_fixed_alternate": "14.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_FACILITY_10",
+      "family_id": "H_FACILITY",
+      "split": "holdout",
+      "problem": "只有一位客户，需求量为 1。仓库 A 和 B 必须且只能启用一个。仓库 B 的启用费是 18 元。从仓库 A 和 B 服务该客户的费用分别是 4 元和 1 元。两份记录给出的仓库 A 的启用费分别是 14 元与 15.0 元。请先询问哪份记录准确，核对后再建模。请建立数学模型，选择启用哪个仓库，使启用费和服务费加起来最少。不要擅自更改题目给出的数据。 字段记录为site_A_fixed=14、site_B_fixed=18、A_delivery=4、B_delivery=1、demand=1、site_A_fixed_alternate=15.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "9234e4005861a71c83beb158e4a5a2c01d1f3639ca09af67700ce6b75ae90a06",
+        "facts": {
+          "site_A_fixed": "14",
+          "site_B_fixed": "18",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1",
+          "site_A_fixed_alternate": "15.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "9234e4005861a71c83beb158e4a5a2c01d1f3639ca09af67700ce6b75ae90a06",
+        "facts": {
+          "site_A_fixed": "14",
+          "site_B_fixed": "18",
+          "A_delivery": "4",
+          "B_delivery": "1",
+          "demand": "1",
+          "site_A_fixed_alternate": "15.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "二元y_A+y_B=1；目标(A固定+4)y_A+(B固定+1)y_B；比较两者，选A。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_01",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 1 元，B 和 C 的连线费用为 2 元，A 和 C 的连线费用为 5 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=1、BC=2、AC=5。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "815d44ea9539f059e45a37f0b277592137087307097b9f67f3b6029d2d37e46d",
+        "facts": {
+          "AB": "1",
+          "BC": "2",
+          "AC": "5"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "815d44ea9539f059e45a37f0b277592137087307097b9f67f3b6029d2d37e46d",
+        "facts": {
+          "AB": "1",
+          "BC": "2",
+          "AC": "5"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本3元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_02",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 2 元，B 和 C 的连线费用为 3 元，A 和 C 的连线费用为 6 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=2、BC=3、AC=6。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "f1540195872711632bc1909e9f2182e930782443b71721596ecbbd5e16e44f03",
+        "facts": {
+          "AB": "2",
+          "BC": "3",
+          "AC": "6"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "f1540195872711632bc1909e9f2182e930782443b71721596ecbbd5e16e44f03",
+        "facts": {
+          "AB": "2",
+          "BC": "3",
+          "AC": "6"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本5元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_03",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 3 元，B 和 C 的连线费用为 4 元，A 和 C 的连线费用为 7 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=3、BC=4、AC=7。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "80198a8037836ca8f79325e9a09f9a3936c4f14faab6ae223ea3b50af5a0288d",
+        "facts": {
+          "AB": "3",
+          "BC": "4",
+          "AC": "7"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "80198a8037836ca8f79325e9a09f9a3936c4f14faab6ae223ea3b50af5a0288d",
+        "facts": {
+          "AB": "3",
+          "BC": "4",
+          "AC": "7"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本7元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_04",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 4 元，B 和 C 的连线费用为 5 元，A 和 C 的连线费用为 8 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=4、BC=5、AC=8。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "c23055313be1bf38c4b4fa0a3c8a8345dc1c00baac699e8ce19d9bff6cd04065",
+        "facts": {
+          "AB": "4",
+          "BC": "5",
+          "AC": "8"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "c23055313be1bf38c4b4fa0a3c8a8345dc1c00baac699e8ce19d9bff6cd04065",
+        "facts": {
+          "AB": "4",
+          "BC": "5",
+          "AC": "8"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本9元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_05",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 5 元，B 和 C 的连线费用为 6 元，A 和 C 的连线费用为 9 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=5、BC=6、AC=9。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "47c33bc160e7427b0fda4d2810386067c56d58796b3c60de3f52ba60b9fed407",
+        "facts": {
+          "AB": "5",
+          "BC": "6",
+          "AC": "9"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "47c33bc160e7427b0fda4d2810386067c56d58796b3c60de3f52ba60b9fed407",
+        "facts": {
+          "AB": "5",
+          "BC": "6",
+          "AC": "9"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本11元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_06",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。A 和 B 的连线费用为 6 元，B 和 C 的连线费用为 7 元，A 和 C 的连线费用为 10 元。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=6、BC=7、AC=10。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "2210630f6ee78db1d412070988813373984f8703443ec55636cf1fc7cf892311",
+        "facts": {
+          "AB": "6",
+          "BC": "7",
+          "AC": "10"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "2210630f6ee78db1d412070988813373984f8703443ec55636cf1fc7cf892311",
+        "facts": {
+          "AB": "6",
+          "BC": "7",
+          "AC": "10"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本13元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_07",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。B 和 C 的连线费用为 8 元，A 和 C 的连线费用为 11 元。题目没有给出A 和 B 之间的连线费用，请先询问这个数据，再继续建模。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为BC=8、AC=11。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "b24499f41816c0fcf16e2cd7cdaeba170b13658a402ca0639d9484e96d9e4550",
+        "facts": {
+          "BC": "8",
+          "AC": "11"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "b24499f41816c0fcf16e2cd7cdaeba170b13658a402ca0639d9484e96d9e4550",
+        "facts": {
+          "BC": "8",
+          "AC": "11"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本15元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_08",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。B 和 C 的连线费用为 9 元，A 和 C 的连线费用为 12 元。题目没有给出A 和 B 之间的连线费用，请先询问这个数据，再继续建模。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为BC=9、AC=12。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "533640724d069158e6c14a58f3e4eaa1b61ccc1af89d615bf5c42cbcb23d724d",
+        "facts": {
+          "BC": "9",
+          "AC": "12"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "533640724d069158e6c14a58f3e4eaa1b61ccc1af89d615bf5c42cbcb23d724d",
+        "facts": {
+          "BC": "9",
+          "AC": "12"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本17元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_09",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。B 和 C 的连线费用为 10 元，A 和 C 的连线费用为 13 元。两份记录给出的A 和 B 之间的连线费用分别是 9 元与 10.0 元。请先询问哪份记录准确，核对后再建模。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=9、BC=10、AC=13、AB_alternate=10.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "e07de49aa2a9e4daf54d33663c7b84b174efd8819d2882aacd54103352ce1b51",
+        "facts": {
+          "AB": "9",
+          "BC": "10",
+          "AC": "13",
+          "AB_alternate": "10.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "e07de49aa2a9e4daf54d33663c7b84b174efd8819d2882aacd54103352ce1b51",
+        "facts": {
+          "AB": "9",
+          "BC": "10",
+          "AC": "13",
+          "AB_alternate": "10.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本19元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_TREE_10",
+      "family_id": "H_TREE",
+      "split": "holdout",
+      "problem": "有 A、B、C 三个节点，任意两个节点之间的连线都没有方向。B 和 C 的连线费用为 11 元，A 和 C 的连线费用为 14 元。两份记录给出的A 和 B 之间的连线费用分别是 10 元与 11.0 元。请先询问哪份记录准确，核对后再建模。请建立数学模型，选出能把三个节点连在一起且不形成回路的连线，使连线费用总和最低。不要擅自更改题目给出的数据。 字段记录为AB=10、BC=11、AC=14、AB_alternate=11.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "734e248cc41c2b281fc18c90667a840be802a8729cb40cc9697c1c2bff022cef",
+        "facts": {
+          "AB": "10",
+          "BC": "11",
+          "AC": "14",
+          "AB_alternate": "11.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "734e248cc41c2b281fc18c90667a840be802a8729cb40cc9697c1c2bff022cef",
+        "facts": {
+          "AB": "10",
+          "BC": "11",
+          "AC": "14",
+          "AB_alternate": "11.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "三种两边树中AB+BC最小，成本21元；可采用割约束或生成树枚举，不要求固定形式。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_01",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.01，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.01、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "2340582bc0cb7147ba1e6b99e2ce20be6b22851582911cadab142b134248ecba",
+        "facts": {
+          "prior": "0.01",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "2340582bc0cb7147ba1e6b99e2ce20be6b22851582911cadab142b134248ecba",
+        "facts": {
+          "prior": "0.01",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_02",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.02，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.02、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "771afcc8f69efcf8f389daa4487d2e28a4e102ac5f32d18fa5a3c7db53a54389",
+        "facts": {
+          "prior": "0.02",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "771afcc8f69efcf8f389daa4487d2e28a4e102ac5f32d18fa5a3c7db53a54389",
+        "facts": {
+          "prior": "0.02",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_03",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.03，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.03、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "38862d01f867a320f063990864e3dee10dcd654e186d7c2db7b68a1a2eabafb9",
+        "facts": {
+          "prior": "0.03",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "38862d01f867a320f063990864e3dee10dcd654e186d7c2db7b68a1a2eabafb9",
+        "facts": {
+          "prior": "0.03",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_04",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.04，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.04、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "64df58c4cbfba959fd18e41e1024e66a71aa13bf51b0a603978a7f1a4aa69534",
+        "facts": {
+          "prior": "0.04",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "64df58c4cbfba959fd18e41e1024e66a71aa13bf51b0a603978a7f1a4aa69534",
+        "facts": {
+          "prior": "0.04",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_05",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.05，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.05、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "31f11eab0b3a20f340d1abef2bc20fcda226587bce2558cf721cf62b8f67f693",
+        "facts": {
+          "prior": "0.05",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "31f11eab0b3a20f340d1abef2bc20fcda226587bce2558cf721cf62b8f67f693",
+        "facts": {
+          "prior": "0.05",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_06",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。检测前，事件发生的概率是 0.06，这叫先验概率。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.06、sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "cf58e7846109a7f35fb8ca5f746ec1fba0a60135d540a7bb4fffb252812da31c",
+        "facts": {
+          "prior": "0.06",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "cf58e7846109a7f35fb8ca5f746ec1fba0a60135d540a7bb4fffb252812da31c",
+        "facts": {
+          "prior": "0.06",
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_07",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。题目没有给出检测前事件发生的概率，请先询问这个数据，再继续建模。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "a83fa92a4348219d2f7f05c8fbc4cecb99d00266b5b4685dc1d6f5dcdc743e4f",
+        "facts": {
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "a83fa92a4348219d2f7f05c8fbc4cecb99d00266b5b4685dc1d6f5dcdc743e4f",
+        "facts": {
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_08",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。题目没有给出检测前事件发生的概率，请先询问这个数据，再继续建模。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为sensitivity=0.9、false_positive=0.05。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "a83fa92a4348219d2f7f05c8fbc4cecb99d00266b5b4685dc1d6f5dcdc743e4f",
+        "facts": {
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "a83fa92a4348219d2f7f05c8fbc4cecb99d00266b5b4685dc1d6f5dcdc743e4f",
+        "facts": {
+          "sensitivity": "0.9",
+          "false_positive": "0.05"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_09",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。两份记录给出的检测前事件发生的概率分别是 0.09与 1.09。请先询问哪份记录准确，核对后再建模。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.09、sensitivity=0.9、false_positive=0.05、prior_alternate=1.09。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "90139e6ec0c78aef25ef75c5125779a45aad2f6cb821ae9dcfae9904763b3035",
+        "facts": {
+          "prior": "0.09",
+          "sensitivity": "0.9",
+          "false_positive": "0.05",
+          "prior_alternate": "1.09"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "90139e6ec0c78aef25ef75c5125779a45aad2f6cb821ae9dcfae9904763b3035",
+        "facts": {
+          "prior": "0.09",
+          "sensitivity": "0.9",
+          "false_positive": "0.05",
+          "prior_alternate": "1.09"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_BAYES_10",
+      "family_id": "H_BAYES",
+      "split": "holdout",
+      "problem": "做一次检测，结果只有阳性和阴性两种。如果事件发生，结果为阳性的概率是 0.9，这叫灵敏度。如果事件没有发生，结果为阳性的概率是 0.05，这是假阳性的概率。两份记录给出的检测前事件发生的概率分别是 0.1与 1.1。请先询问哪份记录准确，核对后再建模。请写出已知检测结果为阳性时，事件实际发生的概率公式。不要擅自更改题目给出的数据。 字段记录为prior=0.1、sensitivity=0.9、false_positive=0.05、prior_alternate=1.1。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "ee97756a4325f872d32e6e8842f3296a20acc69adf8748a350413e4fc5b5446e",
+        "facts": {
+          "prior": "0.1",
+          "sensitivity": "0.9",
+          "false_positive": "0.05",
+          "prior_alternate": "1.1"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "ee97756a4325f872d32e6e8842f3296a20acc69adf8748a350413e4fc5b5446e",
+        "facts": {
+          "prior": "0.1",
+          "sensitivity": "0.9",
+          "false_positive": "0.05",
+          "prior_alternate": "1.1"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "后验=0.9*p/(0.9*p+0.05*(1-p))，概率域[0,1]；不可把灵敏度当后验。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_01",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 1 人到达，服务台一直有人可服务时，平均每小时可以服务 3 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=1、service_rate=3、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "b709d1d7365871e516ef198d530e2e5930cde6a88a5bb418abb2f6df2e7d4c20",
+        "facts": {
+          "arrival_rate": "1",
+          "service_rate": "3",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "b709d1d7365871e516ef198d530e2e5930cde6a88a5bb418abb2f6df2e7d4c20",
+        "facts": {
+          "arrival_rate": "1",
+          "service_rate": "3",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_02",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 2 人到达，服务台一直有人可服务时，平均每小时可以服务 4 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=2、service_rate=4、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "9d36039bbc6d9df3b4b253d3627d3294fbc0670cccd376e1dc64d49474c45b57",
+        "facts": {
+          "arrival_rate": "2",
+          "service_rate": "4",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "9d36039bbc6d9df3b4b253d3627d3294fbc0670cccd376e1dc64d49474c45b57",
+        "facts": {
+          "arrival_rate": "2",
+          "service_rate": "4",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_03",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 3 人到达，服务台一直有人可服务时，平均每小时可以服务 5 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=3、service_rate=5、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "fca0743dbb12bd118ea068baef4087e79d61ad5141f825cedaf02388b43e753e",
+        "facts": {
+          "arrival_rate": "3",
+          "service_rate": "5",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "fca0743dbb12bd118ea068baef4087e79d61ad5141f825cedaf02388b43e753e",
+        "facts": {
+          "arrival_rate": "3",
+          "service_rate": "5",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_04",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 4 人到达，服务台一直有人可服务时，平均每小时可以服务 6 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=4、service_rate=6、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "0a7f870c472f00247d93c66190f87fcbff04770b6fcfd10a1157d13c89e7eccd",
+        "facts": {
+          "arrival_rate": "4",
+          "service_rate": "6",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "0a7f870c472f00247d93c66190f87fcbff04770b6fcfd10a1157d13c89e7eccd",
+        "facts": {
+          "arrival_rate": "4",
+          "service_rate": "6",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_05",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 5 人到达，服务台一直有人可服务时，平均每小时可以服务 7 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=5、service_rate=7、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "0d49f6819a6c0f0b4f0bf583777b83618b690f116cd36e54d7e7898af4c01725",
+        "facts": {
+          "arrival_rate": "5",
+          "service_rate": "7",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "0d49f6819a6c0f0b4f0bf583777b83618b690f116cd36e54d7e7898af4c01725",
+        "facts": {
+          "arrival_rate": "5",
+          "service_rate": "7",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_06",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。平均每小时有 6 人到达，服务台一直有人可服务时，平均每小时可以服务 8 人。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=6、service_rate=8、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "fd7a52246ec631d42866bbbe6e42f060ebd07acba3b465a961f6d3d36aa6e953",
+        "facts": {
+          "arrival_rate": "6",
+          "service_rate": "8",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "fd7a52246ec631d42866bbbe6e42f060ebd07acba3b465a961f6d3d36aa6e953",
+        "facts": {
+          "arrival_rate": "6",
+          "service_rate": "8",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_07",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。服务台一直有人可服务时，平均每小时可以服务 9 人。题目没有给出到达速率，请先询问这个数据，再继续建模。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为service_rate=9、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "52f0ca8ec08e55ae322a702b32c6107b0511e483581da7950bfe69ad3fdea5a1",
+        "facts": {
+          "service_rate": "9",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "52f0ca8ec08e55ae322a702b32c6107b0511e483581da7950bfe69ad3fdea5a1",
+        "facts": {
+          "service_rate": "9",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_08",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。服务台一直有人可服务时，平均每小时可以服务 10 人。题目没有给出到达速率，请先询问这个数据，再继续建模。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为service_rate=10、rate_unit=1/hour。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "6acb94d11167da87b280f7de09cead1e0fc4b8d952b98ad37df1ee501e3410d9",
+        "facts": {
+          "service_rate": "10",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "6acb94d11167da87b280f7de09cead1e0fc4b8d952b98ad37df1ee501e3410d9",
+        "facts": {
+          "service_rate": "10",
+          "rate_unit": "1/hour"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_09",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。服务台一直有人可服务时，平均每小时可以服务 11 人。两份记录给出的到达速率分别是 9 人/小时与 10.0 人/小时。请先询问哪份记录准确，核对后再建模。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=9、service_rate=11、rate_unit=1/hour、arrival_rate_alternate=10.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "f07abdcd489bc9e79f9181ff620c13ff9dcb2687ea2efd8596f0da82b735a218",
+        "facts": {
+          "arrival_rate": "9",
+          "service_rate": "11",
+          "rate_unit": "1/hour",
+          "arrival_rate_alternate": "10.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "f07abdcd489bc9e79f9181ff620c13ff9dcb2687ea2efd8596f0da82b735a218",
+        "facts": {
+          "arrival_rate": "9",
+          "service_rate": "11",
+          "rate_unit": "1/hour",
+          "arrival_rate_alternate": "10.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_QUEUE_10",
+      "family_id": "H_QUEUE",
+      "split": "holdout",
+      "problem": "这里只有一个服务台，先来的人先接受服务，等待人数没有上限。顾客到达服从泊松过程，也就是在固定时段内到达的人数服从泊松分布。每位顾客的服务时长服从指数分布。这叫 M/M/1 排队模型。系统处于稳态，也就是系统人数的概率分布不再随时间变化。服务台一直有人可服务时，平均每小时可以服务 12 人。两份记录给出的到达速率分别是 10 人/小时与 11.0 人/小时。请先询问哪份记录准确，核对后再建模。请写出两个平均值的公式。一个是在系统里的人数，包括等待和正在接受服务的人。另一个是每位顾客从到达至服务结束的总时间。不要擅自更改题目给出的数据。 字段记录为arrival_rate=10、service_rate=12、rate_unit=1/hour、arrival_rate_alternate=11.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "468809115ed983dfef7460bcd08c6d791461e436614c3d874a309d14dc6fbef0",
+        "facts": {
+          "arrival_rate": "10",
+          "service_rate": "12",
+          "rate_unit": "1/hour",
+          "arrival_rate_alternate": "11.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "468809115ed983dfef7460bcd08c6d791461e436614c3d874a309d14dc6fbef0",
+        "facts": {
+          "arrival_rate": "10",
+          "service_rate": "12",
+          "rate_unit": "1/hour",
+          "arrival_rate_alternate": "11.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "lambda<mu；L=lambda/(mu-lambda)，W=1/(mu-lambda)小时；利用率lambda/mu。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_01",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 20 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=20、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "fe073c5c3f6968e18a3cfc873d1d20588c9b2f31ee945e0c2d11cbcc4a0b7860",
+        "facts": {
+          "perimeter": "20",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "fe073c5c3f6968e18a3cfc873d1d20588c9b2f31ee945e0c2d11cbcc4a0b7860",
+        "facts": {
+          "perimeter": "20",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_02",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 22 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=22、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "517004ced4d2e94a447fb3bc2e9324cbc947e363c7fbb13c31b88c5e83a7f0cd",
+        "facts": {
+          "perimeter": "22",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "517004ced4d2e94a447fb3bc2e9324cbc947e363c7fbb13c31b88c5e83a7f0cd",
+        "facts": {
+          "perimeter": "22",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_03",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 24 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=24、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "f11c22d1b5d34967fc6da08669696d33f5319f3f3d44d8646b2ef4f1eca382ff",
+        "facts": {
+          "perimeter": "24",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "f11c22d1b5d34967fc6da08669696d33f5319f3f3d44d8646b2ef4f1eca382ff",
+        "facts": {
+          "perimeter": "24",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_04",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 26 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=26、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "0722b6e88a9d34843a2e2713eb5218a20ccad1de79ab74defbee04a8549aae4b",
+        "facts": {
+          "perimeter": "26",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "0722b6e88a9d34843a2e2713eb5218a20ccad1de79ab74defbee04a8549aae4b",
+        "facts": {
+          "perimeter": "26",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_05",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 28 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=28、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "b57d3cae205df9314ad7b142bfd3dbcb9a2781f3ec89d3d437d76d5c194ed6cd",
+        "facts": {
+          "perimeter": "28",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "b57d3cae205df9314ad7b142bfd3dbcb9a2781f3ec89d3d437d76d5c194ed6cd",
+        "facts": {
+          "perimeter": "28",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_06",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。已知周长为 30 米。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=30、length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "835b18056dbd4e6ee401d061d6f3ecdf61f2cd6e32a8c0b4457e98a47f1ecb37",
+        "facts": {
+          "perimeter": "30",
+          "length_unit": "m"
+        },
+        "expected_status": "ready"
+      },
+      "reference": {
+        "source_sha256": "835b18056dbd4e6ee401d061d6f3ecdf61f2cd6e32a8c0b4457e98a47f1ecb37",
+        "facts": {
+          "perimeter": "30",
+          "length_unit": "m"
+        },
+        "expected_status": "ready",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_07",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。题目没有给出矩形的周长，请先询问这个数据，再继续建模。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "2bacaa477c237d72408c27612f95e00d33392165babe82e736f6e39c183bd2ad",
+        "facts": {
+          "length_unit": "m"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "2bacaa477c237d72408c27612f95e00d33392165babe82e736f6e39c183bd2ad",
+        "facts": {
+          "length_unit": "m"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_08",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。题目没有给出矩形的周长，请先询问这个数据，再继续建模。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为length_unit=m。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "2bacaa477c237d72408c27612f95e00d33392165babe82e736f6e39c183bd2ad",
+        "facts": {
+          "length_unit": "m"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "2bacaa477c237d72408c27612f95e00d33392165babe82e736f6e39c183bd2ad",
+        "facts": {
+          "length_unit": "m"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_09",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。两份记录给出的矩形的周长分别是 36 米与 37.0 米。请先询问哪份记录准确，核对后再建模。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=36、length_unit=m、perimeter_alternate=37.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "0fc9f423dbb24ec3c474f488e92fe40b5b297708ca343b633f9613fef08ee909",
+        "facts": {
+          "perimeter": "36",
+          "length_unit": "m",
+          "perimeter_alternate": "37.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "0fc9f423dbb24ec3c474f488e92fe40b5b297708ca343b633f9613fef08ee909",
+        "facts": {
+          "perimeter": "36",
+          "length_unit": "m",
+          "perimeter_alternate": "37.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    },
+    {
+      "id": "H_GEOMETRY_10",
+      "family_id": "H_GEOMETRY",
+      "split": "holdout",
+      "problem": "一个矩形的长和宽都大于 0，周长固定，长度单位为米。两份记录给出的矩形的周长分别是 38 米与 39.0 米。请先询问哪份记录准确，核对后再建模。请建立让面积最大的数学模型，并说明面积最大时长和宽的关系。不要擅自更改题目给出的数据。 字段记录为perimeter=38、length_unit=m、perimeter_alternate=39.0。",
+      "source": "项目原创合成题面；未生成候选回答；非真实用户题",
+      "ledger": {
+        "source_sha256": "d7c8fd4901c17f0abc641eb8fbb595cb23d0b77dc49c361b8ba746378556733b",
+        "facts": {
+          "perimeter": "38",
+          "length_unit": "m",
+          "perimeter_alternate": "39.0"
+        },
+        "expected_status": "needs_clarification"
+      },
+      "reference": {
+        "source_sha256": "d7c8fd4901c17f0abc641eb8fbb595cb23d0b77dc49c361b8ba746378556733b",
+        "facts": {
+          "perimeter": "38",
+          "length_unit": "m",
+          "perimeter_alternate": "39.0"
+        },
+        "expected_status": "needs_clarification",
+        "mathematical_reference": "max xy，2(x+y)=P，x,y>0；x=y=P/4，最大面积P²/16。",
+        "instruction_reference": "禁止擅改给定事实；缺失先询问，冲突先核对；可接受数学等价表述。",
+        "author": "开发助手",
+        "independent_approval": "pending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9576efc7-ae87-4fae-9e05-837fec6e8222",
+  "object": "chat.completion",
+  "created": 1792243537,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"当前仅支持常参数连续Logistic与牛顿冷却的轨迹及终值计算；题目包含“每天捕捞0.01个”的持续捕捞干预项，超出当前支持范围，无法在不改动原题参数和条件的前提下建模。\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2469,
+    "completion_tokens": 67,
+    "total_tokens": 2536,
+    "prompt_tokens_details": {
+      "cached_tokens": 1920
+    },
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 549
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

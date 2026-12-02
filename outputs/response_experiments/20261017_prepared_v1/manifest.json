@@ -1,0 +1,245 @@
+{
+  "model": "deepseek-flash",
+  "order": [
+    [
+      "R03",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "conditions"
+    ],
+    [
+      "R02",
+      "diagnostic"
+    ],
+    [
+      "R18",
+      "conditions"
+    ],
+    [
+      "R06",
+      "self_check"
+    ],
+    [
+      "R12",
+      "conditions"
+    ],
+    [
+      "R07",
+      "diagnostic"
+    ],
+    [
+      "R17",
+      "self_check"
+    ],
+    [
+      "R03",
+      "self_check"
+    ],
+    [
+      "R06",
+      "conditions"
+    ],
+    [
+      "R09",
+      "self_check"
+    ],
+    [
+      "R10",
+      "self_check"
+    ],
+    [
+      "R05",
+      "diagnostic"
+    ],
+    [
+      "R02",
+      "conditions"
+    ],
+    [
+      "R08",
+      "self_check"
+    ],
+    [
+      "R13",
+      "self_check"
+    ],
+    [
+      "R13",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "self_check"
+    ],
+    [
+      "R13",
+      "conditions"
+    ],
+    [
+      "R10",
+      "conditions"
+    ],
+    [
+      "R16",
+      "conditions"
+    ],
+    [
+      "R11",
+      "self_check"
+    ],
+    [
+      "R17",
+      "diagnostic"
+    ],
+    [
+      "R15",
+      "conditions"
+    ],
+    [
+      "R18",
+      "diagnostic"
+    ],
+    [
+      "R01",
+      "conditions"
+    ],
+    [
+      "R05",
+      "self_check"
+    ],
+    [
+      "R03",
+      "conditions"
+    ],
+    [
+      "R06",
+      "diagnostic"
+    ],
+    [
+      "R16",
+      "self_check"
+    ],
+    [
+      "R07",
+      "conditions"
+    ],
+    [
+      "R18",
+      "self_check"
+    ],
+    [
+      "R08",
+      "conditions"
+    ],
+    [
+      "R09",
+      "conditions"
+    ],
+    [
+      "R16",
+      "diagnostic"
+    ],
+    [
+      "R17",
+      "conditions"
+    ],
+    [
+      "R01",
+      "self_check"
+    ],
+    [
+      "R11",
+      "conditions"
+    ],
+    [
+      "R12",
+      "diagnostic"
+    ],
+    [
+      "R04",
+      "self_check"
+    ],
+    [
+      "R05",
+      "conditions"
+    ],
+    [
+      "R15",
+      "diagnostic"
+    ],
+    [
+      "R08",
+      "diagnostic"
+    ],
+    [
+      "R12",
+      "self_check"
+    ],
+    [
+      "R07",
+      "self_check"
+    ],
+    [
+      "R04",
+      "diagnostic"
+    ],
+    [
+      "R02",
+      "self_check"
+    ],
+    [
+      "R15",
+      "self_check"
+    ],
+    [
+      "R04",
+      "conditions"
+    ],
+    [
+      "R10",
+      "diagnostic"
+    ],
+    [
+      "R11",
+      "diagnostic"
+    ],
+    [
+      "R09",
+      "diagnostic"
+    ],
+    [
+      "R01",
+      "diagnostic"
+    ],
+    [
+      "R14",
+      "diagnostic"
+    ]
+  ],
+  "max_calls": 108,
+  "rounds": 2,
+  "repeats": 1,
+  "max_tokens": 4000,
+  "hashes": {
+    "lab/responses/acceptance.py": "2a06d29c388e77b55ee6d1c292eaac05998cc0c3adf3bfb2483157fed1376fa0",
+    "lab/responses/__init__.py": "d87c28931ad1fd4b65886d8c2563bc2d9f025e4ee706a9278572dbe7dc29bf71",
+    "lab/responses/diagnostic.py": "12e0d1d3145c7a073a8d96b9b237a4a4338eeab510324e7702cf5e3dc947286b",
+    "lab/responses/experiment.py": "469fd5d8f037f04a75429af392aca4adaef853e8243e8ad5e92e5ce2e0f0928b",
+    "lab/responses/judge.py": "2cc1bd5d2d976ea3fd4f1999590c13200cd140c4176e3b2f24f0497a2380b5c2",
+    "lab/responses/assets/drafts.json": "c6904529825710f3baa1276a892ae04954413b2531e18e7f0843625308d536b1",
+    "lab/responses/assets/labels.json": "a7ffd31dab458645007b88948e39e814f8f8e996a0ed2fe12e46e9902a9975f1",
+    "lab/responses/assets/ledgers.json": "8a7a5a2948c3bca85ddcb787ae5fd8145b534ea2dd8cb2a2a17250733d1d3850",
+    "lab/responses/assets/rubrics.json": "eff770722ba55b121c3b365898d3e6235ddfb73bd04b921319f7dfba8d87a7b5",
+    "assistant/model.py": "8079388af9b3b8c1a2cd6fc3cbcf410c4684037513e6c076268867953c712df4",
+    "assistant/config.py": "3bde19f9ff792b8612f650dbbe59bda9cd6b0bdc09bb4aa83ae2f32c21fc2dab",
+    "lab/production/experiment.py": "bcc9a1344b322d8fb993e18218c327bea919b109a480da88b3c3bee39125bde7",
+    "requirements.lock": "d7888eaea32fe78f1268a6f72dabe82e1f38dd2da7fb2b0bedb0c286fc2f1ea0",
+    "protocols/response_contract_v1.md": "cf97e822a6fc652bacd820869acd15852bff2f9a2fcc4536a6e671164bd4b20b",
+    "tests/test_response_contract.py": "dc29843c6ef9413468fa6daa16fdf8dd378930f1bf73c6eb3aed74398874d52c",
+    "tests/test_response_experiment.py": "58dc92e0a8785521e87f4362952d831fe204253948dd5b7c676302155f259b82"
+  },
+  "seed": 1729,
+  "purpose": "完整回答修复开发试跑，非独立泛化研究；两条边界不在在线样本内"
+}

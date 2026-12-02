@@ -1,0 +1,14 @@
+test_blank_is_not_approval (tests.test_reference_review.ReferenceReviewTests.test_blank_is_not_approval) ... ok
+test_bound_complete_review (tests.test_reference_review.ReferenceReviewTests.test_bound_complete_review) ... ok
+test_changed_source_invalidates (tests.test_reference_review.ReferenceReviewTests.test_changed_source_invalidates) ... ok
+test_distinct_reviewers_required (tests.test_reference_review.ReferenceReviewTests.test_distinct_reviewers_required) ... ok
+test_duplicate_or_missing_cases (tests.test_reference_review.ReferenceReviewTests.test_duplicate_or_missing_cases) ... ok
+test_evidence_and_first_stage_required (tests.test_reference_review.ReferenceReviewTests.test_evidence_and_first_stage_required) ... ok
+test_reference_gate_does_not_authorize_collection (tests.test_reference_review.ReferenceReviewTests.test_reference_gate_does_not_authorize_collection) ... ok
+test_signing_requires_timezone_and_independence (tests.test_reference_review.ReferenceReviewTests.test_signing_requires_timezone_and_independence) ... ok
+test_uncertainty_stays_pending (tests.test_reference_review.ReferenceReviewTests.test_uncertainty_stays_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK

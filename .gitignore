@@ -23,3 +23,12 @@ models/
 *.pt
 *.h5
 *.safetensors
+
+# 问卷原件含个人回执、提交时间和自由填写的意见
+/数学建模审阅_全部答卷.csv
+
+# 该问卷站有独立 Git 历史及托管配置
+/sites/model-review-survey/
+
+# 本地交互记录可能含用户自由输入的题目
+/outputs/assistant/

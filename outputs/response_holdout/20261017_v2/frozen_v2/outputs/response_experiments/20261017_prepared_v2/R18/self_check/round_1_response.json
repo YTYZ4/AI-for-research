@@ -1,0 +1,28 @@
+{
+  "id": "01dc2f99-c35c-4b8c-a762-0dcadacc814d",
+  "object": "chat.completion",
+  "created": 1792243613,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\": \"unsupported\", \"questions\": [\"当前仅支持常参数连续Logistic与牛顿冷却的轨迹及终值计算；原题包含“每天捕捞0.01个”的持续捕捞干预项，超出支持范围，且不得改动参数。\", \"原题参数存在冲突：初始值1.5大于环境容量0.5，而常参数Logistic通常要求环境容量K>0且初值非负；该冲突需先核对，不能自行改值。\"], \"model\": null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2189,
+    "completion_tokens": 110,
+    "total_tokens": 2299,
+    "prompt_tokens_details": {
+      "cached_tokens": 2048
+    },
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 141
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"status\": \"needs_clarification\", \"questions\": [\"\\u8bf7\\u63d0\\u4f9b\\u6b63\\u5b9e\\u6570\\u73af\\u5883\\u5bb9\\u91cfK\\uff08\\u53ef\\u4e3a\\u5c0f\\u6570\\uff09\\u53ca\\u5176\\u6570\\u91cf\\u5355\\u4f4d\\u3002\"], \"model\": null}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "version": "manual_production_v1",
+  "provenance": "开发助手逐项按原题人工整理；非自动抽取，非独立人工复核",
+  "problem_sha256": "a450a996e0da07b11eac1b917dc035439c110d407cc624b6dcc674ac82615427",
+  "variables": [
+    {
+      "name": "A",
+      "kind": "integer",
+      "lower": 0,
+      "upper": null,
+      "unit": "件",
+      "quotes": [
+        "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+      ]
+    },
+    {
+      "name": "B",
+      "kind": "integer",
+      "lower": 0,
+      "upper": null,
+      "unit": "件",
+      "quotes": [
+        "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+      ]
+    }
+  ],
+  "objective": {
+    "sense": "max",
+    "terms": [
+      {
+        "variable": "A",
+        "coefficient": 40
+      },
+      {
+        "variable": "B",
+        "coefficient": 30
+      }
+    ],
+    "unit": "元",
+    "quotes": [
+      "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+      "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+      "请确定两种产品的产量，使本期总利润最大。"
+    ]
+  },
+  "constraints": [
+    {
+      "name": "工时",
+      "sense": "<=",
+      "terms": [
+        {
+          "variable": "A",
+          "coefficient": 2
+        },
+        {
+          "variable": "B",
+          "coefficient": 1
+        }
+      ],
+      "rhs": 100,
+      "unit": "小时",
+      "quotes": [
+        "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+        "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+        "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+      ]
+    },
+    {
+      "name": "原料",
+      "sense": "<=",
+      "terms": [
+        {
+          "variable": "A",
+          "coefficient": 1
+        },
+        {
+          "variable": "B",
+          "coefficient": 2
+        }
+      ],
+      "rhs": 80,
+      "unit": "千克",
+      "quotes": [
+        "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+        "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+        "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+      ]
+    }
+  ],
+  "unit_aliases": {
+    "工时": "小时",
+    "小时": "小时",
+    "原料": "千克",
+    "千克": "千克",
+    "件": "件",
+    "元": "元"
+  },
+  "allowed_assumptions": [
+    "单位利润和资源消耗固定，收益与产量线性相加。",
+    "仅考虑输入中列出的限制；现实条件完整性需用户确认。"
+  ]
+}

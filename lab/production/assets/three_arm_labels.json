@@ -1,0 +1,10 @@
+{
+  "T01": "correct",
+  "T02": "positive_scaling",
+  "T03": "missing",
+  "T04": "coefficient",
+  "T05": "continuous",
+  "T06": "profit",
+  "T07": "resource_bound",
+  "T08": "extra_redundant"
+}

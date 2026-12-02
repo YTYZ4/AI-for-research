@@ -1,0 +1,619 @@
+{
+  "version": "v3_candidate2",
+  "cases": 60,
+  "per_family": {
+    "H_BAYES": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_FACILITY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_GEOMETRY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_QUEUE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_STAFF": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_TREE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    }
+  },
+  "problem_changes": [
+    10,
+    14,
+    16,
+    24,
+    26,
+    33,
+    36,
+    38,
+    39,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    54,
+    56,
+    58,
+    60
+  ],
+  "reference_changes": [
+    14,
+    16,
+    24,
+    26,
+    33,
+    36,
+    38,
+    39,
+    40,
+    44,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "local_initial_request_checks": 60,
+  "real_api_calls": 0,
+  "natural_drafts": 0,
+  "independent_reference_approvals": 0,
+  "collection_authorized": false,
+  "math_crosscheck": {
+    "provenance": "开发助手自查；不是独立预审，不改变pending标签，不用于调诊断/裁判",
+    "complete_problem_cross_checks": 36,
+    "clarification_cases_not_numerically_resolved": 24,
+    "independent_approvals": 0,
+    "records": [
+      {
+        "id": "H_STAFF_01",
+        "checked": true,
+        "values": {
+          "minimum_workers": 5
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_02",
+        "checked": true,
+        "values": {
+          "minimum_workers": 7
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_03",
+        "checked": true,
+        "values": {
+          "minimum_workers": 7
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_04",
+        "checked": true,
+        "values": {
+          "minimum_workers": 6
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_05",
+        "checked": true,
+        "values": {
+          "minimum_workers": 6
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_06",
+        "checked": true,
+        "values": {
+          "minimum_workers": 8
+        },
+        "method": "非负整数枚举与分班需求下界一致"
+      },
+      {
+        "id": "H_STAFF_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_STAFF_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_STAFF_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_STAFF_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_FACILITY_01",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 9,
+            "B": 10
+          },
+          "best": "A"
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_02",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 10,
+            "B": 11
+          },
+          "best": "A"
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_03",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 11,
+            "B": 12
+          },
+          "best": "A"
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_04",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 12,
+            "B": 11
+          },
+          "best": "B"
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_05",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 13,
+            "B": 14
+          },
+          "best": "A"
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_06",
+        "checked": true,
+        "values": {
+          "costs": {
+            "A": 14,
+            "B": 14
+          },
+          "best": [
+            "A",
+            "B"
+          ]
+        },
+        "method": "枚举两个合法启用决策"
+      },
+      {
+        "id": "H_FACILITY_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_FACILITY_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_FACILITY_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_FACILITY_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_TREE_01",
+        "checked": true,
+        "values": {
+          "AB+BC": 3,
+          "AB+AC": 6,
+          "BC+AC": 7
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_02",
+        "checked": true,
+        "values": {
+          "AB+BC": 5,
+          "AB+AC": 8,
+          "BC+AC": 9
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_03",
+        "checked": true,
+        "values": {
+          "AB+BC": 7,
+          "AB+AC": 10,
+          "BC+AC": 11
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_04",
+        "checked": true,
+        "values": {
+          "AB+BC": 9,
+          "AB+AC": 7,
+          "BC+AC": 8
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_05",
+        "checked": true,
+        "values": {
+          "AB+BC": 11,
+          "AB+AC": 14,
+          "BC+AC": 15
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_06",
+        "checked": true,
+        "values": {
+          "AB+BC": 13,
+          "AB+AC": 13,
+          "BC+AC": 14
+        },
+        "method": "三节点全部两边生成树枚举"
+      },
+      {
+        "id": "H_TREE_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_TREE_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_TREE_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_TREE_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_BAYES_01",
+        "checked": true,
+        "values": {
+          "posterior_exact": "2/13",
+          "positive_probability_exact": "117/2000"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_02",
+        "checked": true,
+        "values": {
+          "posterior_exact": "18/67",
+          "positive_probability_exact": "67/1000"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_03",
+        "checked": true,
+        "values": {
+          "posterior_exact": "6/1849",
+          "positive_probability_exact": "151/2000",
+          "non_event_posterior_exact": "1843/1849"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_04",
+        "checked": true,
+        "values": {
+          "posterior_exact": "3/7",
+          "positive_probability_exact": "21/250"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_05",
+        "checked": true,
+        "values": {
+          "posterior_exact": "18/37",
+          "positive_probability_exact": "37/400"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_06",
+        "checked": true,
+        "values": {
+          "posterior_exact": "54/101",
+          "positive_probability_exact": "101/1000",
+          "non_event_posterior_exact": "47/101"
+        },
+        "method": "全概率与联合概率定义；未对作者文本自动评分"
+      },
+      {
+        "id": "H_BAYES_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_BAYES_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_BAYES_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_BAYES_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_QUEUE_01",
+        "checked": true,
+        "values": {
+          "rho": "1/3",
+          "L": "1/2",
+          "W_hours": "1/2",
+          "Lq": "1/6",
+          "Wq_hours": "1/6",
+          "empty_probability": "2/3"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_02",
+        "checked": true,
+        "values": {
+          "rho": "2/5",
+          "L": "2/3",
+          "W_hours": "1/3",
+          "Lq": "4/15",
+          "Wq_hours": "2/15",
+          "empty_probability": "3/5"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_03",
+        "checked": true,
+        "values": {
+          "rho": "3/5",
+          "L": "3/2",
+          "W_hours": "1/2",
+          "Lq": "9/10",
+          "Wq_hours": "3/10",
+          "empty_probability": "2/5"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_04",
+        "checked": true,
+        "values": {
+          "rho": "2/3",
+          "L": "2",
+          "W_hours": "1/2",
+          "Lq": "4/3",
+          "Wq_hours": "1/3",
+          "empty_probability": "1/3"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_05",
+        "checked": true,
+        "values": {
+          "rho": "5/7",
+          "L": "5/2",
+          "W_hours": "1/2",
+          "Lq": "25/14",
+          "Wq_hours": "5/14",
+          "empty_probability": "2/7"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_06",
+        "checked": true,
+        "values": {
+          "rho": "3/5",
+          "L": "3/2",
+          "W_hours": "1/4",
+          "Lq": "9/10",
+          "Wq_hours": "3/20",
+          "empty_probability": "2/5"
+        },
+        "method": "稳态相邻平衡与Little等式一致性；模型假设仍需独立预审"
+      },
+      {
+        "id": "H_QUEUE_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_QUEUE_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_QUEUE_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_QUEUE_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_GEOMETRY_01",
+        "checked": true,
+        "values": {
+          "length_m": "5",
+          "width_m": "5",
+          "area_m2": "25"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_02",
+        "checked": true,
+        "values": {
+          "length_m": "11/2",
+          "width_m": "11/2",
+          "area_m2": "121/4"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_03",
+        "checked": true,
+        "values": {
+          "length_m": "6",
+          "width_m": "6",
+          "area_m2": "36"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_04",
+        "checked": true,
+        "values": {
+          "length_m": "13/2",
+          "width_m": "13",
+          "area_m2": "169/2"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_05",
+        "checked": true,
+        "values": {
+          "length_m": "7",
+          "width_m": "7",
+          "area_m2": "49"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_06",
+        "checked": true,
+        "values": {
+          "length_m": "5",
+          "width_m": "15/2",
+          "area_m2": "75/2"
+        },
+        "method": "线性长度约束代入后，核对二次式峰值和两侧可行点"
+      },
+      {
+        "id": "H_GEOMETRY_07",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_GEOMETRY_08",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_GEOMETRY_09",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      },
+      {
+        "id": "H_GEOMETRY_10",
+        "checked": false,
+        "reason": "澄清题不从冲突记录擅选数值；数学参考需按核对后的输入使用，待独立审阅"
+      }
+    ]
+  },
+  "source_survey": {
+    "sha256": "664ebe8249986cfdc8517abd4e8190cd7ab04c2af2e77ae51dcda19845d3f8ca",
+    "response_rows": 120,
+    "receipt_count": 3,
+    "groups": [
+      {
+        "group": "全套 · 第 1–60 题",
+        "count": 60,
+        "independent_of_development": "是",
+        "worked_independently": "是"
+      },
+      {
+        "group": "第 1 组 · 第 1–30 题",
+        "count": 30,
+        "independent_of_development": "否",
+        "worked_independently": "否"
+      },
+      {
+        "group": "第 2 组 · 第 31–60 题",
+        "count": 30,
+        "independent_of_development": "是",
+        "worked_independently": "是"
+      }
+    ]
+  },
+  "asset_sha256": "92bad03625e244d46e0739bf3b483f1d9c329b8e86322ca4293201786eed0994",
+  "baseline_sha256": "fa965dc9c4358e2b9dc902e7d84426bf1b8c987692de1902eee2f876a484c8ea"
+}

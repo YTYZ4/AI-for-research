@@ -1,0 +1,28 @@
+{
+  "id": "d7d5f3ab-2834-47e9-b4b8-405d373d9eb2",
+  "object": "chat.completion",
+  "created": 1792242889,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"题面中环境承载量K存在两条冲突记录：一条为“环境承载量固定0.5个”，另一条为“K=1个”。请核对哪一条数值准确？\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 58,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792
+    },
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 191
+  },
+  "system_fingerprint": "e72d3c7f663d3e1383b00b3884cb4501"
+}

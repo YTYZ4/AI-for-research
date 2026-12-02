@@ -1,0 +1,11 @@
+test_equal_optimum_does_not_prove_equal_model (test_judge_v2.JudgeV2Tests.test_equal_optimum_does_not_prove_equal_model) ... ok
+test_invalid_and_forged_results_cannot_pass (test_judge_v2.JudgeV2Tests.test_invalid_and_forged_results_cannot_pass) ... ok
+test_missing_constraint_detects_points_outside_reference_rectangle (test_judge_v2.JudgeV2Tests.test_missing_constraint_detects_points_outside_reference_rectangle) ... ok
+test_registered_eight_drafts (test_judge_v2.JudgeV2Tests.test_registered_eight_drafts) ... ok
+test_reverse_scaled_and_duplicate_constraints (test_judge_v2.JudgeV2Tests.test_reverse_scaled_and_duplicate_constraints) ... ok
+test_unbounded_and_large_domains_need_review (test_judge_v2.JudgeV2Tests.test_unbounded_and_large_domains_need_review) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.150s
+
+OK

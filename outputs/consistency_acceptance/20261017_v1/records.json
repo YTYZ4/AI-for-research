@@ -1,0 +1,1181 @@
+[
+  {
+    "group": "registered",
+    "name": "correct",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "constraint_order",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "term_order",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "constraint_names",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "positive_scaling",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "duplicate",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "negative_scaling_reversed",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "unit_aliases",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "missing",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "missing_source_constraint",
+          "field": "constraints.原料",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "coefficient",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_constraint_difference",
+          "field": "constraints.工时",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "continuous",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_domain",
+          "field": "variables.A",
+          "quotes": [
+            "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "profit",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_objective",
+          "field": "objective",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "请确定两种产品的产量，使本期总利润最大。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "objective_direction",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_objective",
+          "field": "objective",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "请确定两种产品的产量，使本期总利润最大。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "resource_bound",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_constraint_difference",
+          "field": "constraints.工时",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "constraint_direction",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_constraint_difference",
+          "field": "constraints.工时",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "variable_lower",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_domain",
+          "field": "variables.A",
+          "quotes": [
+            "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "unknown_unit",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "unsupported_resource_unit:分钟"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "extra_redundant",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "additional_or_reformulated_constraint:工时"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "variable_rename",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "unsupported_variable_mapping"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "assumptions",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "unreviewed_assumptions"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "wrong_problem",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "invalid_or_unbound_ledger"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "fake_quote",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "invalid_or_unbound_ledger"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "invalid_model",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "invalid_candidate"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "registered",
+    "name": "invalid_ledger",
+    "expected": "unknown",
+    "result": {
+      "status": "unknown",
+      "issues": [],
+      "unknown_reasons": [
+        "invalid_or_unbound_ledger"
+      ],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "initial/V1//0/0",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "initial/V2//0/0",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "missing_source_constraint",
+          "field": "constraints.原料",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "initial/V3//0/0",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_domain",
+          "field": "variables.A",
+          "quotes": [
+            "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        },
+        {
+          "code": "source_domain",
+          "field": "variables.B",
+          "quotes": [
+            "一家工厂计划生产 A、B 两种产品，产量均为非负整数件。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "initial/V4//0/0",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/snapshot/research/production_pilot/assets/drafts.json",
+    "expected": "mismatch",
+    "result": {
+      "status": "mismatch",
+      "issues": [
+        {
+          "code": "source_constraint_difference",
+          "field": "constraints.工时",
+          "quotes": [
+            "每件 A 的利润为 40 元，耗费 2 小时工时和 1 千克原料；",
+            "每件 B 的利润为 30 元，耗费 1 小时工时和 2 千克原料。",
+            "本期最多有 100 小时工时、80 千克原料。没有其他约束。"
+          ],
+          "detail": "候选与原题条件表不一致；请核对所引原文。"
+        }
+      ],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/program_feedback/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/program_feedback/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V1/self_check/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V1/self_check/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/program_feedback/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/program_feedback/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V2/self_check/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V2/self_check/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/program_feedback/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/program_feedback/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V3/self_check/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V3/self_check/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/program_feedback/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/program_feedback/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/1/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/1/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/1/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/2/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/2/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/2/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/3/1",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_1.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  },
+  {
+    "group": "historical",
+    "name": "after/V4/self_check/3/2",
+    "evidence": "/Users/Yonten/Library/Mobile Documents/com~apple~CloudDocs/AIforResearch/outputs/research_pilots/20261017_003738_6f89af40/V4/self_check/3/round_2.json",
+    "expected": "consistent",
+    "result": {
+      "status": "consistent",
+      "issues": [],
+      "unknown_reasons": [],
+      "scope": "人工原题条件表的直接线性表示契约；非自动题意理解或一般等价证明",
+      "direct_corrections": 0
+    },
+    "passed": true
+  }
+]

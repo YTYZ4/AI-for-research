@@ -1,0 +1,8 @@
+test_freeze_tamper_and_incomplete_generation_rejected (test_three_arm.ThreeArmTests.test_freeze_tamper_and_incomplete_generation_rejected) ... ok
+test_full_flow_failures_budget_and_judge_timing (test_three_arm.ThreeArmTests.test_full_flow_failures_budget_and_judge_timing) ... ok
+test_only_declared_information_differs (test_three_arm.ThreeArmTests.test_only_declared_information_differs) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.048s
+
+OK

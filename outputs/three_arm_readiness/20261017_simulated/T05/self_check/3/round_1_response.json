@@ -1,0 +1,16 @@
+{
+  "model": "SIMULATED-NOT-API",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"name\": \"\\u751f\\u4ea7\\u8ba1\\u5212\", \"assumptions\": [\"\\u5355\\u4f4d\\u5229\\u6da6\\u548c\\u8d44\\u6e90\\u6d88\\u8017\\u56fa\\u5b9a\\uff0c\\u6536\\u76ca\\u4e0e\\u4ea7\\u91cf\\u7ebf\\u6027\\u76f8\\u52a0\\u3002\", \"\\u4ec5\\u8003\\u8651\\u8f93\\u5165\\u4e2d\\u5217\\u51fa\\u7684\\u9650\\u5236\\uff1b\\u73b0\\u5b9e\\u6761\\u4ef6\\u5b8c\\u6574\\u6027\\u9700\\u7528\\u6237\\u786e\\u8ba4\\u3002\"], \"variables\": [{\"name\": \"A\", \"description\": \"\\u4ea7\\u54c1 A \\u4ea7\\u91cf\", \"unit\": \"\\u4ef6\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}, {\"name\": \"B\", \"description\": \"\\u4ea7\\u54c1 B \\u4ea7\\u91cf\", \"unit\": \"\\u4ef6\", \"kind\": \"integer\", \"lower\": 0, \"upper\": null}], \"objective\": {\"sense\": \"max\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 40.0}, {\"variable\": \"B\", \"coefficient\": 30.0}], \"unit\": \"\\u5143\"}, \"constraints\": [{\"name\": \"\\u5de5\\u65f6\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 2.0}, {\"variable\": \"B\", \"coefficient\": 1.0}], \"sense\": \"<=\", \"rhs\": 100.0, \"unit\": \"\\u5de5\\u65f6\"}, {\"name\": \"\\u539f\\u6599\", \"terms\": [{\"variable\": \"A\", \"coefficient\": 1.0}, {\"variable\": \"B\", \"coefficient\": 2.0}], \"sense\": \"<=\", \"rhs\": 80.0, \"unit\": \"\\u539f\\u6599\"}]}"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 10,
+    "total_tokens": 20
+  }
+}

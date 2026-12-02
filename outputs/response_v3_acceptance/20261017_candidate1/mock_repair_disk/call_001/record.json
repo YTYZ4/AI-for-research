@@ -1,0 +1,42 @@
+{
+  "id": "DEVELOPMENT_MOCK_00",
+  "arm": "self_check",
+  "repeat": 2,
+  "step": 1,
+  "before": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "assumptions": []
+    }
+  },
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "population": "1000",
+        "beta": "0.3/day",
+        "gamma": "0.1/day",
+        "S0": "990",
+        "I0": "10",
+        "R0": "0"
+      },
+      "formulation": "dS/dt=-beta*S*I/N；dI/dt=beta*S*I/N-gamma*I；dR/dt=gamma*I；总人口守恒。",
+      "assumptions": []
+    }
+  },
+  "submission": null,
+  "error": "TimeoutError",
+  "usage": null,
+  "direct_corrections": 0
+}
