@@ -51,4 +51,4 @@ python3.13 -m venv .venv
 
 我们还让 AI 独立做了 60 道新题。47 份答案确认正确，12 份待复核，1 份解析失败。由于没有确认答错的例子，还不能判断哪种方法更适合改 AI 自己犯的错。
 
-[研究报告](docs/progress.md) · [实验代码与复算方法](lab/README.md) · [原始记录](outputs/README.md)
+[研究报告](docs/progress.md) · [实验方案](protocols/README.md) · [实验代码与复算方法](lab/README.md) · [原始记录](outputs/README.md)

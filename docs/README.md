@@ -1,6 +1,6 @@
 # 研究报告
 
-先看[研究进展](progress.md)，再按问题查[原始记录](../outputs/README.md)。
+先看[研究进展](progress.md)。想知道怎么做、怎么判分，可以查[实验方案](../protocols/README.md)和[原始记录](../outputs/README.md)。
 
 | 想了解什么 | 从哪里看 |
 | --- | --- |
