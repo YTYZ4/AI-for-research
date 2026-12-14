@@ -1,1 +1,1 @@
-"""Offline holdout preparation; contains no API transport."""
+"""离线核对旧实验，准备新题和审阅表。"""

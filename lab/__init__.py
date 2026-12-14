@@ -1,1 +1,1 @@
-"""Research experiments separated from the interactive assistant."""
+"""这里放实验代码。交互式建模助手在 assistant 目录。"""
