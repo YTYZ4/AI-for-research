@@ -1,0 +1,35 @@
+{
+  "planned_requests": 54,
+  "dispatched_requests": 54,
+  "parseable_answers": 54,
+  "failures": {},
+  "models_returned": {
+    "deepseek-flash": 54
+  },
+  "unique_response_ids": 54,
+  "by_arm": {
+    "self_check": {
+      "attempts": 18,
+      "parseable": 18,
+      "automatic_confirmed_violations": 5
+    },
+    "conditions": {
+      "attempts": 18,
+      "parseable": 18,
+      "automatic_confirmed_violations": 0
+    },
+    "diagnostic": {
+      "attempts": 18,
+      "parseable": 18,
+      "automatic_confirmed_violations": 2
+    }
+  },
+  "usage_tokens": {
+    "prompt_tokens": 46163,
+    "completion_tokens": 12407,
+    "total_tokens": 58570,
+    "prompt_cache_hit_tokens": 28032,
+    "prompt_cache_miss_tokens": 18131
+  },
+  "missing_usage_records": 0
+}

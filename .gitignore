@@ -27,8 +27,22 @@ models/
 # 问卷原件含个人回执、提交时间和自由填写的意见
 /数学建模审阅_全部答卷.csv
 
-# 该问卷站有独立 Git 历史及托管配置
+# 问卷和课堂站点各自有独立 Git 历史和托管配置
 /sites/model-review-survey/
+/sites/model-classroom/
 
 # 本地交互记录可能含用户自由输入的题目
 /outputs/assistant/
+
+# 本地材料、问卷和临时导出
+/资料/
+/问卷csv/
+/output/
+.chart-data-*/
+.~*
+~$*
+
+# 含对话原文或本机绝对路径的实验记录
+/outputs/response_v3_acceptance/*/collection_authorization.json
+/outputs/response_v3_initial/*/manifest.json
+/outputs/**/blind_review/private_mapping.json

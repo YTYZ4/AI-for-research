@@ -1,0 +1,33 @@
+{
+  "id": "H_QUEUE_10",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "service_rate=12 与 service_rate_alternate=8 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认实际服务率应取哪一个（或提供核对依据/更正后的值）。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "service_rate=12 与 service_rate_alternate=8 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认实际服务率应取哪一个（或提供核对依据/更正后的值）。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 69,
+    "total_tokens": 678,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 353
+  },
+  "direct_corrections": 0
+}

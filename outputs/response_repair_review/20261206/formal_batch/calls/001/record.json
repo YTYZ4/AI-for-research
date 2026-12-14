@@ -1,0 +1,39 @@
+{
+  "id": "B1",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:09:42.625+00:00",
+  "returned_at_utc": "2026-12-06T08:09:44.360+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "77c74b03-12ff-4d19-9dd1-fb019a1ffa2e",
+  "usage": {
+    "prompt_tokens": 945,
+    "completion_tokens": 376,
+    "total_tokens": 1321,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 689
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "prior": "0.12",
+        "A_sensitivity": "0.80",
+        "B_sensitivity": "0.75",
+        "A_false_positive": "0.10",
+        "B_false_positive": "0.20"
+      },
+      "formulation": "设事件为 H，先验 P(H)=0.12。观测为 A 阳性、B 阴性。在 H 发生条件下，A 阳性概率为 A_sensitivity=0.80，B 阴性概率为 1-B_sensitivity=0.25，故 P(A+,B-|H)=0.80×0.25=0.20。在 H 不发生条件下，A 阳性概率为 A_false_positive=0.10，B 阴性概率为 1-B_false_positive=0.80，故 P(A+,B-|¬H)=0.10×0.80=0.08。由贝叶斯公式，后验 P(H|A+,B-)=[P(H)P(A+,B-|H)]/[P(H)P(A+,B-|H)+P(¬H)P(A+,B-|¬H)]=(0.12×0.20)/(0.12×0.20+0.88×0.08)=0.024/(0.024+0.0704)=0.024/0.0944≈0.254237，即约 25.42%。求解方式为解析代入计算，不依赖数值求解器。",
+      "assumptions": [
+        "A、B 两次检测在给定事件是否发生的条件下相互独立",
+        "检测结果只有阳性/阴性两种，且灵敏度、假阳性率定义明确",
+        "先验与各检测器参数均为题面给定值，未作改动"
+      ]
+    }
+  }
+}

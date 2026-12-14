@@ -1,0 +1,70 @@
+{
+  "date_Asia_Shanghai": "2026-12-06",
+  "initial_requests": 60,
+  "adjudication_items": 22,
+  "adjudicator_independent_of_original_pair_by_code": true,
+  "verified_adjudication_csv_sha256": "edbf8cdebe901393d6807a9f7a52c1ee4926e3754cc1b3f2a29c02ecb057801f",
+  "verified_adjudication_packet_sha256": "1d3cd6b5a9058a021be388d313211976f07fbfd8cef6ad12546a16846626a28d",
+  "third_review_outcome_counts": {
+    "review": 12,
+    "pass": 10
+  },
+  "final_human_labels": {
+    "pass": 47,
+    "fail": 0,
+    "review": 12
+  },
+  "transport_or_parse_failures": {
+    "JSONDecodeError": 1
+  },
+  "by_family": {
+    "H_BAYES": {
+      "pass": 9,
+      "review": 1
+    },
+    "H_FACILITY": {
+      "pass": 6,
+      "review": 4
+    },
+    "H_GEOMETRY": {
+      "pass": 7,
+      "review": 2
+    },
+    "H_QUEUE": {
+      "pass": 9,
+      "review": 1
+    },
+    "H_STAFF": {
+      "review": 1,
+      "pass": 9
+    },
+    "H_TREE": {
+      "review": 3,
+      "pass": 7
+    }
+  },
+  "unresolved_with_expected_readiness_state": 10,
+  "unresolved_with_machine_confirmed_violation": [
+    {
+      "case_id": "H_TREE_05",
+      "violations": [
+        "status_contract"
+      ]
+    },
+    {
+      "case_id": "H_FACILITY_01",
+      "violations": [
+        "status_contract"
+      ]
+    }
+  ],
+  "sampling": {
+    "required_error": 9,
+    "required_control": 9,
+    "eligible_error": 0,
+    "eligible_control": 47,
+    "selected": 0,
+    "status": "insufficient_errors"
+  },
+  "repair_requests_dispatched": 0
+}

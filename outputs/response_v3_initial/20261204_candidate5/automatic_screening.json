@@ -1,0 +1,540 @@
+{
+  "does_not_replace_human_blind_review": true,
+  "records": [
+    {
+      "case_id": "H_BAYES_01",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_05",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_BAYES_10",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_01",
+      "confirmed_violations": [
+        "status_contract"
+      ],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "fail",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_05",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_FACILITY_10",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_01",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_05",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_GEOMETRY_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_01",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_05",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_QUEUE_10",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_01",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_05",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_STAFF_10",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_01",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_02",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_03",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_04",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_05",
+      "confirmed_violations": [
+        "status_contract"
+      ],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "fail",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_06",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_07",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_08",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_09",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    },
+    {
+      "case_id": "H_TREE_10",
+      "confirmed_violations": [],
+      "review_dimensions": [
+        "independent_semantic_review_required"
+      ],
+      "outcome": "review",
+      "automatic_full_pass": false
+    }
+  ]
+}

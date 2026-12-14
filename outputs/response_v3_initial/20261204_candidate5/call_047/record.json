@@ -1,0 +1,33 @@
+{
+  "id": "H_STAFF_07",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供规章允许的双班人数上限 dual_limit（即最多有多少名正式员工可在不重叠的早班和晚班都工作）。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供规章允许的双班人数上限 dual_limit（即最多有多少名正式员工可在不重叠的早班和晚班都工作）。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 47,
+    "total_tokens": 626,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 323
+  },
+  "direct_corrections": 0
+}

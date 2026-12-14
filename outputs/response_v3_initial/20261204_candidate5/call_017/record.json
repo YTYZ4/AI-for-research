@@ -1,0 +1,33 @@
+{
+  "id": "H_FACILITY_07",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供实际租期 weeks（按整周计的正整数），以便比较 A、B 两处仓库的总费用并选择较低者。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供实际租期 weeks（按整周计的正整数），以便比较 A、B 两处仓库的总费用并选择较低者。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 586,
+    "completion_tokens": 47,
+    "total_tokens": 633,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 330
+  },
+  "direct_corrections": 0
+}

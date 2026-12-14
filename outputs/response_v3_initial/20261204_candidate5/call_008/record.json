@@ -1,0 +1,33 @@
+{
+  "id": "H_BAYES_08",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供检测特异度（specificity），即事件未发生时检测结果为阴性的概率 P(阴性|未发生)。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供检测特异度（specificity），即事件未发生时检测结果为阴性的概率 P(阴性|未发生)。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 43,
+    "total_tokens": 614,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 315
+  },
+  "direct_corrections": 0
+}

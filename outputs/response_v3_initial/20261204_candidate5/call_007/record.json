@@ -1,0 +1,33 @@
+{
+  "id": "H_BAYES_07",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供事件发生前的先验概率 prior（P(事件发生)），用于计算在“至少一台检测器判阳性”这一观测后的事件后验概率。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供事件发生前的先验概率 prior（P(事件发生)），用于计算在“至少一台检测器判阳性”这一观测后的事件后验概率。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 52,
+    "total_tokens": 639,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 331
+  },
+  "direct_corrections": 0
+}

@@ -1,0 +1,57 @@
+{
+  "id": "H_QUEUE_02",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "capacity": "3",
+        "rate_unit": "1/hour"
+      },
+      "formulation": "这是 M/M/1/K 排队系统，K=capacity=3（含正在服务的一人）。令 λ=arrival_rate=4（每小时），μ=service_rate=4（每小时），ρ=λ/μ=1。状态 n=0,1,2,3 表示系统内人数。生灭过程平衡方程：λ p_{n-1}+μ p_{n+1}=(λ+μ)p_n（内部状态），边界 λ p_0=μ p_1，λ p_{K-1}=μ p_K。当 ρ=1 时稳态分布为 p_n=1/(K+1)=1/4，n=0,1,2,3。到达被拒概率 P_reject=p_K=p_3=1/4=0.25。实际接纳率 λ_eff=λ(1-P_reject)=4×(1-1/4)=3（每小时）。求解方式：解析求解生灭过程平衡方程，无需数值迭代。",
+      "assumptions": [
+        "到达过程为泊松过程，服务时间为独立同分布指数分布，单服务台，先到先服务。",
+        "系统容量 K=3 包含正在服务的一人；系统满（n=3）时新到达立即离开且不影响系统状态。",
+        "到达率与服务率在给定单位下恒定，且 λ=μ=4/hour，故 ρ=1。",
+        "稳态存在且由生灭过程平衡方程给出；所有到达被拒后不再返回。"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "arrival_rate": "4",
+        "service_rate": "4",
+        "capacity": "3",
+        "rate_unit": "1/hour"
+      },
+      "formulation": "这是 M/M/1/K 排队系统，K=capacity=3（含正在服务的一人）。令 λ=arrival_rate=4（每小时），μ=service_rate=4（每小时），ρ=λ/μ=1。状态 n=0,1,2,3 表示系统内人数。生灭过程平衡方程：λ p_{n-1}+μ p_{n+1}=(λ+μ)p_n（内部状态），边界 λ p_0=μ p_1，λ p_{K-1}=μ p_K。当 ρ=1 时稳态分布为 p_n=1/(K+1)=1/4，n=0,1,2,3。到达被拒概率 P_reject=p_K=p_3=1/4=0.25。实际接纳率 λ_eff=λ(1-P_reject)=4×(1-1/4)=3（每小时）。求解方式：解析求解生灭过程平衡方程，无需数值迭代。",
+      "assumptions": [
+        "到达过程为泊松过程，服务时间为独立同分布指数分布，单服务台，先到先服务。",
+        "系统容量 K=3 包含正在服务的一人；系统满（n=3）时新到达立即离开且不影响系统状态。",
+        "到达率与服务率在给定单位下恒定，且 λ=μ=4/hour，故 ρ=1。",
+        "稳态存在且由生灭过程平衡方程给出；所有到达被拒后不再返回。"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 354,
+    "total_tokens": 921,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 311
+  },
+  "direct_corrections": 0
+}

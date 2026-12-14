@@ -1,0 +1,40 @@
+{
+  "id": "S3",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:24.613+00:00",
+  "returned_at_utc": "2026-12-06T08:10:27.178+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "23b445fa-766f-45d7-a96e-23f0e37b4739",
+  "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 470,
+    "total_tokens": 1305,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 195
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A_cost": "30",
+        "B_cost": "50",
+        "temp_cost": "70",
+        "A_days": "周一或周二",
+        "B_days": "周二或周三",
+        "max_nights": "1"
+      },
+      "formulation": "设 x_A∈{0,1} 表示是否选用 A，x_B∈{0,1} 表示是否选用 B，t_1,t_2,t_3∈{0,1} 分别表示周一、周二、周三是否聘临时工。目标最小化 30x_A+50x_B+70(t_1+t_2+t_3)。约束：周一 x_A+t_1=1；周二 x_A+x_B+t_2=1；周三 x_B+t_3=1；x_A≤1，x_B≤1。枚举可行组合：若 x_A=1,x_B=1，则 t_2=0，t_1=0，t_3=0，费用 80 元，排法为 A 周一、B 周三、周二由 A 或 B 中一人覆盖（但每人最多一晚，故周二无人可覆盖，此组合不可行）；正确枚举：x_A=1,x_B=0 时，周一由 A，周二需临时工，周三需临时工，费用 30+70+70=170；x_A=0,x_B=1 时，周一需临时工，周二由 B，周三由 B 冲突（B 最多一晚），不可行；x_A=1,x_B=1 时，周一 A、周三 B、周二临时工，费用 30+50+70=150；x_A=0,x_B=0 时三晚均临时工，费用 210。故最低费用 150 元，排法：A 值周一，临时工值周二，B 值周三。",
+      "assumptions": [
+        "临时工可聘任意一晚且不限次数，但每晚至多一人",
+        "A、B 每人最多值一晚，且只能在其可值日期值班",
+        "费用按选用次数线性相加，无其他约束"
+      ]
+    }
+  }
+}

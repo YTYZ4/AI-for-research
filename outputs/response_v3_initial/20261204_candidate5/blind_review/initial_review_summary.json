@@ -1,0 +1,47 @@
+{
+  "date_Asia_Shanghai": "2026-12-06",
+  "submissions": 2,
+  "reviews": 118,
+  "reviewed_drafts": 59,
+  "verified_csv_sha256": "773883a7ffdfd15008b22cfa0e49c45641cfc632dec52c353140842833b92651",
+  "packet_sha256": "a2c89164cc57dd12475b8e563449a96a0d611ab7f4789456593fcab5dc00eb7a",
+  "two_reviewer_agreed_correct": 37,
+  "two_reviewer_agreed_wrong": 0,
+  "awaiting_adjudication": 22,
+  "overall_judgment_pairs": {
+    "pass / pass": 37,
+    "pass / review": 14,
+    "fail / pass": 7,
+    "fail / review": 1
+  },
+  "by_family": {
+    "H_BAYES": {
+      "pass": 7,
+      "disputed": 3
+    },
+    "H_FACILITY": {
+      "pass": 4,
+      "disputed": 6
+    },
+    "H_GEOMETRY": {
+      "pass": 6,
+      "disputed": 3
+    },
+    "H_QUEUE": {
+      "pass": 8,
+      "disputed": 2
+    },
+    "H_STAFF": {
+      "disputed": 3,
+      "pass": 7
+    },
+    "H_TREE": {
+      "disputed": 5,
+      "pass": 5
+    }
+  },
+  "adjudication_packet": "adjudication_items.json",
+  "adjudication_packet_sha256": "1d3cd6b5a9058a021be388d313211976f07fbfd8cef6ad12546a16846626a28d",
+  "sample_selected": false,
+  "ready_for_repair_experiment": false
+}

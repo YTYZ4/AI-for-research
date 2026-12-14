@@ -1,0 +1,34 @@
+{
+  "id": "G2",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:28.276+00:00",
+  "returned_at_utc": "2026-12-06T08:10:29.729+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "0f13fa2d-c288-4237-ac20-4dd84ad7b455",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 261,
+    "total_tokens": 1136,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 235
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "perimeter_limit": "36",
+        "length_limit": "13",
+        "min_aspect": "2",
+        "dimensions": "正整数米"
+      },
+      "formulation": "设长为 x 米、宽为 y 米，均为正整数。目标为最大化面积 A=xy。约束：周长不超过 36 米，即 2(x+y)≤36，等价于 x+y≤18；长至少是宽的两倍，即 x≥2y；长不超过 13 米，即 x≤13。由 x+y≤18 与 x≥2y 得 3y≤18，故 y≤6。逐一检查 y=1..6：对每个 y，x 需满足 2y≤x≤min(13,18−y)，面积 A=xy 随 x 增大而增大，故取最大可行 x。y=6 时 x=12，A=72；y=5 时 x=10，A=50；y≤4 时面积更小。因此最大面积为 72 平方米，尺寸为长 12 米、宽 6 米。",
+      "assumptions": []
+    }
+  }
+}

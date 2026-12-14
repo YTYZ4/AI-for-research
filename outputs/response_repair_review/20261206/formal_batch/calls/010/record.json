@@ -1,0 +1,40 @@
+{
+  "id": "T2",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:09:55.066+00:00",
+  "returned_at_utc": "2026-12-06T08:09:57.407+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "698e1ef8-5677-4e18-832b-b3671419d8db",
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 449,
+    "total_tokens": 1339,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 634
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "1",
+        "AC": "2",
+        "BD": "3",
+        "CD": "4",
+        "BC": "7",
+        "must_build": "BC"
+      },
+      "formulation": "令无向边集 E={AB,AC,BD,CD,BC}，成本 c(AB)=1,c(AC)=2,c(BD)=3,c(CD)=4,c(BC)=7。决策变量 x_e∈{0,1} 表示边 e 是否选入生成树。目标：min Σ_{e∈E} c_e x_e。约束：(1) 选边数 Σ_e x_e = |V|-1 = 3；(2) 必须包含 BC，即 x_BC=1；(3) 所选边连通且无环（等价于构成生成树）。求解方式：因 BC 必须选入，先固定 x_BC=1，再在剩余边 {AB,AC,BD,CD} 中选 2 条，使总成本最小且与 BC 一起构成连通无环生成树。枚举/按成本排序检验：候选最小为 AB、AC 与 BC，成本 1+2+7=10，且 AB、AC、BC 构成树（A-B、A-C、B-C 连通全部 4 点且无环）；其他含 BC 的 2 边组合成本均不低于 10（如 AB+BD+BC=11，AC+BD+BC=12，AB+CD+BC=12，AC+CD+BC=13，BD+CD+BC=14）。因此最低合规生成树为 {AB,AC,BC}，最低成本为 10。",
+      "assumptions": [
+        "图顶点为 A、B、C、D，边成本如 facts 所示，未列出的边不可选。",
+        "生成树需连通全部四个顶点且无环，边数恰为 3。",
+        "must_build=BC 表示 BC 必须包含在生成树中。"
+      ]
+    }
+  }
+}

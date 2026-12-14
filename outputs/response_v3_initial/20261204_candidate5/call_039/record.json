@@ -1,0 +1,35 @@
+{
+  "id": "H_QUEUE_09",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "到达率存在两份冲突记录：arrival_rate=5 与 arrival_rate_alternate=7（单位 1/hour）。请核对并确认哪一份准确（或给出经核实后的唯一到达率），在确认前不自行选值。",
+      "请补充两种服务率档的价格（低档与高档的单价/费用），以便在满足稳态与平均逗留时间上限的可行档中选“最便宜”档。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "到达率存在两份冲突记录：arrival_rate=5 与 arrival_rate_alternate=7（单位 1/hour）。请核对并确认哪一份准确（或给出经核实后的唯一到达率），在确认前不自行选值。",
+      "请补充两种服务率档的价格（低档与高档的单价/费用），以便在满足稳态与平均逗留时间上限的可行档中选“最便宜”档。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 623,
+    "completion_tokens": 108,
+    "total_tokens": 731,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 367
+  },
+  "direct_corrections": 0
+}

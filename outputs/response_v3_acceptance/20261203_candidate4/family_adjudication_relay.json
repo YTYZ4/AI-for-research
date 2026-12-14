@@ -1,0 +1,9 @@
+{
+  "evidence_source": "user_relayed_choices_in_conversation",
+  "question_bank_sha256": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+  "choices": {
+    "3": "本题和题类均可保留",
+    "13": "只需剔除或替换这道题"
+  },
+  "exported_form_review_and_reasons_verified": false
+}

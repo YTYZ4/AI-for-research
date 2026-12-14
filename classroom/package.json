@@ -1,0 +1,14 @@
+{
+  "name": "modeling-classroom",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "dompurify": "3.5.1",
+    "katex": "0.19.1",
+    "marked": "16.4.2"
+  },
+  "scripts": {
+    "build": "node portable/offline.mjs && node portable/package.mjs && node esa/build.mjs",
+    "test": "node esa/build.mjs && node esa/test.mjs"
+  }
+}

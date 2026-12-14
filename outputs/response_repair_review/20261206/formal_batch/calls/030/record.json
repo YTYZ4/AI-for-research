@@ -1,0 +1,27 @@
+{
+  "id": "B2",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:23.955+00:00",
+  "returned_at_utc": "2026-12-06T08:10:24.612+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "22095b59-6cb6-4321-9ec7-64e1712d2a0e",
+  "usage": {
+    "prompt_tokens": 723,
+    "completion_tokens": 60,
+    "total_tokens": 783,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 467
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供传送带上来自 X 工段的来件比例（或 X、Y 的来件量/占比）。结合两组阳性率，才能得到阳性对象来自 X 的具体概率。"
+    ],
+    "model": null
+  }
+}

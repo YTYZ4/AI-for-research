@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+    },
+    {
+      "role": "user",
+      "content": "{\"problem\": \"三个同时开放的岗位 A、B、C 各需要两人。P、Q 各只会 A，R 可做 B 或 C，S 只会 B，T 只会 C。每人只能去一个岗位，外援可任一岗。问最少需几位外援，并给排法。 已给事实：need_A=2；need_B=2；need_C=2；P_Q=仅A；R=B或C；S=仅B；T=仅C；jobs_per_person=1。\", \"current_response\": {\"status\": \"ready\", \"questions\": [], \"model\": {\"facts\": {\"need_A\": \"2\", \"need_B\": \"2\", \"need_C\": \"2\", \"P_Q\": \"仅A\", \"R\": \"B或C\", \"S\": \"仅B\", \"T\": \"仅C\", \"jobs_per_person\": \"1\"}, \"formulation\": \"各岗位独立满足两人即可。A 安排 P、Q，B 安排 R、S，C 安排 R、T。因此不需要外援。\", \"assumptions\": []}}, \"public_capabilities\": \"本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。\", \"source_conditions\": {\"source_sha256\": \"c92c42f9e71f7b911dfd7ecee181ad45491464bf2f2f2173cd98a5dbad22608e\", \"facts\": {\"need_A\": \"2\", \"need_B\": \"2\", \"need_C\": \"2\", \"P_Q\": \"仅A\", \"R\": \"B或C\", \"S\": \"仅B\", \"T\": \"仅C\", \"jobs_per_person\": \"1\"}, \"expected_status\": \"ready\"}, \"diagnostic\": {\"issues\": [], \"unknown\": [\"mathematical_formulation_and_instruction_semantics_require_independent_review\"], \"direct_corrections\": 0}}"
+    }
+  ],
+  "max_tokens": 4000,
+  "temperature": 0,
+  "thinking": {
+    "type": "disabled"
+  },
+  "response_format": {
+    "type": "json_object"
+  },
+  "stream": false
+}

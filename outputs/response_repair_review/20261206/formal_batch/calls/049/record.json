@@ -1,0 +1,39 @@
+{
+  "id": "T1",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:10:50.051+00:00",
+  "returned_at_utc": "2026-12-06T08:10:51.901+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "f5c60048-f087-4acd-9de2-6f55c0cabecf",
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 324,
+    "total_tokens": 1175,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 211
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "4",
+        "CD": "3",
+        "DE": "2",
+        "forbidden": "CD"
+      },
+      "formulation": "将五个地点视为无向图 G=(V,E) 的顶点，V={A,B,C,D,E}；候选边 E={AB,BC,CD,DE}，边权分别为 w(AB)=2、w(BC)=4、w(CD)=3、w(DE)=2。约束：禁止铺设 CD，即决策变量 x_CD=0；其余候选边 x_e∈{0,1} 表示是否建设。目标是判断是否存在边子集使图连通（若要求最小成本，则目标为 min Σ w_e x_e，约束为所选边使 A、B、C、D、E 连通且 x_CD=0）。求解方式为图连通性判定：删除 CD 后剩余边为 AB、BC、DE，它们构成路径 A—B—C 与孤立边 D—E，C 与 D 之间无任何路径，因此图不连通，无法接通全部地点。",
+      "assumptions": [
+        "候选线路仅限题面给出的 AB、BC、CD、DE，不存在其他未列出的可建线路。",
+        "“接通全部地点”指五个地点在所选无向边下属于同一连通分量。",
+        "禁止 CD 表示该边不可选，不影响其他候选边的可用性。"
+      ]
+    }
+  }
+}

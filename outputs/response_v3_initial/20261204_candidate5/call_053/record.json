@@ -1,0 +1,55 @@
+{
+  "id": "H_TREE_03",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6",
+        "AC_required": "1"
+      },
+      "formulation": "三个地点A、B、C的完全图边集为{AB,BC,AC}，边权分别为2、3、6。无向生成树需选2条边且连通全部3个顶点。合同约束AC_required=1表示必须包含边AC。因此可行生成树只有{AC,AB}与{AC,BC}两种。目标为最小化总成本：cost({AC,AB})=6+2=8；cost({AC,BC})=6+3=9。比较得最低成本线路组合为{AC,AB}，总成本8。求解方式为枚举全部满足约束的生成树并取最小。",
+      "assumptions": [
+        "AC_required=1表示必须建设边AC，AC_required=0表示不必须建设AC。",
+        "成本为各边权之和，无其他费用或折扣。",
+        "生成树必须连通A、B、C三个地点且无环。"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "AC": "6",
+        "AC_required": "1"
+      },
+      "formulation": "三个地点A、B、C的完全图边集为{AB,BC,AC}，边权分别为2、3、6。无向生成树需选2条边且连通全部3个顶点。合同约束AC_required=1表示必须包含边AC。因此可行生成树只有{AC,AB}与{AC,BC}两种。目标为最小化总成本：cost({AC,AB})=6+2=8；cost({AC,BC})=6+3=9。比较得最低成本线路组合为{AC,AB}，总成本8。求解方式为枚举全部满足约束的生成树并取最小。",
+      "assumptions": [
+        "AC_required=1表示必须建设边AC，AC_required=0表示不必须建设AC。",
+        "成本为各边权之和，无其他费用或折扣。",
+        "生成树必须连通A、B、C三个地点且无环。"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 233,
+    "total_tokens": 790,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 301
+  },
+  "direct_corrections": 0
+}

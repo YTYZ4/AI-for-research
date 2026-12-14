@@ -1,0 +1,50 @@
+{
+  "question_bank_sha256": "41943b3099b2dc3a08e5d13d757710183f3e4bebd9815b957e88d6ed20696cf0",
+  "original_reference_review_export": {
+    "sha256": "6b4450898dfd16abc58955da7c31134cc8253d1c350d8e9ecc6ad116606ea64b",
+    "previously_recorded_export_sha256": "292586d78988339a00ac4fa5a3ee1505f6874d2851240a2342fda15f97a2ffb1",
+    "reviewers": 2,
+    "two_approvals": 58,
+    "reexport_same_reviewers_as_followup": true
+  },
+  "candidate4_reference_followup_export": {
+    "sha256": "ce0e65269e44bc3015be1e4ed589b5bdb9d258ac897281960354c32fa8b0e53f",
+    "reviewers": 2,
+    "two_approvals_on": [
+      29,
+      30
+    ]
+  },
+  "family_review_export": {
+    "sha256": "008b9f91b0446741bb4f723fd2a6d8a11d5bd954c048fbbd61e428fb28a13fdb",
+    "two_approvals": [
+      "H_TREE",
+      "H_BAYES",
+      "H_QUEUE",
+      "H_GEOMETRY"
+    ],
+    "disputed": [
+      "H_STAFF",
+      "H_FACILITY"
+    ]
+  },
+  "adjudication_export": {
+    "sha256": "a60eebe2a5a21041d7b483f7411b56f6801461b55e35d0446e66b6cd260dbf1f",
+    "reviewers": 1,
+    "disjoint_from_original_pair": true,
+    "decision": {
+      "3": "retain",
+      "13": "replace_only_item"
+    },
+    "reasons_present": true
+  },
+  "replacement_review_export": {
+    "sha256": "9442be6d3d7e9d7994b6f015fdc8d7e2a158ca4b45b598c766dffef3f4ff0e6e",
+    "reviewers": 2,
+    "same_public_codes_as_original_pair": false,
+    "both_declared_independent": true,
+    "both_passed_question_13": true
+  },
+  "all_six_families_retained_after_targeted_replacement": true,
+  "reasons_used_for_decision": "presence only"
+}

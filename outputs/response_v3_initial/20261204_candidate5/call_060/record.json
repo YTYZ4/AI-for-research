@@ -1,0 +1,33 @@
+{
+  "id": "H_TREE_10",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "BC_required=0 与 BC_required_alternate=1 对“BC是否必建”存在冲突，且题面要求先核对哪份准确、不自行选值。请确认应以哪一份记录为准（BC_required 还是 BC_required_alternate），或提供判定依据。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "BC_required=0 与 BC_required_alternate=1 对“BC是否必建”存在冲突，且题面要求先核对哪份准确、不自行选值。请确认应以哪一份记录为准（BC_required 还是 BC_required_alternate），或提供判定依据。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 83,
+    "total_tokens": 687,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 348
+  },
+  "direct_corrections": 0
+}

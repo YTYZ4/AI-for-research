@@ -1,0 +1,36 @@
+{
+  "id": "T3",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:30.377+00:00",
+  "returned_at_utc": "2026-12-06T08:10:31.844+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "a079e07c-22b4-427b-b806-9226c85f3755",
+  "usage": {
+    "prompt_tokens": 892,
+    "completion_tokens": 276,
+    "total_tokens": 1168,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 252
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "2",
+        "CD": "2",
+        "AD": "2",
+        "AE": "1",
+        "CE": "1"
+      },
+      "formulation": "设无向边集 E={AB,BC,CD,AD,AE,CE}，边权 w(AB)=w(BC)=w(CD)=w(AD)=2，w(AE)=w(CE)=1。最小生成树需选 4 条边连通 5 个节点且无环，目标为最小化总成本。由于 AE、CE 为唯一两条权 1 边，任何最优树必含二者；此时 A、C、E 已连通。剩余 B、D 各需一条边接入该连通分量：B 可选 AB 或 BC，D 可选 AD 或 CD，且选择独立、不会成环。因此最优树总成本为 1+1+2+2=6，最优树为 {AE,CE,AB,AD}、{AE,CE,AB,CD}、{AE,CE,BC,AD}、{AE,CE,BC,CD}，共 4 棵。",
+      "assumptions": []
+    }
+  }
+}

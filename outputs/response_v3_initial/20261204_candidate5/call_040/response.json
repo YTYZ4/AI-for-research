@@ -1,0 +1,28 @@
+{
+  "id": "b4f8391b-7f0a-48c7-a583-cd5ca70a115b",
+  "object": "chat.completion",
+  "created": 1796314868,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"service_rate=12 与 service_rate_alternate=8 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认实际服务率应取哪一个（或提供核对依据/更正后的值）。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 69,
+    "total_tokens": 678,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 353
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

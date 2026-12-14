@@ -1,0 +1,28 @@
+{
+  "id": "S2",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:55.571+00:00",
+  "returned_at_utc": "2026-12-06T08:10:56.638+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "55e033d0-9ee4-4a6e-a4d5-4b09fc1b7cf3",
+  "usage": {
+    "prompt_tokens": 854,
+    "completion_tokens": 105,
+    "total_tokens": 959,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 214
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面明确持证人数标准可能是2人或3人，但未给出确定值；请确认晚间入口必须持证的人数标准是2人还是3人。",
+      "若持证标准为3人，现有2名持证员工，是否只需新聘1名持证临时工即可满足？请确认临时工是否仅用于补足持证人数、普通岗位由现有员工填补。"
+    ],
+    "model": null
+  }
+}

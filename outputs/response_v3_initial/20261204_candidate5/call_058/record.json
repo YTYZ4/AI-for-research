@@ -1,0 +1,33 @@
+{
+  "id": "H_TREE_08",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供新增建设预算budget的数值（单位与BC=3、CD=4、AD=6一致），以便判断能否在预算内接通全部地点并避免成环。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供新增建设预算budget的数值（单位与BC=3、CD=4、AD=6一致），以便判断能否在预算内接通全部地点并避免成环。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 56,
+    "total_tokens": 634,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 322
+  },
+  "direct_corrections": 0
+}

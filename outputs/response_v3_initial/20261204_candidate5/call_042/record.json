@@ -1,0 +1,67 @@
+{
+  "id": "H_STAFF_02",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "regular_leads": "1",
+        "regular_staff": "6",
+        "temp_lead_limit": "2",
+        "shift_limit": "1"
+      },
+      "formulation": "设班次集合 S={m,e}（m=早班，e=晚班）。人员分为三类：正式主管 R_L（人数 regular_leads=1）、普通员工 R_S（人数 regular_staff=6）、可临聘主管 T（人数为决策变量 t，0≤t≤temp_lead_limit=2）。决策变量：x_{i,s}∈{0,1} 表示人员 i 是否被分配到班次 s；对临聘主管，t 为其聘用人数，且每个临聘主管至多上一班。约束：(1) 每人至多一班：对每个正式人员 i，∑_{s∈S} x_{i,s} ≤ shift_limit=1；对每个临聘主管 k，∑_{s∈S} x_{k,s} ≤ 1。(2) 班次总人数：对每个 s，∑_{i∈R_L∪R_S} x_{i,s} + ∑_{k=1}^{t} x_{k,s} = demand_s（早班4、晚班4）。(3) 班次主管人数：对每个 s，∑_{i∈R_L} x_{i,s} + ∑_{k=1}^{t} x_{k,s} ≥ leads_s（早班1、晚班1）；普通员工不计为主管。(4) 临聘主管人数上限：t ≤ 2，且 t 为非负整数。目标：最小化 t。求解方式：该模型为小规模整数线性规划，可枚举 t=0,1,2 并检验可行性；若 t=0 可行则最少临聘主管为0，否则取最小可行 t。",
+      "assumptions": [
+        "每名正式主管、普通员工和临聘主管均至多被分配到一个班次（shift_limit=1）。",
+        "主管（正式或临聘）计入所在班次的总人数，同时满足该班次的主管人数要求。",
+        "普通员工不能担任主管角色，只有正式主管和临聘主管可满足主管人数要求。",
+        "临聘主管人数 t 为整数，且不超过 temp_lead_limit=2。",
+        "班次需求与主管需求为硬约束，必须恰好满足总人数、至少满足主管人数。"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "morning_leads": "1",
+        "evening_leads": "1",
+        "regular_leads": "1",
+        "regular_staff": "6",
+        "temp_lead_limit": "2",
+        "shift_limit": "1"
+      },
+      "formulation": "设班次集合 S={m,e}（m=早班，e=晚班）。人员分为三类：正式主管 R_L（人数 regular_leads=1）、普通员工 R_S（人数 regular_staff=6）、可临聘主管 T（人数为决策变量 t，0≤t≤temp_lead_limit=2）。决策变量：x_{i,s}∈{0,1} 表示人员 i 是否被分配到班次 s；对临聘主管，t 为其聘用人数，且每个临聘主管至多上一班。约束：(1) 每人至多一班：对每个正式人员 i，∑_{s∈S} x_{i,s} ≤ shift_limit=1；对每个临聘主管 k，∑_{s∈S} x_{k,s} ≤ 1。(2) 班次总人数：对每个 s，∑_{i∈R_L∪R_S} x_{i,s} + ∑_{k=1}^{t} x_{k,s} = demand_s（早班4、晚班4）。(3) 班次主管人数：对每个 s，∑_{i∈R_L} x_{i,s} + ∑_{k=1}^{t} x_{k,s} ≥ leads_s（早班1、晚班1）；普通员工不计为主管。(4) 临聘主管人数上限：t ≤ 2，且 t 为非负整数。目标：最小化 t。求解方式：该模型为小规模整数线性规划，可枚举 t=0,1,2 并检验可行性；若 t=0 可行则最少临聘主管为0，否则取最小可行 t。",
+      "assumptions": [
+        "每名正式主管、普通员工和临聘主管均至多被分配到一个班次（shift_limit=1）。",
+        "主管（正式或临聘）计入所在班次的总人数，同时满足该班次的主管人数要求。",
+        "普通员工不能担任主管角色，只有正式主管和临聘主管可满足主管人数要求。",
+        "临聘主管人数 t 为整数，且不超过 temp_lead_limit=2。",
+        "班次需求与主管需求为硬约束，必须恰好满足总人数、至少满足主管人数。"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 543,
+    "total_tokens": 1147,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 348
+  },
+  "direct_corrections": 0
+}

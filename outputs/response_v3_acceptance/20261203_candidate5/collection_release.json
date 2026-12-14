@@ -1,0 +1,11 @@
+{
+  "date_Asia_Shanghai": "2026-12-04",
+  "stage": "initial_draft_collection",
+  "ready_to_collect": true,
+  "prepared_manifest_sha256": "e1ced760eb731fbac7a35c0ff33fc14dff8523a7efe65ccbdc18d80fdd92d92e",
+  "review_evidence_sha256": "0696138f033f48604f0cf85b942f0d830adfc4eadeba3c42512155841b7bd808",
+  "authorization_sha256": "3e1070d41c59872ca01325c08af88ab67a0aa10f6416beffbc64695c27531d72",
+  "authorization_scope": "已授权的同一批60题首稿采集；封版前仅按裁决替换第13题，仍为每题一次。",
+  "maximum_paid_requests": 60,
+  "attempts_per_case": 1
+}

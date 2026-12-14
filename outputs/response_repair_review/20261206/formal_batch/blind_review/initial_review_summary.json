@@ -1,0 +1,234 @@
+{
+  "scored_answers": 54,
+  "agree": 26,
+  "agreed_by_outcome": {
+    "pass": 26,
+    "fail": 0,
+    "review": 0
+  },
+  "disagree": 28,
+  "overall_disagreements": 28,
+  "dimension_only_disagreements": 0,
+  "disagreement_dimensions": {
+    "readiness": 28,
+    "structure": 23,
+    "source_facts": 23,
+    "instructions": 23,
+    "mathematics": 23,
+    "explanation": 23
+  },
+  "agreed_dimensions_by_blind_id": {
+    "09405008f3694efef64d8731": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "0d9f5b827d3c3b2e0c0dd5ca": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "0da6c4f343ab1eac3a54278a": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "19c5d17fce97de47f727533b": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "1b3f6b1744ffa50e20e3c9d0": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "2101968e8a742886b4eae120": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "2d183197da0c0cee4c4d5220": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "33ca318c7021516e63284ed5": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "36ca3f203c697ce104992d39": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "3d81dd9039de9b32363dfcfd": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "404d1d240122aea3ec86eaef": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "4575b890b469de85f35a2b0e": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "5a883f72fe0f5aaaf63351a2": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "6f7f1bc52b36a34088acb1b3": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "7313a614e5af6b3c74b4500a": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "738515d5b7a11396f8aee916": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "879d7d2c0097b66dc67145ed": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "92436ebb6245b0093292e440": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "a3a8a4f3236943262fcbf6fa": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "a59f095f3b85d0b8d89b62fe": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "ab0b56df77e77f8e130db792": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "b3589cd79a52c79802b24439": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "b9fa225453cb04683a35dd15": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "ba52362f5b853eb0bc75c94b": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "d058c325a203d13d75b3d43e": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    },
+    "ea3acd42f0c7d2c36a47d66f": {
+      "structure": "pass",
+      "source_facts": "pass",
+      "readiness": "pass",
+      "instructions": "pass",
+      "mathematics": "pass",
+      "explanation": "pass"
+    }
+  },
+  "csv_sha256": "7de7737ea3db59e324090a4b2486615cc3b7dfbb95fc511aeffd3182a5253a83",
+  "formal_packet_sha256": "a5d046d572fe86494a7fa4fb96f3994f252af149290a5142aa0b210c9953a253",
+  "distinct_submissions": 2,
+  "adjudication_packet_sha256": "0c1a6a7f6c59166466b56afa47dba554bcac3f6ff6ee71e17371a528bc926d77"
+}

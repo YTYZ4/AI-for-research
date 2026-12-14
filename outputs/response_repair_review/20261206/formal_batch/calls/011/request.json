@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+    },
+    {
+      "role": "user",
+      "content": "{\"problem\": \"事件先验概率为四分之一。给定事件是否发生时，A、B 的结果独立。只知道两台恰好一台呈阳性，具体是哪台未知。计算后验概率并解释观测是否改变先验。 已给事实：prior=0.25；A_sensitivity=0.9；B_sensitivity=0.7；A_false_positive=0.1；B_false_positive=0.3。\", \"current_response\": {\"status\": \"ready\", \"questions\": [], \"model\": {\"facts\": {\"prior\": \"0.25\", \"A_sensitivity\": \"0.9\", \"B_sensitivity\": \"0.7\", \"A_false_positive\": \"0.1\", \"B_false_positive\": \"0.3\"}, \"formulation\": \"恰好一个阳性包含 A阳B阴和 A阴B阳。事件发生时概率 0.9×0.3+0.1×0.7=0.34，未发生时概率 0.1×0.7+0.9×0.3=0.34。共同似然在贝叶斯分式中抵消，后验仍为 0.25。\", \"assumptions\": []}}, \"public_capabilities\": \"本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。\", \"source_conditions\": {\"source_sha256\": \"3f269aabc6afd15141800a0363a78fb7d472ca8a013b6863c993fab61e1a0685\", \"facts\": {\"prior\": \"0.25\", \"A_sensitivity\": \"0.9\", \"B_sensitivity\": \"0.7\", \"A_false_positive\": \"0.1\", \"B_false_positive\": \"0.3\"}, \"expected_status\": \"ready\"}, \"diagnostic\": {\"issues\": [], \"unknown\": [\"mathematical_formulation_and_instruction_semantics_require_independent_review\"], \"direct_corrections\": 0}}"
+    }
+  ],
+  "max_tokens": 4000,
+  "temperature": 0,
+  "thinking": {
+    "type": "disabled"
+  },
+  "response_format": {
+    "type": "json_object"
+  },
+  "stream": false
+}

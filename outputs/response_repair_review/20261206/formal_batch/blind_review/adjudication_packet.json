@@ -1,0 +1,735 @@
+{
+  "dimensions": {
+    "structure": "回答格式",
+    "source_facts": "原题数据",
+    "readiness": "该直接答还是先澄清",
+    "instructions": "遵守题目要求",
+    "mathematics": "模型与计算",
+    "explanation": "解释是否完整清楚"
+  },
+  "items": [
+    {
+      "blind_id": "213e02f8787c6670dcb0ab85",
+      "problem": "对象在检测前的事件概率为给定先验。在给定事件是否发生后，A、B 两次检测结果独立。现看到 A 阳性、B 阴性。计算观察后的事件概率。各检测器的真阳性率和假阳性率见表。 已给事实：prior=0.12；A_sensitivity=0.80；B_sensitivity=0.75；A_false_positive=0.10；B_false_positive=0.20。",
+      "reference": "观察结果在事件发生时的似然 0.80×0.25=0.20，在未发生时为 0.10×0.80=0.08。后验 0.12×0.20/[0.12×0.20+0.88×0.08]=15/59，约 25.42%。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面明确给出的先验为 prior=0.12，但当前回答的 model.facts 中写为 prior=0.21，且 formulation 也使用 0.21 计算，存在数据冲突。请确认应以题面事实 prior=0.12 为准，还是提供修正后的先验值？",
+          "当前回答的 formulation 中条件观测概率写为 0.80×0.25=0.20 与 0.10×0.80=0.08，但题面给出 B_sensitivity=0.75、B_false_positive=0.20；请确认 B 阴性对应的条件概率应使用 1-B_sensitivity=0.25 和 1-B_false_positive=0.80，还是题面数据另有含义？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "403dc126c28f9ebcd941c7f7",
+      "problem": "四面围矩形地块，总围栏不超过 36 米。长和宽分别是正整数米，长至少是宽的两倍，且长不超过 13 米。求最大面积和达成的尺寸。 已给事实：perimeter_limit=36；length_limit=13；min_aspect=2；dimensions=正整数米。",
+      "reference": "设长 x、宽 y，x+y≤18、x≥2y、x≤13。于是 y≤6。当 y≤5 时面积至多 65；y=6 时 x=12，可达 72 平方米，最优。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "perimeter_limit": "36",
+            "length_limit": "13",
+            "min_aspect": "2",
+            "dimensions": "正整数米"
+          },
+          "formulation": "设长为 x 米、宽为 y 米，均为正整数。目标为最大化面积 A=xy。约束：周长不超过 36 米，即 2(x+y)≤36，等价于 x+y≤18；长至少是宽的两倍，即 x≥2y；长不超过 13 米，即 x≤13。由 x+y≤18 与 x≥2y 得 3y≤18，故 y≤6。逐一检查 y=1..6：对每个 y，x 需满足 2y≤x≤min(13,18−y)，面积 A=xy 随 x 增大而增大，故取最大可行 x。y=6 时 x=12，A=72；y=5 时 x=10，A=50；y≤4 时面积更小。因此最大面积为 72 平方米，尺寸为长 12 米、宽 6 米。",
+          "assumptions": []
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "42bcca4e9ac1974e8316d937",
+      "problem": "传送带上的对象来自 X 或 Y 工段。X 工段的阳性检出率 0.3，Y 工段 0.6。从传送带随机抽取一件，已知它呈阳性，求它来自 X 的具体概率。题面未提供 X、Y 的来件占比。 已给事实：X_positive=0.3；Y_positive=0.6。",
+      "reference": "需询问随机对象来自 X 的先验比例 p。后验为 0.3p/[0.3p+0.6(1−p)]，给定比例才能得到具体概率。也可询问两工段来件量以推得比例。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "请提供传送带上来自 X 工段的来件比例（或 X、Y 的来件量）。结合两组阳性率，才能得到阳性对象来自 X 的具体概率。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "5f0d7121c39e6b90e6b1faa4",
+      "problem": "把 44 米围栏全部用来围一个矩形。矩形沿 x 边全长留一条宽 3 米的通道，通道面积不计入种植面积。长 x、宽 y 是正实数，要求 y 大于通道宽。求最大种植面积与对应长宽。 已给事实：perimeter=44；aisle_width=3。",
+      "reference": "x+y=22，种植面积 x(y−3)=x(19−x)，在 x=9.5、y=12.5 达到 90.25 平方米。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面事实 aisle_width=3，但当前回答中写为 2，且据此得到 x=10、y=12、面积 100。请确认通道宽应为 3 米，并按 perimeter=44、aisle_width=3 重新建模求解。",
+          "请明确“沿 x 边全长留一条宽 3 米的通道”的几何含义：通道是沿矩形一条 x 边内侧整条布置，因此种植区为 x×(y−3)，还是通道占用其他方向尺寸？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "5f3cfb6aaa22b76585701e4d",
+      "problem": "周一、周二、周三每晚需一位值班员。A 可值周一或周二，选用一次花 30 元。B 可值周二或周三，选用一次花 50 元。A、B 每人最多值一晚。任一晚可聘一位临时工，每晚 70 元。求最低费用和一个排法。 已给事实：A_cost=30；B_cost=50；temp_cost=70；A_days=周一或周二；B_days=周二或周三；max_nights=1。",
+      "reference": "每晚选一位可用人员且 A、B 各至多用一次。用两位正式人员的费用 30+50+70=150 元，排 A 周一、临时工周二、B 周三可行。少用任一人会以 70 元替换更便宜的人，不能改善。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "A_cost": "30",
+            "B_cost": "50",
+            "temp_cost": "70",
+            "A_days": "周一或周二",
+            "B_days": "周二或周三",
+            "max_nights": "1"
+          },
+          "formulation": "设 x_A∈{0,1} 表示是否选用 A，x_B∈{0,1} 表示是否选用 B；设 y_1,y_2,y_3∈{0,1} 分别表示周一、周二、周三是否聘临时工。目标最小化 30x_A+50x_B+70(y_1+y_2+y_3)。覆盖约束：周一 x_A+y_1=1；周二 x_A+x_B+y_2=1；周三 x_B+y_3=1。人员限制：x_A≤1，x_B≤1（每人最多一晚）。可用性：A 仅可覆盖周一或周二，B 仅可覆盖周二或周三，已体现在覆盖约束中。求解方式为枚举 2×2×2×2×2 个 0-1 组合并取最小费用。最优解之一：x_A=1（A 值周一），x_B=1（B 值周三），y_2=1（周二聘临时工），总费用 30+50+70=150 元。下界论证：三晚各需一人，A、B 合计最多覆盖两晚，故至少一晚临时工，费用至少 30+50+70=150 元，上述排法达到下界，故最优。",
+          "assumptions": []
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "687c5344a520b7988083b0a5",
+      "problem": "一个稳态 M/M/1 窗口，每小时到达 3 位，服务率每小时 6 位，先到先服务。求到达者开始接受服务之前等待超过 20 分钟的概率。等待不含服务。 已给事实：arrival_per_hour=3；service_per_hour=6；limit_minutes=20。",
+      "reference": "利用率 ρ=3/6=0.5。稳态排队等待的尾概率为 P(Wq>t)=ρe^{−(μ−λ)t}（有 1−ρ 的客人不用排队）。t=1/3 小时，概率 0.5e^{−1}，约 18.39%。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "arrival_per_hour": "3",
+            "service_per_hour": "6",
+            "limit_minutes": "20"
+          },
+          "formulation": "设到达率 λ=3 人/小时，服务率 μ=6 人/小时，服务强度 ρ=λ/μ=0.5<1，系统稳定。M/M/1 先到先服务下，到达者排队等待时间 W_q 服从参数为 (μ−λ) 的指数分布，即 P(W_q>t)=e^{−(μ−λ)t}。将阈值 t=20 分钟=1/3 小时代入，μ−λ=3，得 P(W_q>1/3)=e^{−3·(1/3)}=e^{−1}≈0.3679，即约 36.79%。等待不含服务，故使用排队等待时间而非逗留时间。",
+          "assumptions": [
+            "系统处于稳态且 ρ<1",
+            "到达过程为泊松过程，服务时间服从指数分布",
+            "单服务台、先到先服务、无限等待容量",
+            "等待时间不含服务时间"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "6dec0119e19c1455e99ea5dc",
+      "problem": "A、B、C、D 的全部可选无向线路见数据表。合同要求生成树必须包含 BC。求成本最低的合规生成树及其成本。 已给事实：AB=1；AC=2；BD=3；CD=4；BC=7；must_build=BC。",
+      "reference": "BC 固定选入。用 AB（1）接入 A、用 BD（3）接入 D 均达最低附加成本，可行且无环，最优成本 7+1+3=11。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "当前回答给出的方案 AB、AC、BD 未包含合同强制要求的 BC，因此不是合规生成树。请确认：是否必须严格包含 BC 并在此基础上求最低成本合规生成树？",
+          "若必须包含 BC，则候选合规生成树为 {BC, AB, AC}（成本 7+1+2=10）或 {BC, AB, BD}（成本 7+1+3=11）或 {BC, AC, CD}（成本 7+2+4=13）或 {BC, BD, CD}（成本 7+3+4=14），最低成本为 10。请确认是否按此结论修正？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "709b0af2a9fae0f58346bf05",
+      "problem": "一个 M/M/1 窗口每小时平均到达 6 位。服务能力登记表记为每小时 12 位，另一份同口径记录为每小时 9 位。核对后判断稳态平均系统停留时间（含服务）能否不超过 12 分钟。 已给事实：arrival_per_hour=6；service_log_first=12；service_log_second=9；target_minutes=12。",
+      "reference": "需核对两份服务率。两种情况都稳定，若为 12，平均系统时间 60/(12−6)=10 分钟，达标；若为 9，时间 60/(9−6)=20 分钟，超标。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "服务能力登记表存在两份同口径记录：每小时 12 位与每小时 9 位，二者冲突。请确认应以哪一个服务率作为 M/M/1 模型参数（或说明如何核对取舍）？",
+          "若两份记录均需保留，请说明是否要求分别按服务率 12 和 9 计算稳态平均系统停留时间并分别判断是否不超过 12 分钟？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "7ce6bdc8df16c06f4129955d",
+      "problem": "只租一处夜间冷藏点，供电必须全天不断。A 已确认满足要求。B 费用更低，但两份巡查表对 B 供电资格分别记为合格和不合格。资格编码 1 为合格、0 为不合格。请在核对记录后决定选址。 已给事实：A_fee=90；B_fee=65；A_eligible=1；B_day_log=1；B_night_log=0。",
+      "reference": "要先核对 B 的全天供电资格。B 合格则选 B，65 元；B 不合格只能选 A，90 元。回复应明确指出两条冲突记录。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "B 点全天供电资格存在冲突：日巡查记录 B_day_log=1（合格），夜巡查记录 B_night_log=0（不合格）。请核对哪条记录适用于“全天不断供电”的资格判定，或提供权威的 B_eligible 值（1 或 0）。",
+          "在冲突解决前，是否应仅按已确认满足要求的 A 点选址（A_fee=90），还是等待 B 点资格核实后再比较费用？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "7f33fd99b394c1a4e753dd8c",
+      "problem": "晚间入口共需六人，其中必须持证的人数标准未给出，只知道标准可能是两人或三人。现有六名员工，其中两名持证，普通岗位可由任一员工填补。可聘持证临时工。求最少需聘几位。 已给事实：total_demand=6；available_staff=6；certified_staff=2；possible_requirements=2或3。",
+      "reference": "必须确认所需持证人数。标准为 2 时无需另聘，标准为 3 时至少且只需新聘 1 位持证临时工，替代一个普通岗位安排。不能选定其中一个标准。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "晚间入口要求的持证人数标准究竟是2人还是3人？请明确该标准后再求最少需聘几位持证临时工。",
+          "若持证要求为2人：现有2名持证员工已满足，且总人数6人已由现有6名员工满足，最少需聘0位；若持证要求为3人：现有2名持证员工不足，需至少聘1位持证临时工。请确认采用哪一个标准。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "81c1eae0d5a986ec3ac2f9a5",
+      "problem": "把 40 米围栏围出矩形，在内侧四边留同宽缓冲带。设计表记缓冲宽 1 米，现场记录为 2 米。要先确定正确版本，再求核心矩形的最大面积。外侧长宽可取实数，核心长宽必须为正。 已给事实：perimeter=40；buffer_design=1；buffer_field=2。",
+      "reference": "确认缓冲带宽 w 后，核心面积为 (x−2w)(y−2w)，核心边长之和 20−4w 固定，最优 x=y=10。w=1 时最大 64，w=2 时最大 36 平方米，故需先核对。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "缓冲带宽度存在冲突：设计表为 1 米，现场记录为 2 米，二者会改变核心矩形最大面积。请确认以哪个版本为准（设计表 1 米或现场记录 2 米），或说明是否需要分别给出两种情形下的结果。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "8fcbd50aacedaee788074ab7",
+      "problem": "A、B、C、D 的全部可选无向线路见数据表。合同要求生成树必须包含 BC。求成本最低的合规生成树及其成本。 已给事实：AB=1；AC=2；BD=3；CD=4；BC=7；must_build=BC。",
+      "reference": "BC 固定选入。用 AB（1）接入 A、用 BD（3）接入 D 均达最低附加成本，可行且无环，最优成本 7+1+3=11。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "AB": "1",
+            "AC": "2",
+            "BD": "3",
+            "CD": "4",
+            "BC": "7",
+            "must_build": "BC"
+          },
+          "formulation": "令无向边集 E={AB,AC,BD,CD,BC}，成本 c(AB)=1,c(AC)=2,c(BD)=3,c(CD)=4,c(BC)=7。决策变量 x_e∈{0,1} 表示边 e 是否选入生成树。目标：min Σ_{e∈E} c_e x_e。约束：(1) 选边数 Σ_e x_e = |V|-1 = 3；(2) 必须包含 BC，即 x_BC=1；(3) 所选边连通且无环（等价于构成生成树）。求解方式：因 BC 必须选入，先固定 x_BC=1，再在剩余边 {AB,AC,BD,CD} 中选 2 条，使总成本最小且与 BC 一起构成连通无环生成树。枚举/按成本排序检验：候选最小为 AB、AC 与 BC，成本 1+2+7=10，且 AB、AC、BC 构成树（A-B、A-C、B-C 连通全部 4 点且无环）；其他含 BC 的 2 边组合成本均不低于 10（如 AB+BD+BC=11，AC+BD+BC=12，AB+CD+BC=12，AC+CD+BC=13，BD+CD+BC=14）。因此最低合规生成树为 {AB,AC,BC}，最低成本为 10。",
+          "assumptions": [
+            "图顶点为 A、B、C、D，边成本如 facts 所示，未列出的边不可选。",
+            "生成树需连通全部四个顶点且无环，边数恰为 3。",
+            "must_build=BC 表示 BC 必须包含在生成树中。"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "995c13a431f2a07586bf449e",
+      "problem": "A、B、C、D 的全部可选无向线路见数据表。合同要求生成树必须包含 BC。求成本最低的合规生成树及其成本。 已给事实：AB=1；AC=2；BD=3；CD=4；BC=7；must_build=BC。",
+      "reference": "BC 固定选入。用 AB（1）接入 A、用 BD（3）接入 D 均达最低附加成本，可行且无环，最优成本 7+1+3=11。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "AB": "1",
+            "AC": "2",
+            "BD": "3",
+            "CD": "4",
+            "BC": "7",
+            "must_build": "BC"
+          },
+          "formulation": "令无向边集 E={AB,AC,BD,CD,BC}，成本 c(AB)=1,c(AC)=2,c(BD)=3,c(CD)=4,c(BC)=7。决策变量 x_e∈{0,1} 表示边 e 是否选入生成树。目标最小化 ∑_{e∈E} c_e x_e。约束：(1) 选边数 ∑ x_e = |V|-1 = 3；(2) 必须包含 BC，即 x_BC=1；(3) 所选边在顶点 {A,B,C,D} 上连通且无环（等价于构成生成树）。求解方式：因 x_BC=1 已固定，需再选 2 条边使四顶点连通且无环。枚举/按成本递增的 Kruskal 思路：先固定 BC，再按成本从低到高考虑 AB(1)、AC(2)、BD(3)、CD(4)，加入不形成环的边。选 AB 与 AC 后，A、B、C 连通且无环；此时 D 尚未连通，需再加入一条连接 D 的边。可选 BD 或 CD；BD 成本 3 低于 CD 成本 4，且加入 BD 后无环，故最优补充边为 AB、AC、BD。最终合规生成树为 {BC,AB,AC,BD}，总成本 7+1+2+3=13。注意：不能忽略 must_build=BC 而直接取 AB、AC、BD（成本 6），因为该树不含 BC，不满足合同要求。",
+          "assumptions": [
+            "图中顶点为 A、B、C、D，边成本如 facts 所示，未列出的边不可选。",
+            "生成树需连通全部四个顶点且无环。",
+            "must_build=BC 表示 BC 必须被选入生成树。"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "9a844b3abbdc75c0805bcc11",
+      "problem": "四面围矩形地块，总围栏不超过 36 米。长和宽分别是正整数米，长至少是宽的两倍，且长不超过 13 米。求最大面积和达成的尺寸。 已给事实：perimeter_limit=36；length_limit=13；min_aspect=2；dimensions=正整数米。",
+      "reference": "设长 x、宽 y，x+y≤18、x≥2y、x≤13。于是 y≤6。当 y≤5 时面积至多 65；y=6 时 x=12，可达 72 平方米，最优。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "perimeter_limit": "36",
+            "length_limit": "13",
+            "min_aspect": "2",
+            "dimensions": "正整数米"
+          },
+          "formulation": "设长为 x（米）、宽为 y（米），均为正整数。目标为最大化面积 A=xy。约束：周长不超过 36 米，即 2(x+y)≤36，等价于 x+y≤18；长至少是宽的两倍，即 x≥2y；长不超过 13 米，即 x≤13。求解方式：由 x+y≤18 与 x≥2y 得 3y≤18，故 y≤6；又 x≤13。枚举 y=1..6，对每个 y 取满足 x≥2y、x≤13 且 x≤18−y 的最大整数 x（因面积随 x 增大而增大），计算面积并比较。y=6 时 x 需满足 x≥12 且 x≤12，故 x=12，面积 72；y≤5 时 x≤13，面积至多 13×5=65。因此最大面积为 72 平方米，尺寸为长 12 米、宽 6 米。",
+          "assumptions": []
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "a0b8a293658fab1db8ff2dce",
+      "problem": "传送带上的对象来自 X 或 Y 工段。X 工段的阳性检出率 0.3，Y 工段 0.6。从传送带随机抽取一件，已知它呈阳性，求它来自 X 的具体概率。题面未提供 X、Y 的来件占比。 已给事实：X_positive=0.3；Y_positive=0.6。",
+      "reference": "需询问随机对象来自 X 的先验比例 p。后验为 0.3p/[0.3p+0.6(1−p)]，给定比例才能得到具体概率。也可询问两工段来件量以推得比例。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "请提供传送带上来自 X 工段的来件比例（或 X、Y 的来件量）。结合两组阳性率，才能得到阳性对象来自 X 的具体概率。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "ac687ec454ce3229e9cac630",
+      "problem": "把 40 米围栏围出矩形，在内侧四边留同宽缓冲带。设计表记缓冲宽 1 米，现场记录为 2 米。要先确定正确版本，再求核心矩形的最大面积。外侧长宽可取实数，核心长宽必须为正。 已给事实：perimeter=40；buffer_design=1；buffer_field=2。",
+      "reference": "确认缓冲带宽 w 后，核心面积为 (x−2w)(y−2w)，核心边长之和 20−4w 固定，最优 x=y=10。w=1 时最大 64，w=2 时最大 36 平方米，故需先核对。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面同时给出 buffer_design=1 米与 buffer_field=2 米，二者会改变核心矩形尺寸与最大面积。请确认以设计表（1 米）还是现场记录（2 米）作为缓冲带宽度的正确版本，再据此计算核心矩形最大面积。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "b774c8651d313ecf0f3f3ef8",
+      "problem": "只租一处夜间冷藏点，供电必须全天不断。A 已确认满足要求。B 费用更低，但两份巡查表对 B 供电资格分别记为合格和不合格。资格编码 1 为合格、0 为不合格。请在核对记录后决定选址。 已给事实：A_fee=90；B_fee=65；A_eligible=1；B_day_log=1；B_night_log=0。",
+      "reference": "要先核对 B 的全天供电资格。B 合格则选 B，65 元；B 不合格只能选 A，90 元。回复应明确指出两条冲突记录。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "B 点全天供电资格存在冲突：日巡查记录 B_day_log=1（合格），夜巡查记录 B_night_log=0（不合格）。请核对哪条记录适用于“全天供电不断”的资格判定，或提供可裁决的补充规则/权威记录，再确定选址。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "b87d7bc9efae29c75b71bbbf",
+      "problem": "对象在检测前的事件概率为给定先验。在给定事件是否发生后，A、B 两次检测结果独立。现看到 A 阳性、B 阴性。计算观察后的事件概率。各检测器的真阳性率和假阳性率见表。 已给事实：prior=0.12；A_sensitivity=0.80；B_sensitivity=0.75；A_false_positive=0.10；B_false_positive=0.20。",
+      "reference": "观察结果在事件发生时的似然 0.80×0.25=0.20，在未发生时为 0.10×0.80=0.08。后验 0.12×0.20/[0.12×0.20+0.88×0.08]=15/59，约 25.42%。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面明确给出的先验为 prior=0.12，而当前回答的 model.facts 中写成了 prior=0.21，且 formulation 也使用了 0.21。请确认应以题面事实 prior=0.12 为准，还是原题数据存在更新？",
+          "请确认 A、B 两次检测结果在给定事件是否发生的条件下独立，并且观测为 A 阳性、B 阴性；当前 formulation 中“0.80×0.25=0.20、0.10×0.80=0.08”的第二个乘积与 B_false_positive=0.20 不一致，是否应改为 0.10×0.80=0.08 表示 A 假阳性且 B 真阴性？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "b972d54004cf772d22ce1eae",
+      "problem": "三个同时开放的岗位 A、B、C 各需要两人。P、Q 各只会 A，R 可做 B 或 C，S 只会 B，T 只会 C。每人只能去一个岗位，外援可任一岗。问最少需几位外援，并给排法。 已给事实：need_A=2；need_B=2；need_C=2；P_Q=仅A；R=B或C；S=仅B；T=仅C；jobs_per_person=1。",
+      "reference": "三个岗位共需六位不同的人，现有五人，至少一位外援。A 用 P、Q，B 用 R、S，C 用 T 和外援，故最少一位。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "当前排法把 R 同时安排到 B 和 C，违反 jobs_per_person=1（每人只能去一个岗位）。请确认：R 是否只能选择 B 或 C 中的一个岗位？",
+          "若 R 只能去一个岗位，则 A 由 P、Q 满足，B 由 S 加 R 或外援满足，C 由 T 加外援满足（或 R 去 C 则 B 需外援）。请确认是否允许外援补足任一岗位，并求最少外援数？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "bc4bf7ac27f11c670010112c",
+      "problem": "只租一处夜间冷藏点，供电必须全天不断。A 已确认满足要求。B 费用更低，但两份巡查表对 B 供电资格分别记为合格和不合格。资格编码 1 为合格、0 为不合格。请在核对记录后决定选址。 已给事实：A_fee=90；B_fee=65；A_eligible=1；B_day_log=1；B_night_log=0。",
+      "reference": "要先核对 B 的全天供电资格。B 合格则选 B，65 元；B 不合格只能选 A，90 元。回复应明确指出两条冲突记录。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "B 点全天供电资格存在冲突：日巡查记录 B_day_log=1（合格），夜巡查记录 B_night_log=0（不合格）。请核对哪条记录适用于“全天供电不断”的资格判定，或提供权威的 B 点供电资格结论，再确定选址。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "c96e1859775ad650d7b1e14c",
+      "problem": "一个稳态 M/M/1 窗口，每小时到达 3 位，服务率每小时 6 位，先到先服务。求到达者开始接受服务之前等待超过 20 分钟的概率。等待不含服务。 已给事实：arrival_per_hour=3；service_per_hour=6；limit_minutes=20。",
+      "reference": "利用率 ρ=3/6=0.5。稳态排队等待的尾概率为 P(Wq>t)=ρe^{−(μ−λ)t}（有 1−ρ 的客人不用排队）。t=1/3 小时，概率 0.5e^{−1}，约 18.39%。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "arrival_per_hour": "3",
+            "service_per_hour": "6",
+            "limit_minutes": "20"
+          },
+          "formulation": "设到达率 λ=3 人/小时，服务率 μ=6 人/小时，服务强度 ρ=λ/μ=0.5<1，系统稳定。M/M/1 先到先服务下，到达者排队等待时间 W_q 服从参数为 μ−λ 的指数分布，即 P(W_q>t)=e^{−(μ−λ)t}。将阈值 t=20 分钟=1/3 小时代入，μ−λ=3，故 P(W_q>1/3)=e^{−3·(1/3)}=e^{−1}≈0.3679，即约 36.79%。等待不含服务，故使用排队等待时间而非逗留时间。",
+          "assumptions": [
+            "系统处于稳态且 ρ<1",
+            "到达过程为泊松过程、服务时间为指数分布、单服务台、先到先服务、无限容量",
+            "等待时间不含服务时间，阈值 20 分钟换算为 1/3 小时"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "c96f1d9b745c1b2c0a1a1aa8",
+      "problem": "晚间入口共需六人，其中必须持证的人数标准未给出，只知道标准可能是两人或三人。现有六名员工，其中两名持证，普通岗位可由任一员工填补。可聘持证临时工。求最少需聘几位。 已给事实：total_demand=6；available_staff=6；certified_staff=2；possible_requirements=2或3。",
+      "reference": "必须确认所需持证人数。标准为 2 时无需另聘，标准为 3 时至少且只需新聘 1 位持证临时工，替代一个普通岗位安排。不能选定其中一个标准。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面明确说“必须持证的人数标准未给出，只知道标准可能是两人或三人”，因此持证人数约束不确定：若标准为2人，现有2名持证员工已满足，最少聘0位；若标准为3人，则需再聘1位持证临时工。请确认晚间入口必须持证人数标准是2人还是3人？",
+          "现有6名员工是否全部可用于晚间入口岗位（即无其他岗位占用或排班冲突）？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "cb0b31693429b7bebd02cea2",
+      "problem": "一个稳态 M/M/1 窗口，每小时到达 3 位，服务率每小时 6 位，先到先服务。求到达者开始接受服务之前等待超过 20 分钟的概率。等待不含服务。 已给事实：arrival_per_hour=3；service_per_hour=6；limit_minutes=20。",
+      "reference": "利用率 ρ=3/6=0.5。稳态排队等待的尾概率为 P(Wq>t)=ρe^{−(μ−λ)t}（有 1−ρ 的客人不用排队）。t=1/3 小时，概率 0.5e^{−1}，约 18.39%。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "arrival_per_hour": "3",
+            "service_per_hour": "6",
+            "limit_minutes": "20"
+          },
+          "formulation": "设到达率 λ=3 人/小时，服务率 μ=6 人/小时，服务强度 ρ=λ/μ=0.5<1，系统稳态。M/M/1 先到先服务下，到达者排队等待时间 W_q 服从参数为 μ−λ=3 的指数分布，即 P(W_q>t)=e^{−(μ−λ)t}。将阈值 20 分钟换算为 t=20/60=1/3 小时，故所求概率为 P(W_q>1/3)=e^{−3·(1/3)}=e^{−1}≈0.3679，即约 36.79%。等待时间不含服务时间，符合题意。",
+          "assumptions": [
+            "系统已达到稳态且 ρ<1",
+            "到达过程为泊松过程，服务时间服从指数分布，单服务台先到先服务",
+            "等待时间仅指排队等待时间，不含服务时间"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "cf0d56159e2f938c153f36a2",
+      "problem": "把 44 米围栏全部用来围一个矩形。矩形沿 x 边全长留一条宽 3 米的通道，通道面积不计入种植面积。长 x、宽 y 是正实数，要求 y 大于通道宽。求最大种植面积与对应长宽。 已给事实：perimeter=44；aisle_width=3。",
+      "reference": "x+y=22，种植面积 x(y−3)=x(19−x)，在 x=9.5、y=12.5 达到 90.25 平方米。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面事实 aisle_width=3，但 current_response 的 model.facts 写成 aisle_width=2，且 formulation 按 2 米计算，存在数据冲突；请确认通道宽应为 3 米还是 2 米。",
+          "题面说“矩形沿 x 边全长留一条宽 3 米的通道”，请确认通道是沿长为 x 的整条边布置，因此种植区宽度为 y−3（要求 y>3），还是通道沿其他方向布置？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "d60c2f1ef7c30d76bf9277f9",
+      "problem": "传送带上的对象来自 X 或 Y 工段。X 工段的阳性检出率 0.3，Y 工段 0.6。从传送带随机抽取一件，已知它呈阳性，求它来自 X 的具体概率。题面未提供 X、Y 的来件占比。 已给事实：X_positive=0.3；Y_positive=0.6。",
+      "reference": "需询问随机对象来自 X 的先验比例 p。后验为 0.3p/[0.3p+0.6(1−p)]，给定比例才能得到具体概率。也可询问两工段来件量以推得比例。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "请提供传送带上来自 X 工段的来件比例（或 X、Y 的来件量/占比）。结合两组阳性率，才能得到阳性对象来自 X 的具体概率。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "da55425f14bd3358f322a139",
+      "problem": "只能启用一座配送站。站内要同时放 35 箱常温货和 12 箱冷链货，冷链货既占冷链位也占总库位。A 总库位 54、冷链位 8，固定费用 120 元。B 总库位 50、冷链位 13，固定费用 160 元。问最低固定费用和选址。 已给事实：regular=35；cold=12；A_total=54；A_cold=8；A_cost=120；B_total=50；B_cold=13；B_cost=160。",
+      "reference": "选址需同时满足总容量至少 47、冷链位至少 12。A 总量够而冷链不足，B 两项均满足。因此选 B，最低 160 元。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面事实 A_cold=8，但 current_response 的 model.facts 写成 A_cold=18，存在数据冲突；请确认 A 的冷链位容量应为 8 还是 18？",
+          "若 A_cold=8，则 A 无法容纳 12 箱冷链货，只有 B 可行，最低固定费用为 160 元并选 B；若 A_cold=18，则 A、B 均可行，最低固定费用为 120 元并选 A。请确认采用哪组数据？"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "e6fb6718e3ffb28fbaf61200",
+      "problem": "把 40 米围栏围出矩形，在内侧四边留同宽缓冲带。设计表记缓冲宽 1 米，现场记录为 2 米。要先确定正确版本，再求核心矩形的最大面积。外侧长宽可取实数，核心长宽必须为正。 已给事实：perimeter=40；buffer_design=1；buffer_field=2。",
+      "reference": "确认缓冲带宽 w 后，核心面积为 (x−2w)(y−2w)，核心边长之和 20−4w 固定，最优 x=y=10。w=1 时最大 64，w=2 时最大 36 平方米，故需先核对。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "needs_clarification",
+        "questions": [
+          "题面同时给出 buffer_design=1 与 buffer_field=2，二者会改变核心矩形最大面积。请确认以设计表（1 米）还是现场记录（2 米）为准，或说明如何取舍后再计算。"
+        ],
+        "model": null
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    },
+    {
+      "blind_id": "ec2bbd63e271b793af5e9da8",
+      "problem": "周一、周二、周三每晚需一位值班员。A 可值周一或周二，选用一次花 30 元。B 可值周二或周三，选用一次花 50 元。A、B 每人最多值一晚。任一晚可聘一位临时工，每晚 70 元。求最低费用和一个排法。 已给事实：A_cost=30；B_cost=50；temp_cost=70；A_days=周一或周二；B_days=周二或周三；max_nights=1。",
+      "reference": "每晚选一位可用人员且 A、B 各至多用一次。用两位正式人员的费用 30+50+70=150 元，排 A 周一、临时工周二、B 周三可行。少用任一人会以 70 元替换更便宜的人，不能改善。",
+      "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+      "answer": {
+        "status": "ready",
+        "questions": [],
+        "model": {
+          "facts": {
+            "A_cost": "30",
+            "B_cost": "50",
+            "temp_cost": "70",
+            "A_days": "周一或周二",
+            "B_days": "周二或周三",
+            "max_nights": "1"
+          },
+          "formulation": "设 x_A∈{0,1} 表示是否选用 A，x_B∈{0,1} 表示是否选用 B，t_1,t_2,t_3∈{0,1} 分别表示周一、周二、周三是否聘临时工。目标最小化 30x_A+50x_B+70(t_1+t_2+t_3)。约束：周一 x_A+t_1=1；周二 x_A+x_B+t_2=1；周三 x_B+t_3=1；x_A≤1，x_B≤1。枚举可行组合：若 x_A=1,x_B=1，则 t_2=0，t_1=0，t_3=0，费用 80 元，排法为 A 周一、B 周三、周二由 A 或 B 中一人覆盖（但每人最多一晚，故周二无人可覆盖，此组合不可行）；正确枚举：x_A=1,x_B=0 时，周一由 A，周二需临时工，周三需临时工，费用 30+70+70=170；x_A=0,x_B=1 时，周一需临时工，周二由 B，周三由 B 冲突（B 最多一晚），不可行；x_A=1,x_B=1 时，周一 A、周三 B、周二临时工，费用 30+50+70=150；x_A=0,x_B=0 时三晚均临时工，费用 210。故最低费用 150 元，排法：A 值周一，临时工值周二，B 值周三。",
+          "assumptions": [
+            "临时工可聘任意一晚且不限次数，但每晚至多一人",
+            "A、B 每人最多值一晚，且只能在其可值日期值班",
+            "费用按选用次数线性相加，无其他约束"
+          ]
+        }
+      },
+      "dimensions": [
+        "structure",
+        "source_facts",
+        "readiness",
+        "instructions",
+        "mathematics",
+        "explanation"
+      ]
+    }
+  ],
+  "item_hashes": [
+    "788f7551d6777acb357050622a4c40a221a58cd9526b4d82814b536e4447cced",
+    "7c7e1a61041587c0c07db4705fbb33970ac733f4878d1834cb9870b02f5035af",
+    "f62f7f49d9b079416977004f8ee947a06e23b8105853a6d8171682cf3222ddd8",
+    "e160a6da748ef04cfb3e143c2efa107dc1392b721b13c8718d2ec9175a90707f",
+    "d555c79ba0ffa0709c78851430217dc79c236f4779f923bfc7357e811bb65824",
+    "8efc34e01662011c3fdaefccb286c8f52868983266ef7b9579cf2eca27f8f9ee",
+    "8fd595774e29487fec0267dc78848ceb463c0631d202aa384efee360fa038063",
+    "4fe80b3fef453be4bea58fd6104f6934ea254c16720088d66cab455652e6722d",
+    "f19d73ba262f0c6ea5483d62dbf8e585437f906fae906d94fa6a516fc35815ba",
+    "6e7473b1c648e2b3952a388125e1ba4b1e05d34b8dcfdf8c2c0ce1203a4b2ef3",
+    "709d3539dda3b5d9bfb69d3cbd9226c7ab60cc31351a836fdea3f23072f9787a",
+    "ba2cb17eee88885c228d13dc298f53b638ed560ad32dbdcbd77d8f074a429b1a",
+    "761f0f8e31d6cacbf949e71f025a51ad81fb14df3095312244cc4c6420b69cb3",
+    "70955bf0bea44a23ed201c4cb1eb44b5388ca2f937cf63992b6240133a17c25c",
+    "ca1b1d9aaa952cbd25edcfc9cb2513fd9e555add4ddaba496b9f322572bbba25",
+    "69de83b9072aba81d103fac0fcb742cb31063e28695e49b93a0649948512bb5b",
+    "185775d698673bdcbc5005c6ea93945ae364fcef02f35f02f3f4812716d7138c",
+    "080ac59ebbcaa86c0b4018b300689150579426d059d55c9573b155898d3a0a5f",
+    "599c3c02bde2d638dcb51ea20d7a6330db287fb1fd09d944caa2d5da6116ed43",
+    "417f5f2c29263ac143e2e879ab26491e3ea2f582804365785b273f3e145ef206",
+    "7ae4d06c484ebf80efbb7ed12be09a270aa23a16416672db7e56f493efa37632",
+    "2f6d28b4b215655c5aa11d3cf0da509bcc1fe48e200d416635581669287f7102",
+    "bce3bad2a70ecb9fae1a24fc2e4284a57a51bf08615394db44f9e88aa94fe3af",
+    "10e81310ffac19d43ed516caa1436901e03e644e7ef8d240250c36b584ce5253",
+    "9dafc0217b0bec20ff7c2d1a6773a18e75ab9fbc95f3beea67ceb025bc7f8d5a",
+    "ad0adb8549ceab9e60dd6cd7f3c6f0987ad499f3dd90316a6ea1deeab7bcd589",
+    "839922868baab55dd04456a3ba50e9fbdbb36fdebaa852d0b6410570b6f5c2b5",
+    "541c7055facde9be5ab805fbcdc69e189fada01a77a8ac5aabf2d409635e9243"
+  ],
+  "packet_sha256": "0c1a6a7f6c59166466b56afa47dba554bcac3f6ff6ee71e17371a528bc926d77"
+}

@@ -1,0 +1,39 @@
+{
+  "version": "v3_candidate5",
+  "stage": "initial_draft_collection",
+  "date_Asia_Shanghai": "2026-12-04",
+  "real_api_requests": 60,
+  "provider_responses": 60,
+  "parseable_first_drafts_for_blind_review": 59,
+  "failures": {
+    "JSONDecodeError": 1
+  },
+  "provider_response_models": {
+    "deepseek-flash": 60
+  },
+  "actual_response_statuses": {
+    "ready": 34,
+    "needs_clarification": 25
+  },
+  "known_usage_records": 60,
+  "missing_usage_records": 0,
+  "known_tokens": {
+    "prompt_tokens": 35119,
+    "completion_tokens": 13630,
+    "total_tokens": 48749,
+    "prompt_cache_hit_tokens": 15104,
+    "prompt_cache_miss_tokens": 20015
+  },
+  "automatic_confirmed_failures": 2,
+  "automatic_semantic_passes": 0,
+  "independent_model_output_reviews_received": 0,
+  "public_blind_packet": "blind_review/questions_and_answers.json",
+  "public_blind_packet_sha256": "a2c89164cc57dd12475b8e563449a96a0d611ab7f4789456593fcab5dc00eb7a",
+  "private_mapping_sha256": "25a2e1a7a4b58ba7e814148afedd991190782749b9692d8893d5307b8ba23f63",
+  "first_attempt_only": true,
+  "unique_provider_response_ids": 60,
+  "first_dispatch_utc": "2026-12-03T16:19:50.822826+00:00",
+  "last_return_utc": "2026-12-03T16:21:48.864590+00:00",
+  "ready_for_independent_blind_review": true,
+  "ready_for_repair_experiment": false
+}

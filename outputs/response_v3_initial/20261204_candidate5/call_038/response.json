@@ -1,0 +1,28 @@
+{
+  "id": "28f82494-8c6c-4506-bde3-04708b9ecadd",
+  "object": "chat.completion",
+  "created": 1796314866,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"请提供平均服务率 service_rate（单位：人/小时），用于计算 M/M/1 队列的平均等待服务人数（排队等待人数，不含正在服务者）。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 54,
+    "total_tokens": 624,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 314
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

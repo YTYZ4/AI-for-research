@@ -1,0 +1,21 @@
+{
+  "id": "H_GEOMETRY_10",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": null,
+  "submission": null,
+  "error": "JSONDecodeError",
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 166,
+    "total_tokens": 766,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 344
+  },
+  "direct_corrections": 0
+}

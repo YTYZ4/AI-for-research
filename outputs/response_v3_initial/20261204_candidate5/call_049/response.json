@@ -1,0 +1,28 @@
+{
+  "id": "2f8e488b-4138-4f57-badf-efcefe6cb46c",
+  "object": "chat.completion",
+  "created": 1796314887,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"morning_slots=4 与 morning_slots_alternate=6 是同一早班工位数的冲突记录，请确认哪一份准确（或提供权威值），在核对前不自行选值。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 63,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 365
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

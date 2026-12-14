@@ -1,0 +1,35 @@
+{
+  "id": "H_GEOMETRY_09",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面给出两份冲突的最小宽边长度记录：min_width=5 与 min_width_alternate=7，且明确要求先核对哪份准确、不自行选值。请确认应采用的 min_width 值（5 或 7），或提供核对依据。",
+      "请确认“宽边”与“长边”的对应关系：宽边是否指受最小长度约束的那一边？允许宽大于长是否意味着不预设宽≤长？"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面给出两份冲突的最小宽边长度记录：min_width=5 与 min_width_alternate=7，且明确要求先核对哪份准确、不自行选值。请确认应采用的 min_width 值（5 或 7），或提供核对依据。",
+      "请确认“宽边”与“长边”的对应关系：宽边是否指受最小长度约束的那一边？允许宽大于长是否意味着不预设宽≤长？"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 116,
+    "total_tokens": 711,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 339
+  },
+  "direct_corrections": 0
+}

@@ -1,0 +1,33 @@
+{
+  "id": "H_TREE_07",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供 AD_available 的取值（1 表示AD线路获准施工，0 表示未获准），以便判断是否存在生成树并在可行时给出成本。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供 AD_available 的取值（1 表示AD线路获准施工，0 表示未获准），以便判断是否存在生成树并在可行时给出成本。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 53,
+    "total_tokens": 640,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 331
+  },
+  "direct_corrections": 0
+}

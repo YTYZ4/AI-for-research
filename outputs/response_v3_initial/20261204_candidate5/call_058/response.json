@@ -1,0 +1,28 @@
+{
+  "id": "88cde7b9-d6a1-465f-a8f2-2859c65af936",
+  "object": "chat.completion",
+  "created": 1796314906,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"请提供新增建设预算budget的数值（单位与BC=3、CD=4、AD=6一致），以便判断能否在预算内接通全部地点并避免成环。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 56,
+    "total_tokens": 634,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 322
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

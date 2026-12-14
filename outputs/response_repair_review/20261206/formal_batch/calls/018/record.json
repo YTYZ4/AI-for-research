@@ -1,0 +1,28 @@
+{
+  "id": "S1",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:08.404+00:00",
+  "returned_at_utc": "2026-12-06T08:10:09.440+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "09179604-acf3-4728-8b82-2b04f6ea6c83",
+  "usage": {
+    "prompt_tokens": 811,
+    "completion_tokens": 138,
+    "total_tokens": 949,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 555
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "当前排法把 R 同时安排到 B 和 C，违反 jobs_per_person=1（每人只能去一个岗位）。请确认：R 是否只能选择 B 或 C 中的一个岗位？",
+      "若 R 只能去一个岗位，则 A 由 P、Q 满足，B 由 S 加 R 或外援满足，C 由 T 加外援满足（或 R 去 C 则 B 需外援）。请确认是否允许外援补足任一岗位，并求最少外援数？"
+    ],
+    "model": null
+  }
+}

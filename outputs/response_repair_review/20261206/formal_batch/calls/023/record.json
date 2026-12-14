@@ -1,0 +1,39 @@
+{
+  "id": "F2",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:13.847+00:00",
+  "returned_at_utc": "2026-12-06T08:10:15.441+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "d5a1a07f-ca8e-4d71-8883-47d87f77ba68",
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 317,
+    "total_tokens": 1142,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 185
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A_XYZ": "1,8,7",
+        "B_XYZ": "7,2,5",
+        "C_XYZ": "6,4,1",
+        "open_count": "2",
+        "distance_unit": "km"
+      },
+      "formulation": "设二元变量 y_A,y_B,y_C∈{0,1} 表示是否开设服务站，约束 y_A+y_B+y_C=2。客户 i∈{X,Y,Z} 到已选站点的路程为 d_i=min_{j:y_j=1} c_{ij}，其中 c_{ij} 由距离矩阵给出（按 X、Y、Z 顺序：A=(1,8,7)，B=(7,2,5)，C=(6,4,1)）。目标最小化总路程 D=Σ_i d_i。因仅 3 个候选站且恰选 2 个，枚举三种组合：AB 得 d=(1,2,5)，D=8；AC 得 d=(1,4,1)，D=6；BC 得 d=(6,2,1)，D=9。最小为 AC，总路程 6 km。",
+      "assumptions": [
+        "每个客户独立选择距离更近的已选服务站，距离相同可任选且不影响总路程",
+        "无容量限制，客户分配互不影响",
+        "距离矩阵数值单位均为 km，直接相加"
+      ]
+    }
+  }
+}

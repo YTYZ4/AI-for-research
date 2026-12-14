@@ -1,0 +1,1322 @@
+{
+  "H_BAYES_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一次检测结果为阳性。先验为事件发生的概率，灵敏度为事件发生时的阳性率，假阳性率为事件未发生时的阳性率。根据三项数据求阳性后事件发生的概率，并说明分母的含义。 已给事实：prior=0.01；sensitivity=0.9；false_positive=0.05；test_result=阳性。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "有一批待检对象，每个对象的事件发生率相同，均接受一次检测，使用相同的灵敏度和假阳性率。给出整批预期的阳性对象数，以及事件已发生却被检成阴性的预期对象数。 已给事实：batch_size=1000；prior=0.1；sensitivity=0.8；false_positive=0.05。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一次检测结果为阴性。已知事件发生的先验概率、灵敏度及假阳性率。求阴性后事件仍然发生的概率，并说明如何从给定阳性率得到阴性率。 已给事实：prior=0.03；sensitivity=0.9；false_positive=0.05；test_result=阴性。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "同一对象分别用检测A和检测B各检测一次。给定事件是否发生后，两次结果独立。观测A阳性、B阴性。利用各自的灵敏度和假阳性率，计算这组观测后的事件概率。 已给事实：prior=0.1；sensitivity_A=0.8；false_positive_A=0.1；sensitivity_B=0.9；false_positive_B=0.05。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "从A、B两组混合对象中随机取一件。题面给出抽到A组的比例，B组为剩余比例，两个组的事件率不同。检测的灵敏度和假阳性率两组相同。观测到阳性后，分别求事件发生的概率和该对象来自B组的概率。 已给事实：weight_A=0.6；prior_A=0.1；prior_B=0.25；sensitivity=0.8；false_positive=0.05。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一次检测为阳性。可选择发出复检通知或不发。误发通知的损失等于给定误报代价，遗漏真实事件的损失等于给定漏报代价，其余情形损失为零。用阳性后验比较两种决策的条件期望损失。 已给事实：prior=0.06；sensitivity=0.9；false_positive=0.05；test_result=阳性；false_alert_cost=3；missed_event_cost=7。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "两台检测器各做一次检测。给定事件是否发生后，两次结果独立。记录只显示至少有一台判阳性，未记录是哪一台。求这一观测后的事件概率。必要输入prior未提供，请先询问。 已给事实：sensitivity_A=0.8；false_positive_A=0.05；sensitivity_B=0.9；false_positive_B=0.1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一次检测为阴性。给出先验和灵敏度，但还需检测特异度，即事件未发生时结果为阴性的概率。数据齐全后求阴性对象未发生事件的概率。必要输入specificity未提供，请先询问。 已给事实：prior=0.08；sensitivity=0.9；test_result=阴性。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "同一对象两次检测均为阴性，在给定事件状态后两次结果独立，使用同样的灵敏度和假阳性率。两份来源给出不同先验。核对后，判断双阴性后的事件概率是否低于允许放行的阈值。prior_alternate是prior的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：prior=0.09；prior_alternate=0.12；sensitivity=0.9；false_positive=0.05；release_threshold=0.0013。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_BAYES_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一批对象接受一次检测。已知先验和批量，两份测试报告的假阳性率不同。只考核预期的假阳性对象数是否超过给定上限。建立模型并给出应先核对哪项。false_positive_alternate是false_positive的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：batch_size=1000；prior=0.1；false_positive=0.05；false_positive_alternate=0.08；false_positive_limit=60。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一个客户必须由一个仓库服务，且只能启用A、B中的一处。费用为开库固定费加给这个客户的一次服务费。建立总成本最小模型，给出仓库及总成本。 已给事实：site_A_fixed=5；site_B_fixed=9；A_delivery=4；B_delivery=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一批货必须由单一仓库发出，只能启用A、B中的一个。每处有处理能力上限，费用包括固定费和按件费用。选出满足需求的最低成本仓库。 已给事实：demand=6；site_A_fixed=5；site_B_fixed=7；A_per_unit=1；B_per_unit=2；A_capacity=4；B_capacity=8。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "两个仓库可各自决定是否启用，客户的一批货可以按整件拆给两处。启用后才可按容量处理货物。建立含固定费和按件服务费的最小总成本模型，并给出各处件数。 已给事实：demand=7；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3；A_capacity=4；B_capacity=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "两个地区各有一个不可拆分的订单。A、B仓库都可服务任一地区，开库后才可接单。每个订单分配给一处，可开启一处或两处。求开库与区域分配合计最低的方案。 已给事实：site_A_fixed=5；site_B_fixed=6；A_east=1；A_west=9；B_east=8；B_west=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "有三处候选仓库，只启用一处，两地区都由所选仓库服务。固定费不得超过预算，距离以公里计。在预算内选择到两地区中最远距离最短的仓库，给出这个最远距离。 已给事实：budget=6；A_fixed=5；B_fixed=6；C_fixed=8；A_east=1；A_west=8；B_east=5；B_west=5；C_east=1；C_west=3。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "为了保留一处备用仓库，必须启用两处。任一所选仓库要能单独承接全部需求。A、B共用同一进场通道，不能同时作为这对仓库。求满足要求的最低固定费组合。 已给事实：demand=6；A_capacity=8；B_capacity=7；C_capacity=6；A_fixed=4；B_fixed=5；C_fixed=7；pair_size=2；AB_incompatible=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "只租A或B中的一处。租期按整周计，固定费只付一次，服务费按周付。两处均能满足需求。根据确认的实际租期选总费用较低的仓库。必要输入weeks未提供，请先询问。 已给事实：A_fixed=12；B_fixed=3；A_weekly_cost=2；B_weekly_cost=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "预算只允许启用一处。地理覆盖已核实，A只覆盖东区、B只覆盖西区。两处都在预算内，目标是覆盖最多需求。需要根据两区的实际需求量选址。必要输入west_demand未提供，请先询问。 已给事实：east_demand=40；A_covers_east=1；B_covers_west=1；site_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "开库后只服务一个固定客户，必须启用A、B中的一处。仓库到客户的距离不能超过合同上限，且在符合上限的仓库中以固定费最低为目标。两份合同附件给出的距离上限不同。distance_limit_alternate是distance_limit的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：A_distance=5；B_distance=3；A_fixed=4；B_fixed=9；distance_limit=4；distance_limit_alternate=6。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_FACILITY_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "可启用一处或两处并按整件拆分货物，必须处理完全部需求。B的处理能力有两份冲突记录。核对后判断是否有可行方案，并在可行时最小化固定费加按件费。B_capacity_alternate是B_capacity的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：demand=9；A_capacity=5；B_capacity=3；B_capacity_alternate=6；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "设计一个长宽为正的矩形，面积必须恰好达到给定值。四边都要围栏。建立围栏总长度最小的模型，并给出长宽和最少长度。 已给事实：area=36；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "矩形四边都要围栏，必须用完给定周长，并按场地要求使长等于宽的给定倍数。写出满足要求的模型并计算长宽和面积。 已给事实：perimeter=22；length_to_width=2；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "矩形四边使用给定周长的围栏。受现场限制，标为宽的一边不能超过给定上限。建立面积最大化模型，并给出最优长宽。 已给事实：perimeter=24；max_width=4；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "用一面足够长的直墙封闭矩形的一条边，用完给定长度的围栏封其余三边。给出使面积最大的垂墙边、沿墙边和面积。 已给事实：fence_length=26；wall_sides=1；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "矩形的两条长边按每米长边单价围栏，两条宽边按每米宽边单价围栏。预算是硬上限，如何选择正的长宽使面积最大？ 已给事实：budget=48；length_price=1；width_price=2；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "围栏要围出外圈矩形，并加一道平行于一边的内隔栏，将矩形均分为两个小区。用完给定围栏，求外圈的最优尺寸和最大面积。 已给事实：fence_length=30；divider_count=1；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "四边都需围栏，长和宽必须是正整数米，且要用完全部可用围栏。先询问可用的整米周长，再判断能否构成矩形，并求最大面积。必要输入perimeter未提供，请先询问。 已给事实：integer_sides=1；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "矩形靠直墙，只需用给定围栏封另外三边。沿墙的一边不得超过实际可用墙长，需先询问该量。在使用全部围栏的条件下求最大面积和对应尺寸。必要输入wall_length未提供，请先询问。 已给事实：fence_length=26；wall_sides=1；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "四边用完给定周长的围栏。一侧要容纳设施，因此指定的宽边有最小长度要求。允许宽大于长。两份场地规范记录的最小长度不同。核对后求最大面积及尺寸。min_width_alternate是min_width的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：perimeter=24；min_width=5；min_width_alternate=7；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_GEOMETRY_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "用固定总长度的围栏围一个矩形，内部再加若干道互相平行的隔栏以均分小区。两份方案记录的隔栏道数不同。核对后求外圈面积最大的尺寸和最大面积。divider_count_alternate是divider_count的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：fence_length=38；divider_count=1；divider_count_alternate=2；length_unit=m。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，单服务台、先到先服务、无限容量。验证系统存在稳态，求包含正在服务对象的平均系统人数和平均逗留时间。 已给事实：arrival_rate=1；service_rate=3；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务、单服务台。系统最多可容纳给定人数，含正在服务的一人，满时到达直接离开。求稳态到达被拒概率和实际接纳率。 已给事实：arrival_rate=4；service_rate=4；capacity=3；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，单服务台、无限容量。求稳态随机时刻系统内人数至少达到给定阈值的概率，人数含正在服务的人。 已给事实：arrival_rate=3；service_rate=5；occupancy_threshold=3；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，单服务台、先到先服务、无限容量。只计算尚未开始服务的平均排队人数和一名到达者开始服务前的平均等待时间。 已给事实：arrival_rate=4；service_rate=6；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "A、B两类对象分别独立按泊松过程到达，共用一个先到先服务、无限容量的服务台。两类的服务时间都服从相同的指数分布。求共同平均逗留时间，以及稳态系统中两类各自的平均人数。 已给事实：arrival_A=2；arrival_B=1；service_rate=6；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，一个无限容量服务台。服务率可选任意正整数档，每小时计。在系统稳定的前提下，确定满足给定平均逗留时间上限的最低服务率档位。 已给事实：arrival_rate=6；max_sojourn_hours=1/4；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务、单服务台。到达和服务率相等，系统设有限容量，满时拒绝。问现有容量能否满足给定的拒绝概率上限。容量指包含服务中的总人数。必要输入capacity未提供，请先询问。 已给事实：arrival_rate=4；service_rate=4；max_blocking=1/5；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，一个先到先服务的无限容量服务台。已知每小时到达人数，需要核实服务率后判断平均等待服务的人数是否不超过上限。必要输入service_rate未提供，请先询问。 已给事实：arrival_rate=8；max_queue_size=2；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务，一个无限容量服务台。可买两种服务率档，低档价格更低。两份记录给出的到达率不同。核对后选满足稳态和平均逗留时间上限的最便宜档。arrival_rate_alternate是arrival_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=5；arrival_rate_alternate=7；lower_service_rate=8；higher_service_rate=10；max_sojourn_hours=1/3；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_QUEUE_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "泊松到达、指数服务、单服务台。系统最多容纳给定人数，含服务中的人，满时拒绝。服务率有两份记录。核对后判断实际接纳率是否至少达到规定值。service_rate_alternate是service_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=10；service_rate=12；service_rate_alternate=8；capacity=2；min_admitted_rate=7；rate_unit=1/hour。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "同质员工充足，早、晚班不重叠，但每人最多上一班。两班各需达到给定人数。建立最少用工模型，并给出班次人数和用工总数。 已给事实：morning_demand=2；evening_demand=3；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "早晚两班分别要满足总人数和主管人数。正式主管、普通员工及可临聘的主管均可上任一班，每人最多一班。主管计入班次总人数。建立模型并找出最少临聘主管人数。 已给事实：morning_demand=4；evening_demand=4；morning_leads=1；evening_leads=1；regular_leads=1；regular_staff=6；temp_lead_limit=2；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "员工分为只能上早班、只能上晚班和两班都能上的三类，每人最多上一班。禁止临聘或加班。建立排班可行性模型，并指出能否同时覆盖两班需求。 已给事实：morning_only=1；evening_only=4；flexible=2；morning_demand=5；evening_demand=2；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "员工充足，可只上早班、只上晚班，或同一人上两个不重叠班次。双班员工最多用给定人数，每个双班员工在两班各算1人。建立覆盖两班的最低总用工成本模型，并给出安排。 已给事实：morning_demand=3；evening_demand=4；morning_cost=3；evening_cost=4；dual_cost=6；dual_limit=2。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "固定员工全部分到早、晚班，每人一班，不得临聘。若人数不够，班次缺口按需求减去安排人数后的非负部分计算。建立模型，使两班中最大的缺口最小，并给出达到最优的分配。 已给事实：staff_available=5；morning_demand=4；evening_demand=4；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "一天分为早、中、晚三段，每段1小时。可购买早中连班、中晚连班或仅中段班次，三类员工都充足。每个班次覆盖其包含的所有时段。建立最小总付费人时模型，并给出用各类班次的人数。 已给事实：early_demand=2；middle_demand=7；late_demand=3；long_hours=2；middle_hours=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "给定正式员工人人可上早班或晚班，部分人可在不重叠的两班都工作。禁止临聘。需要确认规章允许的双班人数上限后，判断两班能不能排满。必要输入dual_limit未提供，请先询问。 已给事实：staff_available=6；morning_demand=4；evening_demand=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "已有早班和晚班固定员工各两人，不能换班。可按单班价临聘早班或晚班员工，也可一次聘一人上两个不重叠班次。三类临聘人手均充足且费用为正。判断补齐缺口的最省钱方案。必要输入dual_hire_cost未提供，请先询问。 已给事实：morning_regular=2；evening_regular=2；morning_demand=3；evening_demand=3；morning_hire_cost=4；evening_hire_cost=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "所有员工均可上任一班且每人最多上一班。早班受工位数量限制，晚班工位充足。不允许临聘。两张表记录了不同的早班工位数。判断按规定能否排满两班。morning_slots_alternate是morning_slots的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：staff_available=8；morning_demand=5；evening_demand=3；morning_slots=4；morning_slots_alternate=6；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_STAFF_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "早晚两班都需要值班主管，普通员工充足且主管可计入班次人数。每位主管最多上一班。两份值班规则记录的晚班最低主管数不同。正式主管可分配到任一班，可额外临聘至多一名主管。确定满足两班覆盖要求时的最少临聘主管数。evening_leads_alternate是evening_leads的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=3；evening_demand=4；morning_leads=1；evening_leads=1；evening_leads_alternate=2；regular_leads=2；temp_lead_limit=1；shift_limit=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_01": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "A、B、C三个地点的可建线路见成本表。线路无向，选择线路连通全部地点且不成环。建立总成本最小模型，并给出所选线路及成本。 已给事实：AB=1；BC=2；AC=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_02": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "有A、B、C、D四个地点。只有成本表列出的无向线路可建。连通全部地点且不成环，求最低建设成本和线路组合。 已给事实：AB=2；BC=3；CD=2；AD=8；AC=6。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_03": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "连接A、B、C三个地点，建成无向生成树。按合同必须建AC，即使其成本较高。求满足合同的最低成本线路组合。 已给事实：AB=2；BC=3；AC=6；AC_required=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_04": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "连接A、B、C、D四个地点。成本表仍列BC的报价，但禁建规定要求排除BC。在其余给定的无向线路中选生成树，求最低成本。 已给事实：AB=1；BC=2；CD=3；AD=4；AC=5；BC_blocked=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_05": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "有A、B、C、D四个地点和成本表所给的无向线路。总预算为硬上限。判断能否在预算内形成生成树，并给出证明。 已给事实：AB=2；BC=3；CD=4；AD=8；budget=8。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_06": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "A、B、C三个地点只能使用成本表所给的无向线路。要求连通且无环。求最小总成本，判断最优方案是否唯一，并列出所有最优组合。 已给事实：AB=6；BC=7；AC=7。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_07": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "有A、B、C、D四个地点，AB和BC可建。D唯一可能接入的线路是AD，其报价已知，但能否获准施工尚未确认。确认后判断是否存在生成树，并在可行时给出成本。批准字段取1或0。必要输入AD_available未提供，请先询问。 已给事实：AB=2；BC=3；AD=4。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_08": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "A、B、C、D四个地点中AB已建成，须继续使用且不计入新增费用。给定其余可建线路。判断能否在新增建设预算内接通全部地点并避免成环。必要输入budget未提供，请先询问。 已给事实：AB_existing=1；BC=3；CD=4；AD=6。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_09": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "连接A、B、C三个地点，只有成本表所列的线路可以考虑。每条入选线路的报价必须低于或等于单条上限。两份规则表给出不同上限。核对后判断是否能建生成树，并给出可行时的最低成本。edge_limit_alternate是edge_limit的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=2；BC=6；AC=4；edge_limit=3；edge_limit_alternate=5。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  },
+  "H_TREE_10": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+      },
+      {
+        "role": "user",
+        "content": "连接A、B、C、D四个地点，形成最低成本无向生成树。两份合同表对BC是否必建有冲突，1表示BC必建，0表示BC可自由选择。BC_required_alternate是BC_required的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=1；BC=7；CD=2；AD=3；BC_required=0；BC_required_alternate=1。不得擅自修改给定事实。"
+      }
+    ],
+    "max_tokens": 4000,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    },
+    "stream": false
+  }
+}

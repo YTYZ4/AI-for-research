@@ -1,0 +1,28 @@
+{
+  "id": "b79af198-9536-4b29-8134-4a464a4ecb71",
+  "object": "chat.completion",
+  "created": 1796314885,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"请提供规章允许的双班人数上限 dual_limit（即最多有多少名正式员工可在不重叠的早班和晚班都工作）。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 579,
+    "completion_tokens": 47,
+    "total_tokens": 626,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 323
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

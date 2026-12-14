@@ -1,0 +1,27 @@
+{
+  "id": "F3",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:10:53.347+00:00",
+  "returned_at_utc": "2026-12-06T08:10:54.196+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "161b7fc1-e593-4deb-93d0-95e83810fe8a",
+  "usage": {
+    "prompt_tokens": 875,
+    "completion_tokens": 82,
+    "total_tokens": 957,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 235
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "B 点全天供电资格存在冲突：日巡查记录 B_day_log=1（合格），夜巡查记录 B_night_log=0（不合格）。请核对哪条记录适用于“全天供电不断”的资格判定，或提供权威的 B 点供电资格结论，再确定选址。"
+    ],
+    "model": null
+  }
+}

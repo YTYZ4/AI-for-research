@@ -1,0 +1,41 @@
+{
+  "id": "F1",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:02.231+00:00",
+  "returned_at_utc": "2026-12-06T08:10:04.351+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "2a5365c2-bde0-44f7-a132-3bd2fc0640f1",
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 290,
+    "total_tokens": 1256,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 710
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "regular": "35",
+        "cold": "12",
+        "A_total": "54",
+        "A_cold": "8",
+        "A_cost": "120",
+        "B_total": "50",
+        "B_cold": "13",
+        "B_cost": "160"
+      },
+      "formulation": "设二元变量 x_A, x_B 表示是否启用 A、B，约束 x_A + x_B = 1（只能启用一座）。需求：常温货 35 箱、冷链货 12 箱；冷链货同时占用冷链位和总库位，因此总库位需求为 35 + 12 = 47，冷链位需求为 12。可行性约束：若选 A，则 A_total=54 ≥ 47 且 A_cold=8 < 12，不满足冷链位需求，故 A 不可行；若选 B，则 B_total=50 ≥ 47 且 B_cold=13 ≥ 12，B 可行。目标为最小化固定费用 120 x_A + 160 x_B。在可行站中仅 B 满足全部容量约束，因此最低固定费用为 160 元，选址为 B。",
+      "assumptions": [
+        "冷链货同时占用冷链位和总库位，总库位需求按常温货与冷链货箱数之和计算",
+        "固定费用仅在启用站点时产生，且只启用一座配送站"
+      ]
+    }
+  }
+}

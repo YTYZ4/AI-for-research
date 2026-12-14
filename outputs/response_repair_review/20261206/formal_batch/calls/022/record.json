@@ -1,0 +1,28 @@
+{
+  "id": "T2",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:12.875+00:00",
+  "returned_at_utc": "2026-12-06T08:10:13.846+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "dccf801c-75a0-4423-9301-20d93ed56a48",
+  "usage": {
+    "prompt_tokens": 749,
+    "completion_tokens": 163,
+    "total_tokens": 912,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 237
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "当前回答给出的方案 AB、AC、BD 未包含合同强制要求的 BC，因此不是合规生成树。请确认：是否必须严格包含 BC 并在此基础上求最低成本合规生成树？",
+      "若必须包含 BC，则候选合规生成树为 {BC, AB, AC}（成本 7+1+2=10）或 {BC, AB, BD}（成本 7+1+3=11）或 {BC, AC, CD}（成本 7+2+4=13）或 {BC, BD, CD}（成本 7+3+4=14），最低成本为 10。请确认是否按此结论修正？"
+    ],
+    "model": null
+  }
+}

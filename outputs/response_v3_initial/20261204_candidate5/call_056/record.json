@@ -1,0 +1,53 @@
+{
+  "id": "H_TREE_06",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "formulation": "将三个地点视为无向完全图K3的顶点，边权为AB=6、BC=7、AC=7。要求连通且无环，即选取一棵生成树。K3的生成树恰有3种，分别删去一条边：方案1选{AB,BC}，总成本6+7=13；方案2选{AB,AC}，总成本6+7=13；方案3选{BC,AC}，总成本7+7=14。最小总成本为13。由于方案1与方案2成本相同，最优方案不唯一。所有最优组合为{AB,BC}和{AB,AC}。求解方式为枚举全部生成树并比较总成本，无需数值求解器。",
+      "assumptions": [
+        "线路成本为无向边权，选取的线路集合构成连通且无环的生成树",
+        "总成本为所选线路成本之和",
+        "只使用成本表给出的三条无向线路，不引入额外线路"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "6",
+        "BC": "7",
+        "AC": "7"
+      },
+      "formulation": "将三个地点视为无向完全图K3的顶点，边权为AB=6、BC=7、AC=7。要求连通且无环，即选取一棵生成树。K3的生成树恰有3种，分别删去一条边：方案1选{AB,BC}，总成本6+7=13；方案2选{AB,AC}，总成本6+7=13；方案3选{BC,AC}，总成本7+7=14。最小总成本为13。由于方案1与方案2成本相同，最优方案不唯一。所有最优组合为{AB,BC}和{AB,AC}。求解方式为枚举全部生成树并比较总成本，无需数值求解器。",
+      "assumptions": [
+        "线路成本为无向边权，选取的线路集合构成连通且无环的生成树",
+        "总成本为所选线路成本之和",
+        "只使用成本表给出的三条无向线路，不引入额外线路"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 557,
+    "completion_tokens": 239,
+    "total_tokens": 796,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 301
+  },
+  "direct_corrections": 0
+}

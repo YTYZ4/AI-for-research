@@ -1,0 +1,33 @@
+{
+  "id": "H_BAYES_09",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "prior=0.09 与 prior_alternate=0.12 是同一先验的两份冲突记录；请核对并明确哪一份准确（或给出权威来源/判定规则），在澄清前不能自行选值计算。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "prior=0.09 与 prior_alternate=0.12 是同一先验的两份冲突记录；请核对并明确哪一份准确（或给出权威来源/判定规则），在澄清前不能自行选值计算。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 613,
+    "completion_tokens": 67,
+    "total_tokens": 680,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 357
+  },
+  "direct_corrections": 0
+}

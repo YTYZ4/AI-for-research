@@ -1,0 +1,36 @@
+{
+  "id": "T3",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:09:59.350+00:00",
+  "returned_at_utc": "2026-12-06T08:10:00.748+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "c4848407-5dfd-4c83-9cce-fefe9851e654",
+  "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 303,
+    "total_tokens": 1232,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 673
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "2",
+        "CD": "2",
+        "AD": "2",
+        "AE": "1",
+        "CE": "1"
+      },
+      "formulation": "设无向边集 E={AB,BC,CD,AD,AE,CE}，权重 w(AB)=w(BC)=w(CD)=w(AD)=2，w(AE)=w(CE)=1。最小生成树需选 4 条边连通 5 个节点且无环。成本下界：至少选两条权重 1 的边（AE、CE 均须选，否则需用更多权重 2 边，成本不低于 1+2+2+2=7），故下界为 1+1+2+2=6。取 AE、CE 后，A、C、E 已连通；B 只能通过 AB 或 BC 接入，D 只能通过 AD 或 CD 接入，且 B、D 的接入选择相互独立，均不产生环。因此最优树为 {AE,CE,AB,AD}、{AE,CE,AB,CD}、{AE,CE,BC,AD}、{AE,CE,BC,CD}，共 4 棵，最小成本均为 6。",
+      "assumptions": []
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": "v3_candidate5",
+  "question_bank_sha256": "41943b3099b2dc3a08e5d13d757710183f3e4bebd9815b957e88d6ed20696cf0",
+  "previous_question_bank_sha256": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+  "case_count": 60,
+  "per_family": {
+    "H_BAYES": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_FACILITY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_GEOMETRY": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_QUEUE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_STAFF": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    },
+    "H_TREE": {
+      "ready": 6,
+      "missing": 2,
+      "conflict": 2
+    }
+  },
+  "replaced_problem_number": 13,
+  "changed_requests": [
+    "H_FACILITY_03"
+  ],
+  "unchanged_complete_references_checked": 35,
+  "unchanged_clarification_cases_checked": 24,
+  "replacement": {
+    "eligible_opening_combinations": {
+      "C": null,
+      "B": {
+        "cost": 34,
+        "allocation": [
+          0,
+          10,
+          0
+        ]
+      },
+      "BC": {
+        "cost": 33,
+        "allocation": [
+          0,
+          4,
+          6
+        ]
+      },
+      "A": null,
+      "AC": {
+        "cost": 34,
+        "allocation": [
+          5,
+          0,
+          5
+        ]
+      },
+      "AB": {
+        "cost": 38,
+        "allocation": [
+          5,
+          5,
+          0
+        ]
+      },
+      "ABC": {
+        "cost": 38,
+        "allocation": [
+          5,
+          0,
+          5
+        ]
+      }
+    },
+    "fixed_fee_optimum": "BC",
+    "variable_only_cost": 15,
+    "variable_only_allocation": [
+      5,
+      0,
+      5
+    ]
+  },
+  "new_reference_independently_reviewed": false,
+  "real_api_calls": 0
+}

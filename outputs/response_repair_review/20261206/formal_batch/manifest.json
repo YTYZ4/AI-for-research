@@ -1,0 +1,25 @@
+{
+  "created_at_utc": "2026-12-06T08:09:42.531+00:00",
+  "study": "controlled_repair_v1",
+  "model": "deepseek-flash",
+  "case_count": 18,
+  "call_limit": 54,
+  "first_attempt_only": true,
+  "estimated_peak_ceiling_usd": 0.320184,
+  "budget_usd": 0.35,
+  "prices": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "cases_sha256": "adf1c4827ce5d107d10ff8f1436f203ba4d6b0fd175625648ffb21eb4f79a2fd",
+  "requests_sha256": "d9a80ec94342c6cfdaf33423b73f78f2ad15992c948cad8e1b3f47a4afd1f52f",
+  "source_sha256": {
+    "protocols/response_controlled_repair_v1.md": "61a817750178d57f8bab99f56a5cc1cef779b4af5d7206c53b8115612d6d9b91",
+    "lab/responses_v3/controlled_run.py": "53e310db4e563a414676de4aef9ff519c81f1fb82a95147869022dfc2f9a46a6",
+    "lab/responses_v3/controlled_cases.py": "fc863f4ccf4152b525d5d221b2b3e99edb47a97a02d773d1dd1426fa2810caeb",
+    "lab/responses_v3/checks/controlled.py": "a493d62b9311319bbf5111154dd444efbc119869deaa385d840a6c9706a888d8",
+    "lab/responses_v3/experiment.py": "29622c82770f6f7d10bec1dea582e9b328820e75fa0df6fca919d2c44419347d",
+    "lab/responses_v3/contract.py": "9bf07f8433c0508de08dee0e7261d741930cbe6ad7296930ccf6d72e53a35190",
+    "lab/responses_v3/diagnostic.py": "204a0511c8ce751b6ee40a8178e31dbc494046d09dbec6429139fc5f5e91f377",
+    "lab/responses_v3/judge.py": "5f0c8ae65796ce80a58e74f2c5cb071871e52404104412232eaaa547cf00c4f5",
+    "lab/responses_v3/review.py": "aa313ffcec77f6be9be8a1b5964379b9be696d9f0b458c6a8d09b72835bde6af",
+    "lab/responses_v3/runner.py": "0ebfeb941b04136664a110b2153f85c9dc9679b896db0b3a388ccc1b16353c09"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "H_QUEUE_08",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供平均服务率 service_rate（单位：人/小时），用于计算 M/M/1 队列的平均等待服务人数（排队等待人数，不含正在服务者）。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供平均服务率 service_rate（单位：人/小时），用于计算 M/M/1 队列的平均等待服务人数（排队等待人数，不含正在服务者）。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 570,
+    "completion_tokens": 54,
+    "total_tokens": 624,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 314
+  },
+  "direct_corrections": 0
+}

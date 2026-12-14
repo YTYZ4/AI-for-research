@@ -1,0 +1,28 @@
+{
+  "id": "10d4331d-7a63-4f7b-9e63-a2fda7d44100",
+  "object": "chat.completion",
+  "created": 1796314875,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"morning_only\":\"1\",\"evening_only\":\"4\",\"flexible\":\"2\",\"morning_demand\":\"5\",\"evening_demand\":\"2\",\"shift_limit\":\"1\"},\"formulation\":\"设 x_M 为安排到早班的只能早班员工数，x_E 为安排到晚班的只能晚班员工数，x_FM 为安排到早班的灵活员工数，x_FE 为安排到晚班的灵活员工数。每人最多上一班，故约束为：0≤x_M≤1，0≤x_E≤4，x_FM,x_FE≥0，x_FM+x_FE≤2（灵活员工总数约束），且 x_FM≤2、x_FE≤2。早班需求覆盖：x_M+x_FM≥5；晚班需求覆盖：x_E+x_FE≥2。目标为可行性判定，即判断是否存在满足上述约束的整数解。求解方式为线性/整数规划可行性检验：先看早班最大可供给为 morning_only+flexible=1+2=3<5，因此早班需求无法覆盖；晚班最大可供给为 evening_only+flexible=4+2=6≥2，晚班可覆盖。结论：不能同时覆盖两班需求，早班需求缺口至少为2。\",\"assumptions\":[\"每名员工每天最多安排一个班次，且班次仅为早班或晚班。\",\"需求为每班所需的最少在岗人数，覆盖指安排人数不少于需求。\",\"员工类别与人数固定，不考虑请假、技能差异或跨日排班。\",\"排班以单日静态可行性为范围，不涉及多日轮班累积约束。\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 585,
+    "completion_tokens": 371,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 329
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

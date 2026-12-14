@@ -1,0 +1,35 @@
+{
+  "id": "H_STAFF_10",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "晚班最低主管数存在冲突：evening_leads=1 与 evening_leads_alternate=2，请确认哪份记录准确（或给出准确的晚班最低主管数）。",
+      "请确认“普通员工充足且主管可计入班次人数”是否意味着每班总人数需求（morning_demand=3、evening_demand=4）可由普通员工补足，而主管数只需满足每班最低主管数即可？"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "晚班最低主管数存在冲突：evening_leads=1 与 evening_leads_alternate=2，请确认哪份记录准确（或给出准确的晚班最低主管数）。",
+      "请确认“普通员工充足且主管可计入班次人数”是否意味着每班总人数需求（morning_demand=3、evening_demand=4）可由普通员工补足，而主管数只需满足每班最低主管数即可？"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 653,
+    "completion_tokens": 114,
+    "total_tokens": 767,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 397
+  },
+  "direct_corrections": 0
+}

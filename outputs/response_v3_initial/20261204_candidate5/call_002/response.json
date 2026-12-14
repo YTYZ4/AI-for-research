@@ -1,0 +1,28 @@
+{
+  "id": "1b40f767-e347-464c-8055-ee96bc8cbd9b",
+  "object": "chat.completion",
+  "created": 1796314793,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"batch_size\":\"1000\",\"prior\":\"0.1\",\"sensitivity\":\"0.8\",\"false_positive\":\"0.05\"},\"formulation\":\"设 N=batch_size=1000，p=prior=0.1，Se=sensitivity=0.8，FPR=false_positive=0.05。每个对象事件发生概率相同且检测独立同分布。事件发生人数期望 E= N*p = 1000*0.1 = 100；事件未发生人数期望 U= N*(1-p)=900。预期阳性对象数 = 事件发生且检测阳性 + 事件未发生但检测阳性 = E*Se + U*FPR = 100*0.8 + 900*0.05 = 80 + 45 = 125。事件已发生却被检成阴性的预期对象数 = E*(1-Se) = 100*(1-0.8) = 20。\",\"assumptions\":[\"每个对象的事件发生率相同且均为 prior=0.1\",\"各对象检测结果相互独立\",\"灵敏度与假阳性率对所有对象相同且不随事件状态变化\",\"检测只进行一次，阳性定义为检测结果为阳性\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 259,
+    "total_tokens": 837,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 322
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

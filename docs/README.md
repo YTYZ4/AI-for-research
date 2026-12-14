@@ -1,11 +1,11 @@
 # 研究文档
 
-[阶段报告](progress.md)汇总了 9 份错误初稿的对照结果、60 道新题的核查情况，以及尚待完成的独立验证。
+[阶段报告](progress.md)汇总了 60 道新题的首稿盲审、18 道题的改错对照和课堂实测。
 
 | 想了解什么 | 从哪里读 |
 | --- | --- |
 | 助手怎么运行、怎么演示 | [运行演示](../README.md#跑一次演示) · [使用手册](../assistant/README.md) |
-| 自查、条件表、程序诊断各修好几份 | [三组结果](response_v2_results.md) |
+| 自查、条件表、程序诊断各修好几份 | [18 道受控题](progress.md#受控修复实验最终结果) · [早期开发题](response_v2_results.md) |
 | 六组新题怎么设计、怎么核对 | [题库修订记录](review/question_bank.md) |
 | 最初计划做什么，怎样算完成 | [八周计划](plan.md) · [题目清单](tasks.md) · [评分方法](scoring.md) · [交付清单](delivery.md) |
 | 助手各版本解决过哪些问题 | [历史报告](history/README.md) |
@@ -28,4 +28,4 @@
 
 ## 新题审阅
 
-[题库修订记录](review/question_bank.md)按日期列出三个版本。首版审阅材料包括[审阅说明](review/guide.md)、[中文表格](review/forms.md)和[10 题试填表](review/pilot_forms.md)。
+[题库修订记录](review/question_bank.md)记录了五版题库的变化。首版审阅材料包括[审阅说明](review/guide.md)、[中文表格](review/forms.md)和[10 题试填表](review/pilot_forms.md)。

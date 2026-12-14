@@ -1,0 +1,28 @@
+{
+  "id": "c0c662c1-e266-4482-91b1-7c4782aa7d32",
+  "object": "chat.completion",
+  "created": 1796314799,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"weight_A\":\"0.6\",\"prior_A\":\"0.1\",\"prior_B\":\"0.25\",\"sensitivity\":\"0.8\",\"false_positive\":\"0.05\"},\"formulation\":\"设组别 G∈{A,B}，事件 E 为对象发生目标事件，检测结果 T∈{+,−}。已知 P(G=A)=weight_A=0.6，故 P(G=B)=1−0.6=0.4。事件率：P(E|G=A)=prior_A=0.1，P(E|G=B)=prior_B=0.25。检测参数两组相同：P(T=+|E)=sensitivity=0.8，P(T=+|¬E)=false_positive=0.05。先求 P(T=+)：P(T=+)=Σ_G P(G)[P(E|G)P(T=+|E)+P(¬E|G)P(T=+|¬E)]。对 A 组：0.1×0.8+0.9×0.05=0.08+0.045=0.125；对 B 组：0.25×0.8+0.75×0.05=0.2+0.0375=0.2375；故 P(T=+)=0.6×0.125+0.4×0.2375=0.075+0.095=0.17。观测到阳性后，事件发生概率 P(E|T=+)=Σ_G P(G)P(E|G)P(T=+|E)/P(T=+) = [0.6×0.1×0.8+0.4×0.25×0.8]/0.17 = (0.048+0.08)/0.17 = 0.128/0.17 ≈ 0.7529411765。来自 B 组的后验概率 P(G=B|T=+)=P(G=B)P(T=+|G=B)/P(T=+) = 0.4×0.2375/0.17 = 0.095/0.17 ≈ 0.5588235294。求解方式为贝叶斯公式与全概率公式的解析计算，不涉及数值迭代。\",\"assumptions\":[\"A、B 两组构成互斥完备划分，且 weight_A 与 weight_B=1−weight_A 为抽样前组别比例。\",\"prior_A 与 prior_B 分别解释为两组内事件 E 的条件概率 P(E|G=A) 与 P(E|G=B)。\",\"sensitivity 与 false_positive 对两组相同，分别为 P(T=+|E) 与 P(T=+|¬E)。\",\"检测结果只取阳性/阴性两种，且题面未给出其他混杂因素。\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 606,
+    "total_tokens": 1208,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 346
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

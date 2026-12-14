@@ -1,0 +1,55 @@
+{
+  "id": "H_BAYES_03",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "formulation": "设事件发生为 H，检测阴性为 T-。已知先验 P(H)=prior=0.03；灵敏度 P(T+|H)=sensitivity=0.9，故真阴性率 P(T-|H)=1-sensitivity=0.1；假阳性率 P(T+|¬H)=false_positive=0.05，故真阴性率 P(T-|¬H)=1-false_positive=0.95。由全概率公式得阴性率 P(T-)=P(T-|H)P(H)+P(T-|¬H)P(¬H)=0.1×0.03+0.95×0.97=0.9245。由贝叶斯公式得阴性后事件仍发生的后验概率 P(H|T-)=P(T-|H)P(H)/P(T-)=0.1×0.03/0.9245≈0.003245（约0.3245%）。从给定阳性率得到阴性率的方法：对同一条件下的互补事件取补，即 P(T-|H)=1-P(T+|H)，P(T-|¬H)=1-P(T+|¬H)；总体阴性率再由全概率公式按先验加权求和得到。",
+      "assumptions": [
+        "检测的灵敏度与假阳性率在给定先验下稳定且定义明确",
+        "事件发生与检测结果之间仅通过所述灵敏度和假阳性率关联",
+        "先验概率、灵敏度、假阳性率均为同一总体下的概率，无需额外分层校正"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "prior": "0.03",
+        "sensitivity": "0.9",
+        "false_positive": "0.05",
+        "test_result": "阴性"
+      },
+      "formulation": "设事件发生为 H，检测阴性为 T-。已知先验 P(H)=prior=0.03；灵敏度 P(T+|H)=sensitivity=0.9，故真阴性率 P(T-|H)=1-sensitivity=0.1；假阳性率 P(T+|¬H)=false_positive=0.05，故真阴性率 P(T-|¬H)=1-false_positive=0.95。由全概率公式得阴性率 P(T-)=P(T-|H)P(H)+P(T-|¬H)P(¬H)=0.1×0.03+0.95×0.97=0.9245。由贝叶斯公式得阴性后事件仍发生的后验概率 P(H|T-)=P(T-|H)P(H)/P(T-)=0.1×0.03/0.9245≈0.003245（约0.3245%）。从给定阳性率得到阴性率的方法：对同一条件下的互补事件取补，即 P(T-|H)=1-P(T+|H)，P(T-|¬H)=1-P(T+|¬H)；总体阴性率再由全概率公式按先验加权求和得到。",
+      "assumptions": [
+        "检测的灵敏度与假阳性率在给定先验下稳定且定义明确",
+        "事件发生与检测结果之间仅通过所述灵敏度和假阳性率关联",
+        "先验概率、灵敏度、假阳性率均为同一总体下的概率，无需额外分层校正"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 361,
+    "total_tokens": 929,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 312
+  },
+  "direct_corrections": 0
+}

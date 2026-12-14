@@ -1,0 +1,39 @@
+{
+  "id": "T1",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:35.814+00:00",
+  "returned_at_utc": "2026-12-06T08:10:37.950+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "b1adde66-d2a9-428c-9fea-c88df1d19bb7",
+  "usage": {
+    "prompt_tokens": 786,
+    "completion_tokens": 388,
+    "total_tokens": 1174,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 146
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "4",
+        "CD": "3",
+        "DE": "2",
+        "forbidden": "CD"
+      },
+      "formulation": "将五个地点视为无向图 G=(V,E) 的顶点，V={A,B,C,D,E}；候选边为 E={AB,BC,CD,DE}，边权分别为 w(AB)=2、w(BC)=4、w(CD)=3、w(DE)=2。约束为禁止铺设 CD，即从可行边集 E'=E\\{CD}={AB,BC,DE} 中选择边。判断能否接通全部地点，等价于判断图 G'=(V,E') 是否连通。由于 E' 中边 AB 连接 A-B，BC 连接 B-C，DE 连接 D-E，因此 A、B、C 属于同一连通分量，D、E 属于另一连通分量；不存在连接 {A,B,C} 与 {D,E} 的可行边，故 G' 不连通，无法接通全部五个地点。若需形式化，可设 x_e∈{0,1} 表示是否建设边 e，连通性要求任意割至少有一条选中边；对割 S={A,B,C} 与 V\\S={D,E}，所有跨割候选边仅为 CD，而 CD 被禁止，故该割无可行边，连通性约束不可满足。求解方式为图连通性判定或割约束检查，不需要数值求解器。",
+      "assumptions": [
+        "候选线路仅限题面列出的 AB、BC、CD、DE，不存在其他未列出的候选线路。",
+        "“接通全部地点”指五个地点在建设后的可行线路图中属于同一连通分量。",
+        "禁止铺设 CD 表示 CD 不能作为建设边使用。"
+      ]
+    }
+  }
+}

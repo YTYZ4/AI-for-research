@@ -1,0 +1,28 @@
+{
+  "id": "5878bf91-7514-4bf6-b3eb-a61d0cf9591f",
+  "object": "chat.completion",
+  "created": 1796314878,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"morning_demand\":\"3\",\"evening_demand\":\"4\",\"morning_cost\":\"3\",\"evening_cost\":\"4\",\"dual_cost\":\"6\",\"dual_limit\":\"2\"},\"formulation\":\"设 x_m 为只上早班人数，x_e 为只上晚班人数，x_d 为双班（早班和晚班各计1人）人数。目标最小化总用工成本：min 3*x_m + 4*x_e + 6*x_d。约束：早班覆盖 x_m + x_d >= 3；晚班覆盖 x_e + x_d >= 4；双班人数上限 x_d <= 2；非负整数 x_m, x_e, x_d >= 0。求解方式：枚举 x_d=0,1,2，对每个 x_d 取 x_m=max(0,3-x_d)、x_e=max(0,4-x_d) 使成本最小，比较三种情形。计算得：x_d=0 时成本 3*3+4*4=25；x_d=1 时成本 3*2+4*3+6=24；x_d=2 时成本 3*1+4*2+12=23。最优为 x_d=2, x_m=1, x_e=2，最低总成本 23。安排：1人只上早班，2人只上晚班，2人上双班（早班和晚班各计1人），早班覆盖 1+2=3 人，晚班覆盖 2+2=4 人，双班人数 2 不超过上限。\",\"assumptions\":[\"员工充足，可任意安排只上早班、只上晚班或双班\",\"双班员工在两个班次各计1人，且两个班次时间不重叠\",\"所有人数均为非负整数\",\"成本按每人每班次或每人双班计，单位与给定成本一致\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 598,
+    "completion_tokens": 433,
+    "total_tokens": 1031,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 342
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

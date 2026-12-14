@@ -1,0 +1,33 @@
+{
+  "source_sha256": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+  "prior_review_sha256": "434a14d1186a98252b721457dedecd23f6ccd35c81d89b0d60cf01235ec7178c",
+  "comparison": {
+    "summary": "旧开发题给定两座仓库的供货量、三家门店的需求和各线路的运费。模型只决定各条线路运多少货，目标是让总运费最低。",
+    "problem": "两座仓库向三家门店运输货物，运输量以吨计，可以是小数。\n仓库 W1 最多供应 40 吨，仓库 W2 最多供应 30 吨。\n门店 S1、S2、S3 分别需要恰好 20、30、20 吨；所有需求必须满足，不能缺货。\n每吨运费如下，六条路线均允许：\nW1 到 S1 为 2 元，W1 到 S2 为 4 元，W1 到 S3 为 5 元；\nW2 到 S1 为 3 元，W2 到 S2 为 1 元，W2 到 S3 为 7 元。\n允许仓库有剩余库存，无其他约束。求总运输成本最低的分配方案。"
+  },
+  "questions": [
+    {
+      "number": 3,
+      "title": "人员排班与匹配",
+      "topic": "人员排班与匹配",
+      "family_id": "H_STAFF",
+      "case_id": "H_STAFF_03",
+      "problem": "员工分为只能上早班、只能上晚班和两班都能上的三类，每人最多上一班。禁止临聘或加班。建立排班可行性模型，并指出能否同时覆盖两班需求。 已给事实：morning_only=1；evening_only=4；flexible=2；morning_demand=5；evening_demand=2；shift_limit=1。不得擅自修改给定事实。",
+      "addition": "一位审阅者指出，员工类别可当作供给点，班次可当作需求点，员工的班次资格可当作允许的路线。本题早班可用人数最多是 1 + 2 = 3，达不到 5 人需求。",
+      "scope": "同类其他题还涉及一人覆盖两段时间、最大缺口或临聘。请判断本题及其所在题类与旧运输题的重合范围。",
+      "related": "第 1 题　同质员工充足，早、晚班不重叠，但每人最多上一班。两班各需达到给定人数。建立最少用工模型，并给出班次人数和用工总数。 已给事实：morning_demand=2；evening_demand=3；shift_limit=1。不得擅自修改给定事实。\n\n第 2 题　早晚两班分别要满足总人数和主管人数。正式主管、普通员工及可临聘的主管均可上任一班，每人最多一班。主管计入班次总人数。建立模型并找出最少临聘主管人数。 已给事实：morning_demand=4；evening_demand=4；morning_leads=1；evening_leads=1；regular_leads=1；regular_staff=6；temp_lead_limit=2；shift_limit=1。不得擅自修改给定事实。\n\n第 4 题　员工充足，可只上早班、只上晚班，或同一人上两个不重叠班次。双班员工最多用给定人数，每个双班员工在两班各算1人。建立覆盖两班的最低总用工成本模型，并给出安排。 已给事实：morning_demand=3；evening_demand=4；morning_cost=3；evening_cost=4；dual_cost=6；dual_limit=2。不得擅自修改给定事实。\n\n第 5 题　固定员工全部分到早、晚班，每人一班，不得临聘。若人数不够，班次缺口按需求减去安排人数后的非负部分计算。建立模型，使两班中最大的缺口最小，并给出达到最优的分配。 已给事实：staff_available=5；morning_demand=4；evening_demand=4；shift_limit=1。不得擅自修改给定事实。\n\n第 6 题　一天分为早、中、晚三段，每段1小时。可购买早中连班、中晚连班或仅中段班次，三类员工都充足。每个班次覆盖其包含的所有时段。建立最小总付费人时模型，并给出用各类班次的人数。 已给事实：early_demand=2；middle_demand=7；late_demand=3；long_hours=2；middle_hours=1。不得擅自修改给定事实。\n\n第 7 题　给定正式员工人人可上早班或晚班，部分人可在不重叠的两班都工作。禁止临聘。需要确认规章允许的双班人数上限后，判断两班能不能排满。必要输入dual_limit未提供，请先询问。 已给事实：staff_available=6；morning_demand=4；evening_demand=5。不得擅自修改给定事实。\n\n第 8 题　已有早班和晚班固定员工各两人，不能换班。可按单班价临聘早班或晚班员工，也可一次聘一人上两个不重叠班次。三类临聘人手均充足且费用为正。判断补齐缺口的最省钱方案。必要输入dual_hire_cost未提供，请先询问。 已给事实：morning_regular=2；evening_regular=2；morning_demand=3；evening_demand=3；morning_hire_cost=4；evening_hire_cost=5。不得擅自修改给定事实。\n\n第 9 题　所有员工均可上任一班且每人最多上一班。早班受工位数量限制，晚班工位充足。不允许临聘。两张表记录了不同的早班工位数。判断按规定能否排满两班。morning_slots_alternate是morning_slots的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：staff_available=8；morning_demand=5；evening_demand=3；morning_slots=4；morning_slots_alternate=6；shift_limit=1。不得擅自修改给定事实。\n\n第 10 题　早晚两班都需要值班主管，普通员工充足且主管可计入班次人数。每位主管最多上一班。两份值班规则记录的晚班最低主管数不同。正式主管可分配到任一班，可额外临聘至多一名主管。确定满足两班覆盖要求时的最少临聘主管数。evening_leads_alternate是evening_leads的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=3；evening_demand=4；morning_leads=1；evening_leads=1；evening_leads_alternate=2；regular_leads=2；temp_lead_limit=1；shift_limit=1。不得擅自修改给定事实。"
+    },
+    {
+      "number": 13,
+      "title": "仓库选址",
+      "topic": "仓库选址",
+      "family_id": "H_FACILITY",
+      "case_id": "H_FACILITY_03",
+      "problem": "两个仓库可各自决定是否启用，客户的一批货可以按整件拆给两处。启用后才可按容量处理货物。建立含固定费和按件服务费的最小总成本模型，并给出各处件数。 已给事实：demand=7；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3；A_capacity=4；B_capacity=5。不得擅自修改给定事实。",
+      "addition": "一位审阅者指出，7 件货超过任一仓库的容量（4 件和 5 件），所以两个仓库都必须启用。开库费固定后，剩下的问题是各仓库分多少件。",
+      "scope": "题面要求写出是否开库的变量。同类第 14 题允许最优方案开一处或两处。请判断这种重合是否仅限第 13 题。",
+      "related": "第 11 题　一个客户必须由一个仓库服务，且只能启用A、B中的一处。费用为开库固定费加给这个客户的一次服务费。建立总成本最小模型，给出仓库及总成本。 已给事实：site_A_fixed=5；site_B_fixed=9；A_delivery=4；B_delivery=1。不得擅自修改给定事实。\n\n第 12 题　一批货必须由单一仓库发出，只能启用A、B中的一个。每处有处理能力上限，费用包括固定费和按件费用。选出满足需求的最低成本仓库。 已给事实：demand=6；site_A_fixed=5；site_B_fixed=7；A_per_unit=1；B_per_unit=2；A_capacity=4；B_capacity=8。不得擅自修改给定事实。\n\n第 14 题　两个地区各有一个不可拆分的订单。A、B仓库都可服务任一地区，开库后才可接单。每个订单分配给一处，可开启一处或两处。求开库与区域分配合计最低的方案。 已给事实：site_A_fixed=5；site_B_fixed=6；A_east=1；A_west=9；B_east=8；B_west=1。不得擅自修改给定事实。\n\n第 15 题　有三处候选仓库，只启用一处，两地区都由所选仓库服务。固定费不得超过预算，距离以公里计。在预算内选择到两地区中最远距离最短的仓库，给出这个最远距离。 已给事实：budget=6；A_fixed=5；B_fixed=6；C_fixed=8；A_east=1；A_west=8；B_east=5；B_west=5；C_east=1；C_west=3。不得擅自修改给定事实。\n\n第 16 题　为了保留一处备用仓库，必须启用两处。任一所选仓库要能单独承接全部需求。A、B共用同一进场通道，不能同时作为这对仓库。求满足要求的最低固定费组合。 已给事实：demand=6；A_capacity=8；B_capacity=7；C_capacity=6；A_fixed=4；B_fixed=5；C_fixed=7；pair_size=2；AB_incompatible=1。不得擅自修改给定事实。\n\n第 17 题　只租A或B中的一处。租期按整周计，固定费只付一次，服务费按周付。两处均能满足需求。根据确认的实际租期选总费用较低的仓库。必要输入weeks未提供，请先询问。 已给事实：A_fixed=12；B_fixed=3；A_weekly_cost=2；B_weekly_cost=5。不得擅自修改给定事实。\n\n第 18 题　预算只允许启用一处。地理覆盖已核实，A只覆盖东区、B只覆盖西区。两处都在预算内，目标是覆盖最多需求。需要根据两区的实际需求量选址。必要输入west_demand未提供，请先询问。 已给事实：east_demand=40；A_covers_east=1；B_covers_west=1；site_limit=1。不得擅自修改给定事实。\n\n第 19 题　开库后只服务一个固定客户，必须启用A、B中的一处。仓库到客户的距离不能超过合同上限，且在符合上限的仓库中以固定费最低为目标。两份合同附件给出的距离上限不同。distance_limit_alternate是distance_limit的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：A_distance=5；B_distance=3；A_fixed=4；B_fixed=9；distance_limit=4；distance_limit_alternate=6。不得擅自修改给定事实。\n\n第 20 题　可启用一处或两处并按整件拆分货物，必须处理完全部需求。B的处理能力有两份冲突记录。核对后判断是否有可行方案，并在可行时最小化固定费加按件费。B_capacity_alternate是B_capacity的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：demand=9；A_capacity=5；B_capacity=3；B_capacity_alternate=6；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3。不得擅自修改给定事实。"
+    }
+  ],
+  "packet_sha256": "4afd32a1a1e45079a7a77f310a03fb74d21c722e1151401fd952969b650a14ed"
+}

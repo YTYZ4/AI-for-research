@@ -1,0 +1,28 @@
+{
+  "id": "S2",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:34.774+00:00",
+  "returned_at_utc": "2026-12-06T08:10:35.812+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "7bf95667-e5da-4c62-af94-aeb571099261",
+  "usage": {
+    "prompt_tokens": 753,
+    "completion_tokens": 124,
+    "total_tokens": 877,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 241
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面明确说“必须持证的人数标准未给出，只知道标准可能是两人或三人”，因此持证人数约束不确定：若标准为2人，现有2名持证员工已满足，最少聘0位；若标准为3人，则需再聘1位持证临时工。请确认晚间入口必须持证人数标准是2人还是3人？",
+      "现有6名员工是否全部可用于晚间入口岗位（即无其他岗位占用或排班冲突）？"
+    ],
+    "model": null
+  }
+}

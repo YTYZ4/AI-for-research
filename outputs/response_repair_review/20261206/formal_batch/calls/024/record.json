@@ -1,0 +1,27 @@
+{
+  "id": "G3",
+  "arm": "conditions",
+  "started_at_utc": "2026-12-06T08:10:15.441+00:00",
+  "returned_at_utc": "2026-12-06T08:10:16.111+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "37a24a47-530e-4a7b-8030-9f3c96f7fa35",
+  "usage": {
+    "prompt_tokens": 805,
+    "completion_tokens": 80,
+    "total_tokens": 885,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 165
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面同时给出 buffer_design=1 米与 buffer_field=2 米，二者会改变核心矩形尺寸与最大面积。请确认以设计表（1 米）还是现场记录（2 米）作为缓冲带宽度的正确版本，再据此计算核心矩形最大面积。"
+    ],
+    "model": null
+  }
+}

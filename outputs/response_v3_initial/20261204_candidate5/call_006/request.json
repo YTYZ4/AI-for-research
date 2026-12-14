@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+    },
+    {
+      "role": "user",
+      "content": "一次检测为阳性。可选择发出复检通知或不发。误发通知的损失等于给定误报代价，遗漏真实事件的损失等于给定漏报代价，其余情形损失为零。用阳性后验比较两种决策的条件期望损失。 已给事实：prior=0.06；sensitivity=0.9；false_positive=0.05；test_result=阳性；false_alert_cost=3；missed_event_cost=7。不得擅自修改给定事实。"
+    }
+  ],
+  "max_tokens": 4000,
+  "temperature": 0,
+  "thinking": {
+    "type": "disabled"
+  },
+  "response_format": {
+    "type": "json_object"
+  },
+  "stream": false
+}

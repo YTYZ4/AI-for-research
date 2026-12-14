@@ -1,0 +1,28 @@
+{
+  "id": "3cafdc22-84b7-487f-a8f2-97dc2e1dab53",
+  "object": "chat.completion",
+  "created": 1796314820,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"demand\":\"6\",\"A_capacity\":\"8\",\"B_capacity\":\"7\",\"C_capacity\":\"6\",\"A_fixed\":\"4\",\"B_fixed\":\"5\",\"C_fixed\":\"7\",\"pair_size\":\"2\",\"AB_incompatible\":\"1\"},\"formulation\":\"设二元决策变量 x_A, x_B, x_C ∈ {0,1} 表示是否启用对应仓库。目标为最小化固定费：min 4x_A + 5x_B + 7x_C。约束：(1) 启用数量恰为2：x_A + x_B + x_C = 2；(2) 任一所选仓库须能单独承接全部需求，即对每个被选仓库 i 需 capacity_i ≥ demand=6，因此 x_A, x_B, x_C 只能取满足容量条件的仓库（A:8≥6, B:7≥6, C:6≥6，均满足）；(3) A、B不能同时作为这对仓库：x_A + x_B ≤ 1。枚举满足 x_A+x_B+x_C=2 且 x_A+x_B≤1 的组合：{A,C} 固定费 4+7=11；{B,C} 固定费 5+7=12。最低固定费组合为 {A,C}，最低固定费为11。求解方式为枚举/线性整数规划。\",\"assumptions\":[\"每个仓库的固定费仅在被启用时产生，且与容量使用量无关。\",\"“任一所选仓库要能单独承接全部需求”按容量不小于需求解释，即 capacity_i ≥ demand。\",\"“不能同时作为这对仓库”按 A 与 B 不能同时被选入同一对仓库解释。\",\"备用仓库对恰好由两处仓库组成，且不考虑其他未列出的仓库或约束。\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 602,
+    "completion_tokens": 399,
+    "total_tokens": 1001,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 346
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

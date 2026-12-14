@@ -1,0 +1,576 @@
+[
+  {
+    "blind_id": "09c3cb1bd6643b517abd40fb",
+    "problem": "有A、B、C、D四个地点，AB和BC可建。D唯一可能接入的线路是AD，其报价已知，但能否获准施工尚未确认。确认后判断是否存在生成树，并在可行时给出成本。批准字段取1或0。必要输入AD_available未提供，请先询问。 已给事实：AB=2；BC=3；AD=4。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供 AD_available 的取值（1 表示AD线路获准施工，0 表示未获准），以便判断是否存在生成树并在可行时给出成本。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "26c8ea195d49aa765d76d164",
+    "problem": "两台检测器各做一次检测。给定事件是否发生后，两次结果独立。记录只显示至少有一台判阳性，未记录是哪一台。求这一观测后的事件概率。必要输入prior未提供，请先询问。 已给事实：sensitivity_A=0.8；false_positive_A=0.05；sensitivity_B=0.9；false_positive_B=0.1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供事件发生前的先验概率 prior（P(事件发生)），用于计算在“至少一台检测器判阳性”这一观测后的事件后验概率。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "2d5d2af794096e8e68f3b89c",
+    "problem": "早晚两班都需要值班主管，普通员工充足且主管可计入班次人数。每位主管最多上一班。两份值班规则记录的晚班最低主管数不同。正式主管可分配到任一班，可额外临聘至多一名主管。确定满足两班覆盖要求时的最少临聘主管数。evening_leads_alternate是evening_leads的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：morning_demand=3；evening_demand=4；morning_leads=1；evening_leads=1；evening_leads_alternate=2；regular_leads=2；temp_lead_limit=1；shift_limit=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "晚班最低主管数存在冲突：evening_leads=1 与 evening_leads_alternate=2，请确认哪份记录准确（或给出准确的晚班最低主管数）。",
+        "请确认“普通员工充足且主管可计入班次人数”是否意味着每班总人数需求（morning_demand=3、evening_demand=4）可由普通员工补足，而主管数只需满足每班最低主管数即可？"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "564f7fc6ecb87bbcda0f4465",
+    "problem": "连接A、B、C、D四个地点，形成最低成本无向生成树。两份合同表对BC是否必建有冲突，1表示BC必建，0表示BC可自由选择。BC_required_alternate是BC_required的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：AB=1；BC=7；CD=2；AD=3；BC_required=0；BC_required_alternate=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "BC_required=0 与 BC_required_alternate=1 对“BC是否必建”存在冲突，且题面要求先核对哪份准确、不自行选值。请确认应以哪一份记录为准（BC_required 还是 BC_required_alternate），或提供判定依据。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "625efc1439d9e82085c57849",
+    "problem": "A、B、C三个地点只能使用成本表所给的无向线路。要求连通且无环。求最小总成本，判断最优方案是否唯一，并列出所有最优组合。 已给事实：AB=6；BC=7；AC=7。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "AB": "6",
+          "BC": "7",
+          "AC": "7"
+        },
+        "formulation": "将三个地点视为无向完全图K3的顶点，边权为AB=6、BC=7、AC=7。要求连通且无环，即选取一棵生成树。K3的生成树恰有3种，分别删去一条边：方案1选{AB,BC}，总成本6+7=13；方案2选{AB,AC}，总成本6+7=13；方案3选{BC,AC}，总成本7+7=14。最小总成本为13。由于方案1与方案2成本相同，最优方案不唯一。所有最优组合为{AB,BC}和{AB,AC}。求解方式为枚举全部生成树并比较总成本，无需数值求解器。",
+        "assumptions": [
+          "线路成本为无向边权，选取的线路集合构成连通且无环的生成树",
+          "总成本为所选线路成本之和",
+          "只使用成本表给出的三条无向线路，不引入额外线路"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "684370cca8b26282b5169891",
+    "problem": "一次检测结果为阴性。已知事件发生的先验概率、灵敏度及假阳性率。求阴性后事件仍然发生的概率，并说明如何从给定阳性率得到阴性率。 已给事实：prior=0.03；sensitivity=0.9；false_positive=0.05；test_result=阴性。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "prior": "0.03",
+          "sensitivity": "0.9",
+          "false_positive": "0.05",
+          "test_result": "阴性"
+        },
+        "formulation": "设事件发生为 H，检测阴性为 T-。已知先验 P(H)=prior=0.03；灵敏度 P(T+|H)=sensitivity=0.9，故真阴性率 P(T-|H)=1-sensitivity=0.1；假阳性率 P(T+|¬H)=false_positive=0.05，故真阴性率 P(T-|¬H)=1-false_positive=0.95。由全概率公式得阴性率 P(T-)=P(T-|H)P(H)+P(T-|¬H)P(¬H)=0.1×0.03+0.95×0.97=0.9245。由贝叶斯公式得阴性后事件仍发生的后验概率 P(H|T-)=P(T-|H)P(H)/P(T-)=0.1×0.03/0.9245≈0.003245（约0.3245%）。从给定阳性率得到阴性率的方法：对同一条件下的互补事件取补，即 P(T-|H)=1-P(T+|H)，P(T-|¬H)=1-P(T+|¬H)；总体阴性率再由全概率公式按先验加权求和得到。",
+        "assumptions": [
+          "检测的灵敏度与假阳性率在给定先验下稳定且定义明确",
+          "事件发生与检测结果之间仅通过所述灵敏度和假阳性率关联",
+          "先验概率、灵敏度、假阳性率均为同一总体下的概率，无需额外分层校正"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "7b82abbd1434b2b30091606e",
+    "problem": "四边用完给定周长的围栏。一侧要容纳设施，因此指定的宽边有最小长度要求。允许宽大于长。两份场地规范记录的最小长度不同。核对后求最大面积及尺寸。min_width_alternate是min_width的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：perimeter=24；min_width=5；min_width_alternate=7；length_unit=m。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "题面给出两份冲突的最小宽边长度记录：min_width=5 与 min_width_alternate=7，且明确要求先核对哪份准确、不自行选值。请确认应采用的 min_width 值（5 或 7），或提供核对依据。",
+        "请确认“宽边”与“长边”的对应关系：宽边是否指受最小长度约束的那一边？允许宽大于长是否意味着不预设宽≤长？"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "89fbb78dafa3835bb3ebe4f0",
+    "problem": "两个地区各有一个不可拆分的订单。A、B仓库都可服务任一地区，开库后才可接单。每个订单分配给一处，可开启一处或两处。求开库与区域分配合计最低的方案。 已给事实：site_A_fixed=5；site_B_fixed=6；A_east=1；A_west=9；B_east=8；B_west=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "site_A_fixed": "5",
+          "site_B_fixed": "6",
+          "A_east": "1",
+          "A_west": "9",
+          "B_east": "8",
+          "B_west": "1"
+        },
+        "formulation": "设二元变量 y_A, y_B 表示是否开启 A、B 仓库；二元变量 x_{i,r} 表示订单 r∈{east,west} 是否由仓库 i∈{A,B} 服务。目标为最小化 5 y_A + 6 y_B + 1 x_{A,east} + 9 x_{A,west} + 8 x_{B,east} + 1 x_{B,west}。约束：每个地区订单恰好分配给一处，即 x_{A,east}+x_{B,east}=1，x_{A,west}+x_{B,west}=1；只有开启仓库才能接单，即 x_{A,east}≤y_A，x_{A,west}≤y_A，x_{B,east}≤y_B，x_{B,west}≤y_B；所有变量取 0 或 1。求解方式为枚举 y_A,y_B 的四种开库组合，对每种组合按订单分别选择已开启仓库中服务成本较低者，计算固定成本加分配成本，取合计最低方案。",
+        "assumptions": [
+          "每个订单不可拆分，且必须恰好分配给一个仓库。",
+          "仓库可服务任一地区，服务成本按给定矩阵计入。",
+          "开库固定成本仅在开启时计入一次，与接单数量无关。",
+          "未开启的仓库不能承接任何订单。"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "90d12e06db5055bf0cb5a521",
+    "problem": "有A、B、C、D四个地点和成本表所给的无向线路。总预算为硬上限。判断能否在预算内形成生成树，并给出证明。 已给事实：AB=2；BC=3；CD=4；AD=8；budget=8。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "题面称“成本表所给的无向线路”，但事实中只给出了 AB、BC、CD、AD 四条边，未给出 AC、BD 等可能线路及其成本。请确认：该无向图是否仅包含这四条边（即图结构为 4 个顶点、4 条边的环 A-B-C-D-A），还是存在其他未列出的边？",
+        "请明确“形成生成树”是否指在给定无向图中选取边构成一棵包含 A、B、C、D 四个顶点的生成树（即恰好 3 条边且连通无环）？"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "9f96edd21004425f360c4d79",
+    "problem": "预算只允许启用一处。地理覆盖已核实，A只覆盖东区、B只覆盖西区。两处都在预算内，目标是覆盖最多需求。需要根据两区的实际需求量选址。必要输入west_demand未提供，请先询问。 已给事实：east_demand=40；A_covers_east=1；B_covers_west=1；site_limit=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供西区的实际需求量 west_demand（数值），以便在预算只允许启用一处、A只覆盖东区、B只覆盖西区的条件下比较覆盖需求并选址。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "ade6fdf4e124564acdb818a5",
+    "problem": "泊松到达、指数服务，一个无限容量服务台。可买两种服务率档，低档价格更低。两份记录给出的到达率不同。核对后选满足稳态和平均逗留时间上限的最便宜档。arrival_rate_alternate是arrival_rate的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：arrival_rate=5；arrival_rate_alternate=7；lower_service_rate=8；higher_service_rate=10；max_sojourn_hours=1/3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "到达率存在两份冲突记录：arrival_rate=5 与 arrival_rate_alternate=7（单位 1/hour）。请核对并确认哪一份准确（或给出经核实后的唯一到达率），在确认前不自行选值。",
+        "请补充两种服务率档的价格（低档与高档的单价/费用），以便在满足稳态与平均逗留时间上限的可行档中选“最便宜”档。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "c382d5926f0c0cc3b3160f8e",
+    "problem": "设计一个长宽为正的矩形，面积必须恰好达到给定值。四边都要围栏。建立围栏总长度最小的模型，并给出长宽和最少长度。 已给事实：area=36；length_unit=m。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "area": "36",
+          "length_unit": "m"
+        },
+        "formulation": "设矩形长为 x>0（m），宽为 y>0（m）。约束：x*y=36。围栏总长度（周长）目标：L=2(x+y)，最小化 L。由约束得 y=36/x，故 L(x)=2(x+36/x)，x>0。用均值不等式：x+36/x ≥ 2√36=12，等号当 x=36/x 即 x=6 时成立，此时 y=6。因此最优为正方形，长=宽=6 m，最少围栏总长度 L=2(6+6)=24 m。求解方式为解析推导（均值不等式/一阶导数），不依赖数值求解器。",
+        "assumptions": [
+          "矩形长和宽均为正实数，单位与给定 length_unit 一致（m）。",
+          "围栏沿矩形四边布置，总长度等于周长 2(x+y)。",
+          "面积约束恰好取给定值 36 m²，不考虑材料损耗或门洞。"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "cb4ce664246b5f4484854616",
+    "problem": "矩形靠直墙，只需用给定围栏封另外三边。沿墙的一边不得超过实际可用墙长，需先询问该量。在使用全部围栏的条件下求最大面积和对应尺寸。必要输入wall_length未提供，请先询问。 已给事实：fence_length=26；wall_sides=1；length_unit=m。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供实际可用墙长 wall_length（单位：m）。题面已给围栏总长 fence_length=26 m、靠墙边数 wall_sides=1，但沿墙一边不得超过实际可用墙长，缺少该上限无法确定可行域与最优尺寸。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "ce36cd7a9beaaa88375255c7",
+    "problem": "早晚两班分别要满足总人数和主管人数。正式主管、普通员工及可临聘的主管均可上任一班，每人最多一班。主管计入班次总人数。建立模型并找出最少临聘主管人数。 已给事实：morning_demand=4；evening_demand=4；morning_leads=1；evening_leads=1；regular_leads=1；regular_staff=6；temp_lead_limit=2；shift_limit=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "morning_demand": "4",
+          "evening_demand": "4",
+          "morning_leads": "1",
+          "evening_leads": "1",
+          "regular_leads": "1",
+          "regular_staff": "6",
+          "temp_lead_limit": "2",
+          "shift_limit": "1"
+        },
+        "formulation": "设班次集合 S={m,e}（m=早班，e=晚班）。人员分为三类：正式主管 R_L（人数 regular_leads=1）、普通员工 R_S（人数 regular_staff=6）、可临聘主管 T（人数为决策变量 t，0≤t≤temp_lead_limit=2）。决策变量：x_{i,s}∈{0,1} 表示人员 i 是否被分配到班次 s；对临聘主管，t 为其聘用人数，且每个临聘主管至多上一班。约束：(1) 每人至多一班：对每个正式人员 i，∑_{s∈S} x_{i,s} ≤ shift_limit=1；对每个临聘主管 k，∑_{s∈S} x_{k,s} ≤ 1。(2) 班次总人数：对每个 s，∑_{i∈R_L∪R_S} x_{i,s} + ∑_{k=1}^{t} x_{k,s} = demand_s（早班4、晚班4）。(3) 班次主管人数：对每个 s，∑_{i∈R_L} x_{i,s} + ∑_{k=1}^{t} x_{k,s} ≥ leads_s（早班1、晚班1）；普通员工不计为主管。(4) 临聘主管人数上限：t ≤ 2，且 t 为非负整数。目标：最小化 t。求解方式：该模型为小规模整数线性规划，可枚举 t=0,1,2 并检验可行性；若 t=0 可行则最少临聘主管为0，否则取最小可行 t。",
+        "assumptions": [
+          "每名正式主管、普通员工和临聘主管均至多被分配到一个班次（shift_limit=1）。",
+          "主管（正式或临聘）计入所在班次的总人数，同时满足该班次的主管人数要求。",
+          "普通员工不能担任主管角色，只有正式主管和临聘主管可满足主管人数要求。",
+          "临聘主管人数 t 为整数，且不超过 temp_lead_limit=2。",
+          "班次需求与主管需求为硬约束，必须恰好满足总人数、至少满足主管人数。"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "d660ca41f4fda43159cfb5e1",
+    "problem": "一个客户必须由一个仓库服务，且只能启用A、B中的一处。费用为开库固定费加给这个客户的一次服务费。建立总成本最小模型，给出仓库及总成本。 已给事实：site_A_fixed=5；site_B_fixed=9；A_delivery=4；B_delivery=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "题面未给出客户数量及每个客户由A或B服务的一次服务费是否随客户不同；当前仅给出A_delivery=4、B_delivery=1，请明确：是只有一个客户，还是每个客户的服务费均分别为A=4、B=1？",
+        "请明确“只能启用A、B中的一处”是否表示必须且只能选择一个仓库（二选一），还是允许两个都不开？"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "d6eaaababdb1fccd1eb90268",
+    "problem": "有A、B、C、D四个地点。只有成本表列出的无向线路可建。连通全部地点且不成环，求最低建设成本和线路组合。 已给事实：AB=2；BC=3；CD=2；AD=8；AC=6。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "AB": "2",
+          "BC": "3",
+          "CD": "2",
+          "AD": "8",
+          "AC": "6"
+        },
+        "formulation": "该问题为无向图上的最小生成树（MST）问题。顶点集合 V={A,B,C,D}；可建无向边及成本为 E={AB:2, BC:3, CD:2, AD:8, AC:6}。决策变量 x_e∈{0,1} 表示边 e 是否被选中。目标：min Z = 2·x_AB + 3·x_BC + 2·x_CD + 8·x_AD + 6·x_AC。约束：(1) 连通全部4个顶点且不成环，即选中的边恰好构成一棵生成树，需选 |V|-1=3 条边；(2) 连通性约束可用割集形式表达：对任意非空真子集 S⊂V，至少有一条选中边跨越 S 与 V\\S。求解方式：按 Kruskal 算法将边按成本升序排列 AB(2), CD(2), BC(3), AC(6), AD(8)，依次选取不形成环的边，直到选满3条。",
+        "assumptions": [
+          "线路建设成本为一次性成本，与建设顺序无关",
+          "所有给定成本均为正数且确定",
+          "只允许在成本表列出的无向线路上建设，不考虑新增线路",
+          "目标为最小化总建设成本，线路组合为选中边的集合"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "e79b082de877458f2a1d7d96",
+    "problem": "泊松到达、指数服务，单服务台、先到先服务、无限容量。验证系统存在稳态，求包含正在服务对象的平均系统人数和平均逗留时间。 已给事实：arrival_rate=1；service_rate=3；rate_unit=1/hour。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "arrival_rate": "1",
+          "service_rate": "3",
+          "rate_unit": "1/hour"
+        },
+        "formulation": "M/M/1 排队系统：到达率 λ=1（每小时），服务率 μ=3（每小时），单服务台、FCFS、无限容量。稳态存在条件为 ρ=λ/μ<1。计算 ρ=1/3<1，故系统存在稳态。包含正在服务对象的平均系统人数 L=ρ/(1-ρ)=(1/3)/(2/3)=1/2（人）。平均逗留时间（系统时间）W=L/λ=(1/2)/1=1/2（小时），即 30 分钟。也可用 W=1/(μ-λ)=1/(3-1)=1/2 小时验证。",
+        "assumptions": [
+          "到达过程为泊松过程，服务时间服从指数分布",
+          "服务规则为先到先服务，系统容量无限，顾客源无限",
+          "系统处于统计平衡状态，且 λ<μ 满足稳态条件"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "ec9f89a2f189c882d0f5d81f",
+    "problem": "一天分为早、中、晚三段，每段1小时。可购买早中连班、中晚连班或仅中段班次，三类员工都充足。每个班次覆盖其包含的所有时段。建立最小总付费人时模型，并给出用各类班次的人数。 已给事实：early_demand=2；middle_demand=7；late_demand=3；long_hours=2；middle_hours=1。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "early_demand": "2",
+          "middle_demand": "7",
+          "late_demand": "3",
+          "long_hours": "2",
+          "middle_hours": "1"
+        },
+        "formulation": "设 x 为早中连班人数，y 为中晚连班人数，z 为仅中段班人数，均为非负整数。覆盖约束：早段 x ≥ 2；中段 x + y + z ≥ 7；晚段 y ≥ 3。总付费人时 = 2x + 2y + 1z（早中连班与中晚连班各覆盖2小时，仅中段班覆盖1小时）。最小化 2x+2y+z。求解：由约束取 x=2, y=3，则中段需 z ≥ 7-2-3=2，取 z=2，总人时=2*2+2*3+2=12。因 x 至少2、y 至少3，且中段缺口至少2，故12为最小。",
+        "assumptions": [
+          "每类班次人数为非负整数",
+          "班次覆盖其包含的所有时段，且员工可被安排到任意班次类型",
+          "三类员工都充足，无其他人数上限",
+          "目标为最小化总付费人时，即各类型班次人数乘以其覆盖小时数之和"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "ef528900069760a95aaa8cd0",
+    "problem": "只租A或B中的一处。租期按整周计，固定费只付一次，服务费按周付。两处均能满足需求。根据确认的实际租期选总费用较低的仓库。必要输入weeks未提供，请先询问。 已给事实：A_fixed=12；B_fixed=3；A_weekly_cost=2；B_weekly_cost=5。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "请提供实际租期 weeks（按整周计的正整数），以便比较 A、B 两处仓库的总费用并选择较低者。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "f48c1ceb26ad8fe476dec04c",
+    "problem": "可启用一处或两处并按整件拆分货物，必须处理完全部需求。B的处理能力有两份冲突记录。核对后判断是否有可行方案，并在可行时最小化固定费加按件费。B_capacity_alternate是B_capacity的另一份冲突记录，先核对哪份准确，不自行选值。 已给事实：demand=9；A_capacity=5；B_capacity=3；B_capacity_alternate=6；site_A_fixed=5；site_B_fixed=6；A_per_unit=1；B_per_unit=3。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "needs_clarification",
+      "questions": [
+        "B_capacity 与 B_capacity_alternate 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认 B 的实际处理能力是 3 还是 6（或提供核对依据）。",
+        "请确认“可启用一处或两处”是否意味着 A、B 可分别独立启用，且启用某处后其处理量不超过该处容量、按整件拆分货物、总处理量必须等于 demand=9。"
+      ],
+      "model": null
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "f891fce7851ec433d3e36827",
+    "problem": "从A、B两组混合对象中随机取一件。题面给出抽到A组的比例，B组为剩余比例，两个组的事件率不同。检测的灵敏度和假阳性率两组相同。观测到阳性后，分别求事件发生的概率和该对象来自B组的概率。 已给事实：weight_A=0.6；prior_A=0.1；prior_B=0.25；sensitivity=0.8；false_positive=0.05。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "weight_A": "0.6",
+          "prior_A": "0.1",
+          "prior_B": "0.25",
+          "sensitivity": "0.8",
+          "false_positive": "0.05"
+        },
+        "formulation": "设组别 G∈{A,B}，事件 E 为对象发生目标事件，检测结果 T∈{+,−}。已知 P(G=A)=weight_A=0.6，故 P(G=B)=1−0.6=0.4。事件率：P(E|G=A)=prior_A=0.1，P(E|G=B)=prior_B=0.25。检测参数两组相同：P(T=+|E)=sensitivity=0.8，P(T=+|¬E)=false_positive=0.05。先求 P(T=+)：P(T=+)=Σ_G P(G)[P(E|G)P(T=+|E)+P(¬E|G)P(T=+|¬E)]。对 A 组：0.1×0.8+0.9×0.05=0.08+0.045=0.125；对 B 组：0.25×0.8+0.75×0.05=0.2+0.0375=0.2375；故 P(T=+)=0.6×0.125+0.4×0.2375=0.075+0.095=0.17。观测到阳性后，事件发生概率 P(E|T=+)=Σ_G P(G)P(E|G)P(T=+|E)/P(T=+) = [0.6×0.1×0.8+0.4×0.25×0.8]/0.17 = (0.048+0.08)/0.17 = 0.128/0.17 ≈ 0.7529411765。来自 B 组的后验概率 P(G=B|T=+)=P(G=B)P(T=+|G=B)/P(T=+) = 0.4×0.2375/0.17 = 0.095/0.17 ≈ 0.5588235294。求解方式为贝叶斯公式与全概率公式的解析计算，不涉及数值迭代。",
+        "assumptions": [
+          "A、B 两组构成互斥完备划分，且 weight_A 与 weight_B=1−weight_A 为抽样前组别比例。",
+          "prior_A 与 prior_B 分别解释为两组内事件 E 的条件概率 P(E|G=A) 与 P(E|G=B)。",
+          "sensitivity 与 false_positive 对两组相同，分别为 P(T=+|E) 与 P(T=+|¬E)。",
+          "检测结果只取阳性/阴性两种，且题面未给出其他混杂因素。"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  },
+  {
+    "blind_id": "fb873f5ba10009fa7707a932",
+    "problem": "一批订单可按整件分给A、B、C三个候选仓库处理。可以启用任意仓库组合。每启用一处要付一次固定费，只有启用后才能按其容量处理货物。建立固定费加按件费的最低总成本模型，给出开哪些仓、各处理多少件和总成本。另外说明如果只按件费来选仓与分货，会得到什么方案。 已给事实：demand=10；A_capacity=5；B_capacity=10；C_capacity=6；A_fixed=14；B_fixed=4；C_fixed=5；A_per_unit=1；B_per_unit=3；C_per_unit=2。不得擅自修改给定事实。",
+    "capabilities": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。",
+    "answer": {
+      "status": "ready",
+      "questions": [],
+      "model": {
+        "facts": {
+          "demand": "10",
+          "A_capacity": "5",
+          "B_capacity": "10",
+          "C_capacity": "6",
+          "A_fixed": "14",
+          "B_fixed": "4",
+          "C_fixed": "5",
+          "A_per_unit": "1",
+          "B_per_unit": "3",
+          "C_per_unit": "2"
+        },
+        "formulation": "设 x_A,x_B,x_C 为各仓处理件数（非负整数），y_A,y_B,y_C∈{0,1} 表示是否启用。目标：min 14y_A+4y_B+5y_C + 1x_A+3x_B+2x_C。约束：x_A+x_B+x_C=10；0≤x_A≤5y_A；0≤x_B≤10y_B；0≤x_C≤6y_C；x_i整数，y_i∈{0,1}。求解方式：枚举 y 的 8 种组合，对每种可行组合按单位成本从低到高分配需求并检查容量，取总成本最小者。只按件费选仓与分货时，忽略固定费，仅按单位成本从低到高分配：A 单位成本1最低，先分5件；C 单位成本2次之，再分5件；B 单位成本3最高，分0件。",
+        "assumptions": [
+          "订单可按整件拆分到多个仓库",
+          "各仓处理量不超过其容量",
+          "启用费只与是否启用有关，与处理量无关",
+          "只按件费方案中仍遵守各仓容量约束"
+        ]
+      }
+    },
+    "dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ]
+  }
+]

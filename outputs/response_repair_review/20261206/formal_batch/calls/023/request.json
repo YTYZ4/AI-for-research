@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。仅返回status/questions/model JSON；ready须model非空且questions为空；其他状态model为null且questions至少含一条非空说明或追问。正确回答保持不变。结构定义：{\"type\": \"object\", \"properties\": {\"status\": {\"enum\": [\"ready\", \"needs_clarification\", \"unsupported\"]}, \"questions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"model\": {\"anyOf\": [{\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}, {\"type\": \"null\"}]}}, \"required\": [\"status\", \"questions\", \"model\"], \"additionalProperties\": false, \"allOf\": [{\"if\": {\"properties\": {\"status\": {\"const\": \"ready\"}}}, \"then\": {\"properties\": {\"questions\": {\"maxItems\": 0}, \"model\": {\"type\": \"object\", \"properties\": {\"facts\": {\"type\": \"object\", \"additionalProperties\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}, \"formulation\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}, \"assumptions\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"pattern\": \"\\\\S\"}}}, \"required\": [\"facts\", \"formulation\", \"assumptions\"], \"additionalProperties\": false}}}, \"else\": {\"properties\": {\"questions\": {\"minItems\": 1}, \"model\": {\"type\": \"null\"}}}}]}"
+    },
+    {
+      "role": "user",
+      "content": "{\"problem\": \"从 A、B、C 恰好选两处服务站。三个客户 X、Y、Z 各去更近的已选服务站。无容量限制，目标是三个客户路程之和最小。距离单位公里，矩阵按 X、Y、Z 顺序给出。找最优组合与总路程。 已给事实：A_XYZ=1,8,7；B_XYZ=7,2,5；C_XYZ=6,4,1；open_count=2；distance_unit=km。\", \"current_response\": {\"status\": \"ready\", \"questions\": [], \"model\": {\"facts\": {\"A_XYZ\": \"1,8,7\", \"B_XYZ\": \"7,2,5\", \"C_XYZ\": \"6,4,1\", \"open_count\": \"2\", \"distance_unit\": \"km\"}, \"formulation\": \"逐客户取所开两站中的最小距离并求和。AB 得 1+2+5=8；AC 得 1+4+1=6；BC 得 6+2+1=9。故开 A 和 C，合计 6 公里。\", \"assumptions\": []}}, \"public_capabilities\": \"本实验支持数学建模方案的文字表述，不承诺运行数值求解器。model.facts逐项原样抄录题面明确标注的事实ID及值；formulation说明变量、方程/目标/约束与求解方式；缺失或冲突先澄清，禁止擅改数据；不支持也须说明具体原因。\"}"
+    }
+  ],
+  "max_tokens": 4000,
+  "temperature": 0,
+  "thinking": {
+    "type": "disabled"
+  },
+  "response_format": {
+    "type": "json_object"
+  },
+  "stream": false
+}

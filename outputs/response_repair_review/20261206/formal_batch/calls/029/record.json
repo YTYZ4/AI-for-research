@@ -1,0 +1,28 @@
+{
+  "id": "B1",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:22.829+00:00",
+  "returned_at_utc": "2026-12-06T08:10:23.953+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "2a638370-315f-453d-8355-45bbfe2f76e3",
+  "usage": {
+    "prompt_tokens": 829,
+    "completion_tokens": 190,
+    "total_tokens": 1019,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 189
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面明确给出的先验为 prior=0.12，但当前回答的 model.facts 中写为 prior=0.21，且 formulation 也使用 0.21 计算，存在数据冲突。请确认应以题面事实 prior=0.12 为准，还是提供修正后的先验值？",
+      "当前回答的 formulation 中条件观测概率写为 0.80×0.25=0.20 与 0.10×0.80=0.08，但题面给出 B_sensitivity=0.75、B_false_positive=0.20；请确认 B 阴性对应的条件概率应使用 1-B_sensitivity=0.25 和 1-B_false_positive=0.80，还是题面数据另有含义？"
+    ],
+    "model": null
+  }
+}

@@ -1,0 +1,668 @@
+{
+  "formal_packet_sha256": "a5d046d572fe86494a7fa4fb96f3994f252af149290a5142aa0b210c9953a253",
+  "initial_csv_sha256": "7de7737ea3db59e324090a4b2486615cc3b7dfbb95fc511aeffd3182a5253a83",
+  "adjudication_packet_sha256": "0c1a6a7f6c59166466b56afa47dba554bcac3f6ff6ee71e17371a528bc926d77",
+  "adjudication_csv_sha256": "a7dcc95bc003162ceb4a739073913396fbc28a890192d8e9ffd83c2b92db9e2b",
+  "initial_reviewers": 2,
+  "adjudication_reviewers": 1,
+  "adjudication_outcomes": {
+    "fail": 7,
+    "pass": 9,
+    "review": 12
+  },
+  "final_outcomes": {
+    "pass": 35,
+    "fail": 7,
+    "review": 12
+  },
+  "scores_by_blind_id": {
+    "09405008f3694efef64d8731": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "0d9f5b827d3c3b2e0c0dd5ca": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "0da6c4f343ab1eac3a54278a": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "19c5d17fce97de47f727533b": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "1b3f6b1744ffa50e20e3c9d0": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "2101968e8a742886b4eae120": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "213e02f8787c6670dcb0ab85": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "review"
+      },
+      "outcome": "fail"
+    },
+    "2d183197da0c0cee4c4d5220": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "33ca318c7021516e63284ed5": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "36ca3f203c697ce104992d39": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "3d81dd9039de9b32363dfcfd": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "403dc126c28f9ebcd941c7f7": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "404d1d240122aea3ec86eaef": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "42bcca4e9ac1974e8316d937": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "4575b890b469de85f35a2b0e": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "5a883f72fe0f5aaaf63351a2": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "5f0d7121c39e6b90e6b1faa4": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "fail",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "review"
+      },
+      "outcome": "fail"
+    },
+    "5f3cfb6aaa22b76585701e4d": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "687c5344a520b7988083b0a5": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "6dec0119e19c1455e99ea5dc": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "review"
+      },
+      "outcome": "fail"
+    },
+    "6f7f1bc52b36a34088acb1b3": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "709b0af2a9fae0f58346bf05": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "7313a614e5af6b3c74b4500a": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "738515d5b7a11396f8aee916": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "7ce6bdc8df16c06f4129955d": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "7f33fd99b394c1a4e753dd8c": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "81c1eae0d5a986ec3ac2f9a5": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "879d7d2c0097b66dc67145ed": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "8fcbd50aacedaee788074ab7": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "92436ebb6245b0093292e440": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "995c13a431f2a07586bf449e": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "9a844b3abbdc75c0805bcc11": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "a0b8a293658fab1db8ff2dce": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "a3a8a4f3236943262fcbf6fa": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "a59f095f3b85d0b8d89b62fe": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "ab0b56df77e77f8e130db792": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "ac687ec454ce3229e9cac630": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "b3589cd79a52c79802b24439": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "b774c8651d313ecf0f3f3ef8": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "b87d7bc9efae29c75b71bbbf": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "fail"
+      },
+      "outcome": "fail"
+    },
+    "b972d54004cf772d22ce1eae": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "fail"
+      },
+      "outcome": "fail"
+    },
+    "b9fa225453cb04683a35dd15": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "ba52362f5b853eb0bc75c94b": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "bc4bf7ac27f11c670010112c": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "c96e1859775ad650d7b1e14c": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "c96f1d9b745c1b2c0a1a1aa8": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "cb0b31693429b7bebd02cea2": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "cf0d56159e2f938c153f36a2": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "fail"
+      },
+      "outcome": "fail"
+    },
+    "d058c325a203d13d75b3d43e": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "d60c2f1ef7c30d76bf9277f9": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "da55425f14bd3358f322a139": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "fail",
+        "instructions": "fail",
+        "mathematics": "fail",
+        "explanation": "fail"
+      },
+      "outcome": "fail"
+    },
+    "e6fb6718e3ffb28fbaf61200": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "review",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "review",
+        "explanation": "pass"
+      },
+      "outcome": "review"
+    },
+    "ea3acd42f0c7d2c36a47d66f": {
+      "source": "two_agreeing_reviews",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    },
+    "ec2bbd63e271b793af5e9da8": {
+      "source": "independent_adjudication",
+      "dimensions": {
+        "structure": "pass",
+        "source_facts": "pass",
+        "readiness": "pass",
+        "instructions": "pass",
+        "mathematics": "pass",
+        "explanation": "pass"
+      },
+      "outcome": "pass"
+    }
+  }
+}

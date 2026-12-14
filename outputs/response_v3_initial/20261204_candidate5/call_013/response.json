@@ -1,0 +1,28 @@
+{
+  "id": "515b6b1c-af6c-46b9-ac59-5eeb82329e7c",
+  "object": "chat.completion",
+  "created": 1796314813,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"demand\":\"10\",\"A_capacity\":\"5\",\"B_capacity\":\"10\",\"C_capacity\":\"6\",\"A_fixed\":\"14\",\"B_fixed\":\"4\",\"C_fixed\":\"5\",\"A_per_unit\":\"1\",\"B_per_unit\":\"3\",\"C_per_unit\":\"2\"},\"formulation\":\"设 x_A,x_B,x_C 为各仓处理件数（非负整数），y_A,y_B,y_C∈{0,1} 表示是否启用。目标：min 14y_A+4y_B+5y_C + 1x_A+3x_B+2x_C。约束：x_A+x_B+x_C=10；0≤x_A≤5y_A；0≤x_B≤10y_B；0≤x_C≤6y_C；x_i整数，y_i∈{0,1}。求解方式：枚举 y 的 8 种组合，对每种可行组合按单位成本从低到高分配需求并检查容量，取总成本最小者。只按件费选仓与分货时，忽略固定费，仅按单位成本从低到高分配：A 单位成本1最低，先分5件；C 单位成本2次之，再分5件；B 单位成本3最高，分0件。\",\"assumptions\":[\"订单可按整件拆分到多个仓库\",\"各仓处理量不超过其容量\",\"启用费只与是否启用有关，与处理量无关\",\"只按件费方案中仍遵守各仓容量约束\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 648,
+    "completion_tokens": 338,
+    "total_tokens": 986,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 392
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,99 @@
+{
+  "question_bank_sha256": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+  "family_review_packet_sha256": "36157bfb1c1f4f54cae6111cf0241465acaca1caad587c6c25b4c387433941a3",
+  "review_csv_sha256": "008b9f91b0446741bb4f723fd2a6d8a11d5bd954c048fbbd61e428fb28a13fdb",
+  "reviews": 2,
+  "votes": 12,
+  "matched_previous_reviewers": true,
+  "two_independence_declarations": true,
+  "families": [
+    {
+      "family_id": "H_STAFF",
+      "number": 1,
+      "topic": "人员排班与匹配",
+      "counts": {
+        "确认独立": 1,
+        "存在同构": 1
+      },
+      "adjudication_required": true
+    },
+    {
+      "family_id": "H_FACILITY",
+      "number": 2,
+      "topic": "仓库选址",
+      "counts": {
+        "确认独立": 1,
+        "存在同构": 1
+      },
+      "adjudication_required": true
+    },
+    {
+      "family_id": "H_TREE",
+      "number": 3,
+      "topic": "最小生成树",
+      "counts": {
+        "确认独立": 2
+      },
+      "adjudication_required": false
+    },
+    {
+      "family_id": "H_BAYES",
+      "number": 4,
+      "topic": "检测概率",
+      "counts": {
+        "确认独立": 2
+      },
+      "adjudication_required": false
+    },
+    {
+      "family_id": "H_QUEUE",
+      "number": 5,
+      "topic": "单服务台排队",
+      "counts": {
+        "确认独立": 2
+      },
+      "adjudication_required": false
+    },
+    {
+      "family_id": "H_GEOMETRY",
+      "number": 6,
+      "topic": "矩形约束极值",
+      "counts": {
+        "确认独立": 2
+      },
+      "adjudication_required": false
+    }
+  ],
+  "technical_cross_check": {
+    "H_STAFF_03": {
+      "eligible_for_morning": 3,
+      "morning_demand": 5,
+      "feasible": false,
+      "equivalent_formulation": "integer transportation feasibility with eligibility encoded through allowed routes"
+    },
+    "H_FACILITY_03": {
+      "open_both_for_every_feasible_allocation": true,
+      "feasible_allocations": [
+        {
+          "A": 2,
+          "B": 5,
+          "cost": 28
+        },
+        {
+          "A": 3,
+          "B": 4,
+          "cost": 26
+        },
+        {
+          "A": 4,
+          "B": 3,
+          "cost": 24
+        }
+      ],
+      "equivalent_after_fixing_activations": "fixed-cost constant plus the transportation allocation objective"
+    }
+  },
+  "official_family_review_passed": false,
+  "paid_requests_dispatched": 0,
+  "next_evidence": "independent adjudication of H_STAFF and H_FACILITY"
+}

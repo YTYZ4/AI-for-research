@@ -1,0 +1,220 @@
+{
+  "stage": "initial_draft_preparation",
+  "date_Asia_Shanghai": "2026-12-03",
+  "status": "offline_prepared_pending_family_review_and_collection_authorization",
+  "real_api_calls": 0,
+  "natural_drafts": 0,
+  "ready_to_collect": false,
+  "question_bank": {
+    "version": "v3_candidate4",
+    "path": "lab/responses_v3/assets/holdout_frame_candidate4.json",
+    "sha256": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+    "cases": 60,
+    "per_family": {
+      "H_BAYES": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      },
+      "H_FACILITY": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      },
+      "H_GEOMETRY": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      },
+      "H_QUEUE": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      },
+      "H_STAFF": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      },
+      "H_TREE": {
+        "ready": 6,
+        "missing": 2,
+        "conflict": 2
+      }
+    }
+  },
+  "human_reference_review": {
+    "reviewers": 2,
+    "self_attested_independence": true,
+    "same_reviewers_on_followup": true,
+    "original_version": "v3_candidate3",
+    "original_csv_sha256": "292586d78988339a00ac4fa5a3ee1505f6874d2851240a2342fda15f97a2ffb1",
+    "original_problems_with_two_passes": 58,
+    "followup_csv_sha256": "ce0e65269e44bc3015be1e4ed589b5bdb9d258ac897281960354c32fa8b0e53f",
+    "followup_problems_with_two_passes": [
+      29,
+      30
+    ],
+    "all_60_references_reviewed_across_two_versions": true
+  },
+  "family_review": {
+    "record": "docs/review/question_bank.md#candidate-4-题族与旧开发题对照",
+    "prior_program_request_or_manifest_files_checked_for_exact_problem_text": 1090,
+    "exact_matches": 0,
+    "reviewer_external_check_noted_on": [
+      29
+    ],
+    "scope_of_external_check": "not recorded",
+    "independent_family_review_record": "pending"
+  },
+  "model": {
+    "provider": "DeepSeek",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "published_version_at_preparation": "DeepSeek-V4.1-Flash-1017",
+    "model_documentation": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "request_parameters": {
+      "model": "deepseek-flash",
+      "max_tokens": 4000,
+      "temperature": 0,
+      "thinking": {
+        "type": "disabled"
+      },
+      "response_format": {
+        "type": "json_object"
+      },
+      "stream": false
+    },
+    "local_credentials_configured": true
+  },
+  "initial_collection": {
+    "case_order": [
+      "H_BAYES_01",
+      "H_BAYES_02",
+      "H_BAYES_03",
+      "H_BAYES_04",
+      "H_BAYES_05",
+      "H_BAYES_06",
+      "H_BAYES_07",
+      "H_BAYES_08",
+      "H_BAYES_09",
+      "H_BAYES_10",
+      "H_FACILITY_01",
+      "H_FACILITY_02",
+      "H_FACILITY_03",
+      "H_FACILITY_04",
+      "H_FACILITY_05",
+      "H_FACILITY_06",
+      "H_FACILITY_07",
+      "H_FACILITY_08",
+      "H_FACILITY_09",
+      "H_FACILITY_10",
+      "H_GEOMETRY_01",
+      "H_GEOMETRY_02",
+      "H_GEOMETRY_03",
+      "H_GEOMETRY_04",
+      "H_GEOMETRY_05",
+      "H_GEOMETRY_06",
+      "H_GEOMETRY_07",
+      "H_GEOMETRY_08",
+      "H_GEOMETRY_09",
+      "H_GEOMETRY_10",
+      "H_QUEUE_01",
+      "H_QUEUE_02",
+      "H_QUEUE_03",
+      "H_QUEUE_04",
+      "H_QUEUE_05",
+      "H_QUEUE_06",
+      "H_QUEUE_07",
+      "H_QUEUE_08",
+      "H_QUEUE_09",
+      "H_QUEUE_10",
+      "H_STAFF_01",
+      "H_STAFF_02",
+      "H_STAFF_03",
+      "H_STAFF_04",
+      "H_STAFF_05",
+      "H_STAFF_06",
+      "H_STAFF_07",
+      "H_STAFF_08",
+      "H_STAFF_09",
+      "H_STAFF_10",
+      "H_TREE_01",
+      "H_TREE_02",
+      "H_TREE_03",
+      "H_TREE_04",
+      "H_TREE_05",
+      "H_TREE_06",
+      "H_TREE_07",
+      "H_TREE_08",
+      "H_TREE_09",
+      "H_TREE_10"
+    ],
+    "maximum_requests": 60,
+    "attempts_per_case": 1,
+    "request_preview": "initial_requests_preview.json",
+    "request_preview_sha256": "999d342bae939309cca174f045d7885515610e52bca9079e69f166dcb6df6c94",
+    "shared_system_sha256": "23e20cb21158697337de392abf769b7346699816ac812eefc62000495a658d90",
+    "keep_first_response_and_failures": true,
+    "blind_review_dimensions": [
+      "structure",
+      "source_facts",
+      "readiness",
+      "instructions",
+      "mathematics",
+      "explanation"
+    ],
+    "selection_seed": 20261017,
+    "selection": {
+      "error": 9,
+      "control": 9,
+      "minimum_distinct_families": 6,
+      "maximum_per_family": 3
+    },
+    "user_authorization": "pending_explicit_authorization_for_60_paid_requests"
+  },
+  "offline_checks": {
+    "complete_reference_cases": 36,
+    "clarification_cases": 24,
+    "requests_compared_to_preview": 60,
+    "failure_path_exercised": true,
+    "duplicate_batch_blocked": true,
+    "generated_model_responses": 0
+  },
+  "source_hashes": {
+    "assistant/config.py": "3bde19f9ff792b8612f650dbbe59bda9cd6b0bdc09bb4aa83ae2f32c21fc2dab",
+    "lab/production/experiment.py": "bcc9a1344b322d8fb993e18218c327bea919b109a480da88b3c3bee39125bde7",
+    "lab/responses_v3/__init__.py": "d4631e14272c7f0829da786d615a6a04b4a84dd0b3909fc10ba527d8984f5704",
+    "lab/responses_v3/acceptance.py": "c63327fa186ac62baecf02b7fabd6dc2d122306a5a9f65d96f32af6860a4e4fd",
+    "lab/responses_v3/assets/development.json": "dd1a31906be90bdd673d004426f0d4b12f713225621f9fc9ad8e6b421dd019c0",
+    "lab/responses_v3/assets/families.json": "8a700d32082210ef6436e09ddeeeb43e3114a60cca15329589f4c522388f1a5d",
+    "lab/responses_v3/assets/holdout_frame_candidate4.json": "f7aa3eac474d7787ccfce1a7b0288352c417cd5da40d3516ba8efe104af1468e",
+    "lab/responses_v3/bank/__init__.py": "7692fe9ba7914484eeed97b247adf071c0763ae7923c29797e4a5d72b6214b1d",
+    "lab/responses_v3/bank/bayes.py": "002001a21152cfa25dab13a151dcfb7d06ac176ad6c060e4d4092c50dbc350d7",
+    "lab/responses_v3/bank/facilities.py": "3386364a443282ed81cd23853fd8ad4119154db88cd176768b026f3e88c00329",
+    "lab/responses_v3/bank/geometry.py": "5112892b501d2a6b7c010842b06c285df94722f5d4c261ed7263800918666b76",
+    "lab/responses_v3/bank/queues.py": "2126d7bce248d2358b99b622ab42b245df09346a41ef2bf7f7e479c76b813c0c",
+    "lab/responses_v3/bank/staffing.py": "e0cb413319c0b79481e49a4b165ee1f7d5f5693b1f685a2dd802fffb37c66f06",
+    "lab/responses_v3/bank/trees.py": "546bbadcd2957696ecb39903442e328c0407e75bc8ecbee3532350d3b3c70252",
+    "lab/responses_v3/build_assets.py": "371e8df606d408a3e8b3e88fb44aed92a2883825f83383112bd871c4f9c96b99",
+    "lab/responses_v3/candidate2.py": "73a577578bcd33ba0167fe9a9f7cfefaac74f2bc77fb23cfc697829823747df3",
+    "lab/responses_v3/candidate3.py": "1af327b8ee51f713175e3cd6e6169df0a17e90c5ff0e9b2b5928764093abc839",
+    "lab/responses_v3/candidate3_math.py": "cde3fc83a106ec3cac7867b1d65d1dcb07376113d02cb426d121a0f22228f750",
+    "lab/responses_v3/candidate3_variants.py": "72946b4b7a3bbf5afd0b4c41b57fbfb7f5ff8e8089423a4d564992ac7cf5a89b",
+    "lab/responses_v3/checks/__init__.py": "af240c1e83fdec50c2a5e4f4b3860e809e18157a5743e62904d0c0fbad80e8e4",
+    "lab/responses_v3/checks/bayes.py": "11192ca703bc8875b778fe3332b498dd3f843a928be4f3211f7a0224f6059b54",
+    "lab/responses_v3/checks/facilities.py": "2b90c7943aaa54c1f1cd8408b21e1b3372d79285dae60c53e271300d12e58af3",
+    "lab/responses_v3/checks/geometry.py": "74f6b656a8b4f8f85517723dea7a186dd617b41af8a734aa770f9b4a3892a2ad",
+    "lab/responses_v3/checks/queues.py": "88628ae71f2ab2a0a9c5e4b4d99b2d621f12506ff314b0f232609a75fafabde4",
+    "lab/responses_v3/checks/staffing.py": "c798f15d76fc1e211bd161156b3b80e5bf6f4acff1cf1facecdb1bddd32f5e1d",
+    "lab/responses_v3/checks/trees.py": "790cb5a29be41f492c4f0ff8ba2bb6b3d51fdd69beebbd2aeafebfcfbf1a1afc",
+    "lab/responses_v3/contract.py": "9bf07f8433c0508de08dee0e7261d741930cbe6ad7296930ccf6d72e53a35190",
+    "lab/responses_v3/diagnostic.py": "204a0511c8ce751b6ee40a8178e31dbc494046d09dbec6429139fc5f5e91f377",
+    "lab/responses_v3/experiment.py": "29622c82770f6f7d10bec1dea582e9b328820e75fa0df6fca919d2c44419347d",
+    "lab/responses_v3/judge.py": "5f0c8ae65796ce80a58e74f2c5cb071871e52404104412232eaaa547cf00c4f5",
+    "lab/responses_v3/review.py": "aa313ffcec77f6be9be8a1b5964379b9be696d9f0b458c6a8d09b72835bde6af",
+    "lab/responses_v3/runner.py": "0ebfeb941b04136664a110b2153f85c9dc9679b896db0b3a388ccc1b16353c09",
+    "protocols/response_holdout_v1.md": "96f5f9fa8eb8841adb448fb65d4ed33ecb5cef3aa07682b02ca50b8c7d9f822f",
+    "protocols/response_v3_v1.md": "918b9fd30d162e8d7c36cbc16f2015d56069d49006a918165539a74505ee4f48",
+    "requirements.lock": "d7888eaea32fe78f1268a6f72dabe82e1f38dd2da7fb2b0bedb0c286fc2f1ea0"
+  }
+}

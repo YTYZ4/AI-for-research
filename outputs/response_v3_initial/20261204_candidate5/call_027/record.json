@@ -1,0 +1,33 @@
+{
+  "id": "H_GEOMETRY_07",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供可用的整米周长（perimeter，单位：米）是多少？"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供可用的整米周长（perimeter，单位：米）是多少？"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 35,
+    "total_tokens": 602,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 311
+  },
+  "direct_corrections": 0
+}

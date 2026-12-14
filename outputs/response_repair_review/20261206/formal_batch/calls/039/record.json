@@ -1,0 +1,27 @@
+{
+  "id": "Q3",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:34.189+00:00",
+  "returned_at_utc": "2026-12-06T08:10:34.773+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "b65ec685-302b-4205-9997-f1695930b688",
+  "usage": {
+    "prompt_tokens": 705,
+    "completion_tokens": 62,
+    "total_tokens": 767,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 193
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供这台设备平均服务一位顾客所需时间，或等价的每小时平均服务人数（服务率 μ）。拿到服务率才能判断 M/M/1 队列是否稳定并计算稳定时的平均队列等候时间。"
+    ],
+    "model": null
+  }
+}

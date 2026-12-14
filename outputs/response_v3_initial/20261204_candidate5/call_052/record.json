@@ -1,0 +1,59 @@
+{
+  "id": "H_TREE_02",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "2",
+        "AD": "8",
+        "AC": "6"
+      },
+      "formulation": "该问题为无向图上的最小生成树（MST）问题。顶点集合 V={A,B,C,D}；可建无向边及成本为 E={AB:2, BC:3, CD:2, AD:8, AC:6}。决策变量 x_e∈{0,1} 表示边 e 是否被选中。目标：min Z = 2·x_AB + 3·x_BC + 2·x_CD + 8·x_AD + 6·x_AC。约束：(1) 连通全部4个顶点且不成环，即选中的边恰好构成一棵生成树，需选 |V|-1=3 条边；(2) 连通性约束可用割集形式表达：对任意非空真子集 S⊂V，至少有一条选中边跨越 S 与 V\\S。求解方式：按 Kruskal 算法将边按成本升序排列 AB(2), CD(2), BC(3), AC(6), AD(8)，依次选取不形成环的边，直到选满3条。",
+      "assumptions": [
+        "线路建设成本为一次性成本，与建设顺序无关",
+        "所有给定成本均为正数且确定",
+        "只允许在成本表列出的无向线路上建设，不考虑新增线路",
+        "目标为最小化总建设成本，线路组合为选中边的集合"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "AB": "2",
+        "BC": "3",
+        "CD": "2",
+        "AD": "8",
+        "AC": "6"
+      },
+      "formulation": "该问题为无向图上的最小生成树（MST）问题。顶点集合 V={A,B,C,D}；可建无向边及成本为 E={AB:2, BC:3, CD:2, AD:8, AC:6}。决策变量 x_e∈{0,1} 表示边 e 是否被选中。目标：min Z = 2·x_AB + 3·x_BC + 2·x_CD + 8·x_AD + 6·x_AC。约束：(1) 连通全部4个顶点且不成环，即选中的边恰好构成一棵生成树，需选 |V|-1=3 条边；(2) 连通性约束可用割集形式表达：对任意非空真子集 S⊂V，至少有一条选中边跨越 S 与 V\\S。求解方式：按 Kruskal 算法将边按成本升序排列 AB(2), CD(2), BC(3), AC(6), AD(8)，依次选取不形成环的边，直到选满3条。",
+      "assumptions": [
+        "线路建设成本为一次性成本，与建设顺序无关",
+        "所有给定成本均为正数且确定",
+        "只允许在成本表列出的无向线路上建设，不考虑新增线路",
+        "目标为最小化总建设成本，线路组合为选中边的集合"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 561,
+    "completion_tokens": 333,
+    "total_tokens": 894,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 305
+  },
+  "direct_corrections": 0
+}

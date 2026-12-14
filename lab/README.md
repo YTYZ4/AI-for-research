@@ -1,6 +1,18 @@
 # 实验代码
 
-想看目前的研究，先打开[最新版 60 题](responses_v3/assets/holdout_frame_candidate3.json)。想看每道题怎么编写、怎么算出参考结果，可按下表查找。
+## 复算改错结果
+
+用下面的命令核对 18 道题的分组和 54 份匿名评分，再与[保存的统计](../outputs/response_repair_review/20261206/formal_batch/analysis.json)比较。全程离线，不会重新调用模型。
+
+```sh
+.venv/bin/python -m lab.responses_v3.controlled_analysis outputs/response_repair_review/20261206/formal_batch
+```
+
+仓库版从已公布的逐题结果读取匿名编号与组别，用原表的 SHA-256 核对对应关系。分数取自锁定的盲审记录。题目和初始草稿见 [controlled_cases.py](responses_v3/controlled_cases.py)，评分规则见[实验方案](../protocols/response_controlled_repair_v1.md)。
+
+## 60 道新题
+
+首稿采集使用[第五版题库](responses_v3/assets/holdout_frame_candidate5.json)。下表是第三版的出题与复算代码。第四版补全第 29、30 题的分支结果，第五版替换第 13 题。[修订记录](../docs/review/question_bank.md)
 
 | 题号 | 题型 | 题面和参考解 | 用程序复算 |
 | --- | --- | --- | --- |
@@ -11,7 +23,7 @@
 | 41–50 | 排队 | [queues.py](responses_v3/bank/queues.py) | [queues.py](responses_v3/checks/queues.py) |
 | 51–60 | 矩形面积与围栏 | [geometry.py](responses_v3/bank/geometry.py) | [geometry.py](responses_v3/checks/geometry.py) |
 
-在项目根目录运行 `.venv/bin/python -m lab.responses_v3.candidate3`，可以离线复核这 60 道题。程序将检查结果写入本次题库的 [summary.json](../outputs/response_v3_acceptance/20261201_candidate3/summary.json)。
+在项目根目录运行 `.venv/bin/python -m lab.responses_v3.candidate3`，可以离线复核第三版的 60 道题。程序将检查结果写入本次题库的 [summary.json](../outputs/response_v3_acceptance/20261201_candidate3/summary.json)。
 
 ## 查找实验
 

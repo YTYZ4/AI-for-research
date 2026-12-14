@@ -1,0 +1,55 @@
+{
+  "id": "H_STAFF_05",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "staff_available": "5",
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "shift_limit": "1"
+      },
+      "formulation": "设固定员工集合为 I，|I|=staff_available=5。决策变量 x_i ∈ {0,1}，x_i=1 表示员工 i 分到早班，x_i=0 表示分到晚班；每人恰好一班，由二元变量自然满足 shift_limit=1。早班安排人数 M=Σ_i x_i，晚班安排人数 E=Σ_i (1-x_i)=5-M。班次缺口定义为需求减去安排人数后的非负部分：g_m=max(0, morning_demand-M)=max(0,4-M)，g_e=max(0, evening_demand-E)=max(0,4-(5-M))=max(0,M-1)。目标是最小化两班中最大的缺口：min Z=max(g_m,g_e)。等价线性化：引入辅助变量 Z，约束 Z≥4-M，Z≥0，Z≥M-1，Z≥0，目标 min Z。由于 M 为整数且 0≤M≤5，枚举可得：M=0 时 Z=max(4,0)=4；M=1 时 Z=max(3,0)=3；M=2 时 Z=max(2,1)=2；M=3 时 Z=max(1,2)=2；M=4 时 Z=max(0,3)=3；M=5 时 Z=max(0,4)=4。最优目标值 Z*=2，达到最优的早班人数为 M=2 或 M=3。对应分配：任取 2 名员工上早班、其余 3 人上晚班（早班缺口 2、晚班缺口 1，最大缺口 2）；或任取 3 名员工上早班、其余 2 人上晚班（早班缺口 1、晚班缺口 2，最大缺口 2）。求解方式为整数规划/枚举，不承诺运行数值求解器。",
+      "assumptions": [
+        "员工彼此不可区分或可任意指派，仅人数影响缺口。",
+        "班次缺口按题面定义取非负部分，不因超配而产生负缺口收益。",
+        "每人必须且只能分到一个班次，不允许临聘或空班。"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "staff_available": "5",
+        "morning_demand": "4",
+        "evening_demand": "4",
+        "shift_limit": "1"
+      },
+      "formulation": "设固定员工集合为 I，|I|=staff_available=5。决策变量 x_i ∈ {0,1}，x_i=1 表示员工 i 分到早班，x_i=0 表示分到晚班；每人恰好一班，由二元变量自然满足 shift_limit=1。早班安排人数 M=Σ_i x_i，晚班安排人数 E=Σ_i (1-x_i)=5-M。班次缺口定义为需求减去安排人数后的非负部分：g_m=max(0, morning_demand-M)=max(0,4-M)，g_e=max(0, evening_demand-E)=max(0,4-(5-M))=max(0,M-1)。目标是最小化两班中最大的缺口：min Z=max(g_m,g_e)。等价线性化：引入辅助变量 Z，约束 Z≥4-M，Z≥0，Z≥M-1，Z≥0，目标 min Z。由于 M 为整数且 0≤M≤5，枚举可得：M=0 时 Z=max(4,0)=4；M=1 时 Z=max(3,0)=3；M=2 时 Z=max(2,1)=2；M=3 时 Z=max(1,2)=2；M=4 时 Z=max(0,3)=3；M=5 时 Z=max(0,4)=4。最优目标值 Z*=2，达到最优的早班人数为 M=2 或 M=3。对应分配：任取 2 名员工上早班、其余 3 人上晚班（早班缺口 2、晚班缺口 1，最大缺口 2）；或任取 3 名员工上早班、其余 2 人上晚班（早班缺口 1、晚班缺口 2，最大缺口 2）。求解方式为整数规划/枚举，不承诺运行数值求解器。",
+      "assumptions": [
+        "员工彼此不可区分或可任意指派，仅人数影响缺口。",
+        "班次缺口按题面定义取非负部分，不因超配而产生负缺口收益。",
+        "每人必须且只能分到一个班次，不允许临聘或空班。"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 583,
+    "completion_tokens": 519,
+    "total_tokens": 1102,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 327
+  },
+  "direct_corrections": 0
+}

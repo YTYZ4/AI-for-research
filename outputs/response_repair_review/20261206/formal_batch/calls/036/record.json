@@ -1,0 +1,28 @@
+{
+  "id": "F1",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:31.844+00:00",
+  "returned_at_utc": "2026-12-06T08:10:32.841+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "459f2c5e-7893-465d-a01d-e672a0e33092",
+  "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 137,
+    "total_tokens": 982,
+    "prompt_tokens_details": {
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 205
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面事实 A_cold=8，但 current_response 的 model.facts 写成 A_cold=18，存在数据冲突；请确认 A 的冷链位容量应为 8 还是 18？",
+      "若 A_cold=8，则 A 无法容纳 12 箱冷链货，只有 B 可行，最低固定费用为 160 元并选 B；若 A_cold=18，则 A、B 均可行，最低固定费用为 120 元并选 A。请确认采用哪组数据？"
+    ],
+    "model": null
+  }
+}

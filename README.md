@@ -1,11 +1,32 @@
 # 数学建模助手
 
-把一道文字题转成数学模型，在本地求解，再逐项检查答案。命令行助手支持生产与运输、曲线拟合、动态系统和图网络中的基础题型。
+把文字题转成数学模型，在本地求解并逐项检查答案。支持生产与运输、曲线拟合、动态系统和图网络中的基础题型。
 
-## 最近做出了什么
+**想直接试试？** 下载项目后双击 [classroom/intro.html](classroom/intro.html)，就能做 4 道找错练习。完整课堂有 18 道练习，还能调整工时、原料和利润，观察最优排产方案怎么变。[课堂使用说明](classroom/README.md)
 
-- **做了三组改错实验。** 给 AI 同样的 9 份错误初稿，让它自己检查，修好了 1 份。给它一张原题条件表，修好了 8 份。再让程序指出具体错误，修好了 9 份。另有 9 份正确初稿作对照，未观察到改错。程序多修好 1 份的结果还要在新题上验证。[实验结果](docs/response_v2_results.md)
-- **准备了 60 道新题。** 涵盖排班、选址、生成树、检测概率、排队和几何。36 道有完整条件，24 道需要补充或核对信息。已经用程序核对参考解和待澄清的条件，正式实验还在等独立审阅。[阶段报告](docs/progress.md) · [题库](lab/responses_v3/assets/holdout_frame_candidate3.json)
+## 最近进展
+
+更新至 2026 年 12 月 14 日
+
+- **60 道新题已完成首轮评审。** 47 份首稿确认答对，12 份待复核，1 份解析失败。没有确认答错的首稿，没凑齐原计划需要的 9 份错答，后续 324 次改错实验未启动。[题库](lab/responses_v3/assets/holdout_frame_candidate5.json) · [评审结果](outputs/response_v3_initial/20261204_candidate5/blind_review/final_review_summary.json)
+- **另做了 18 道题的改错对照。** 对同样 9 份人工写错的答案，AI 自查修对 3 份，给原题条件表修对 9 份，再加程序诊断修对 5 份。另有 9 份正确答案作对照，三组各有 6 份确认保留正确，3 份待复核。结果只适用于这批题。[实验报告](docs/progress.md#受控修复实验最终结果) · [逐题统计](outputs/response_repair_review/20261206/formal_batch/analysis.json)
+- **课堂版已上线试用。** 可以对话建模、找错、做排产实验，也能下载后离线练习。[在线课堂](https://math.yagsmm.cn/) · [部署和实测记录](docs/progress.md#数学建模课堂)
+
+## 文件树
+
+```text
+AIforResearch/
+├── assistant/    命令行助手
+├── classroom/    课堂网页、离线练习和部署脚本
+├── examples/     示例题和数据
+├── lab/          题库、实验代码和统计
+├── protocols/    实验方案和评分规则
+├── outputs/      实验记录，按批次保存
+├── docs/         进展、报告和历史文档
+├── evaluation/   评测程序
+├── tests/        自动化测试
+└── archive/      早期图像项目归档
+```
 
 ## 跑一次演示
 
@@ -42,4 +63,5 @@ python3.13 -m venv .venv
 
 ```bash
 .venv/bin/python -m unittest discover -s tests -q
+.venv/bin/python -m unittest classroom.test_classroom -q
 ```

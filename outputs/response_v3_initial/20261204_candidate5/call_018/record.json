@@ -1,0 +1,33 @@
+{
+  "id": "H_FACILITY_08",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供西区的实际需求量 west_demand（数值），以便在预算只允许启用一处、A只覆盖东区、B只覆盖西区的条件下比较覆盖需求并选址。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "请提供西区的实际需求量 west_demand（数值），以便在预算只允许启用一处、A只覆盖东区、B只覆盖西区的条件下比较覆盖需求并选址。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 587,
+    "completion_tokens": 55,
+    "total_tokens": 642,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 331
+  },
+  "direct_corrections": 0
+}

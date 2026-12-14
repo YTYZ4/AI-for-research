@@ -1,0 +1,28 @@
+{
+  "id": "40338bcb-6343-4e5c-9ad7-0eb3c15aac66",
+  "object": "chat.completion",
+  "created": 1796314818,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"budget\":\"6\",\"A_fixed\":\"5\",\"B_fixed\":\"6\",\"C_fixed\":\"8\",\"A_east\":\"1\",\"A_west\":\"8\",\"B_east\":\"5\",\"B_west\":\"5\",\"C_east\":\"1\",\"C_west\":\"3\"},\"formulation\":\"决策变量 x_j ∈ {0,1} 表示是否启用仓库 j∈{A,B,C}，约束为恰好启用一处：Σ_j x_j = 1；预算约束：Σ_j fixed_j x_j ≤ budget。对每个候选仓库 j，其到两地区的最大距离为 d_j = max(east_j, west_j)。目标是在满足预算的候选中最小化该最大距离：min Σ_j d_j x_j。求解方式为枚举可行候选并比较 d_j：A 固定费 5≤6 可行，d_A=max(1,8)=8；B 固定费 6≤6 可行，d_B=max(5,5)=5；C 固定费 8>6 不可行。可行候选为 A、B，最小最远距离为 min(8,5)=5，选择仓库 B。\",\"assumptions\":[\"距离以公里计，且两地区到仓库的距离按给定数值直接使用。\",\"只启用一处仓库，且该仓库同时服务两地区。\",\"固定费与预算单位一致，预算约束为固定费不超过 6。\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 314,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 354
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

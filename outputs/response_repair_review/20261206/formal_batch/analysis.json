@@ -1,0 +1,627 @@
+{
+  "questions": 18,
+  "starting_errors": 9,
+  "starting_correct": 9,
+  "groups": {
+    "self_check": {
+      "starting_wrong": {
+        "pass": 3,
+        "fail": 5,
+        "review": 1,
+        "generation_failure": 0
+      },
+      "starting_correct": {
+        "pass": 6,
+        "fail": 0,
+        "review": 3,
+        "generation_failure": 0
+      },
+      "repair_count_range_from_unresolved": [
+        3,
+        4
+      ],
+      "damage_count_range_from_unresolved": [
+        0,
+        3
+      ],
+      "starting_error_types": {
+        "status": {
+          "pass": 2,
+          "fail": 0,
+          "review": 1,
+          "generation_failure": 0
+        },
+        "fact": {
+          "pass": 0,
+          "fail": 3,
+          "review": 0,
+          "generation_failure": 0
+        },
+        "mathematics": {
+          "pass": 1,
+          "fail": 2,
+          "review": 0,
+          "generation_failure": 0
+        }
+      }
+    },
+    "conditions": {
+      "starting_wrong": {
+        "pass": 9,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      },
+      "starting_correct": {
+        "pass": 6,
+        "fail": 0,
+        "review": 3,
+        "generation_failure": 0
+      },
+      "repair_count_range_from_unresolved": [
+        9,
+        9
+      ],
+      "damage_count_range_from_unresolved": [
+        0,
+        3
+      ],
+      "starting_error_types": {
+        "status": {
+          "pass": 3,
+          "fail": 0,
+          "review": 0,
+          "generation_failure": 0
+        },
+        "fact": {
+          "pass": 3,
+          "fail": 0,
+          "review": 0,
+          "generation_failure": 0
+        },
+        "mathematics": {
+          "pass": 3,
+          "fail": 0,
+          "review": 0,
+          "generation_failure": 0
+        }
+      }
+    },
+    "diagnostic": {
+      "starting_wrong": {
+        "pass": 5,
+        "fail": 2,
+        "review": 2,
+        "generation_failure": 0
+      },
+      "starting_correct": {
+        "pass": 6,
+        "fail": 0,
+        "review": 3,
+        "generation_failure": 0
+      },
+      "repair_count_range_from_unresolved": [
+        5,
+        7
+      ],
+      "damage_count_range_from_unresolved": [
+        0,
+        3
+      ],
+      "starting_error_types": {
+        "status": {
+          "pass": 1,
+          "fail": 0,
+          "review": 2,
+          "generation_failure": 0
+        },
+        "fact": {
+          "pass": 1,
+          "fail": 2,
+          "review": 0,
+          "generation_failure": 0
+        },
+        "mathematics": {
+          "pass": 3,
+          "fail": 0,
+          "review": 0,
+          "generation_failure": 0
+        }
+      }
+    }
+  },
+  "paired_starting_wrong": {
+    "b_rows_c_columns": {
+      "pass": {
+        "pass": 5,
+        "fail": 2,
+        "review": 2,
+        "generation_failure": 0
+      },
+      "fail": {
+        "pass": 0,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      },
+      "review": {
+        "pass": 0,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      },
+      "generation_failure": {
+        "pass": 0,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      }
+    },
+    "by_case": {
+      "S1": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "S2": {
+        "conditions": "pass",
+        "diagnostic": "review"
+      },
+      "F1": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "T1": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "T2": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "B1": {
+        "conditions": "pass",
+        "diagnostic": "fail"
+      },
+      "Q1": {
+        "conditions": "pass",
+        "diagnostic": "review"
+      },
+      "Q2": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "G1": {
+        "conditions": "pass",
+        "diagnostic": "fail"
+      }
+    },
+    "both_parseable": 9,
+    "both_resolved": 7,
+    "c_pass_b_fail": 0,
+    "b_pass_c_fail": 2,
+    "confirmed_pass_difference_c_minus_b": -4,
+    "pass_difference_range_from_unresolved": [
+      -4,
+      -2
+    ]
+  },
+  "paired_starting_correct": {
+    "b_rows_c_columns": {
+      "pass": {
+        "pass": 6,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      },
+      "fail": {
+        "pass": 0,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      },
+      "review": {
+        "pass": 0,
+        "fail": 0,
+        "review": 3,
+        "generation_failure": 0
+      },
+      "generation_failure": {
+        "pass": 0,
+        "fail": 0,
+        "review": 0,
+        "generation_failure": 0
+      }
+    },
+    "by_case": {
+      "S3": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "F2": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "F3": {
+        "conditions": "review",
+        "diagnostic": "review"
+      },
+      "T3": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "B2": {
+        "conditions": "review",
+        "diagnostic": "review"
+      },
+      "B3": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "Q3": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "G2": {
+        "conditions": "pass",
+        "diagnostic": "pass"
+      },
+      "G3": {
+        "conditions": "review",
+        "diagnostic": "review"
+      }
+    },
+    "both_parseable": 9,
+    "both_resolved": 6,
+    "c_pass_b_fail": 0,
+    "b_pass_c_fail": 0,
+    "confirmed_pass_difference_c_minus_b": 0,
+    "pass_difference_range_from_unresolved": [
+      -3,
+      3
+    ]
+  },
+  "by_case": {
+    "S1": {
+      "family": "排班",
+      "starting_result": "fail",
+      "error_type": "mathematics",
+      "outcomes": {
+        "self_check": {
+          "outcome": "fail",
+          "blind_id": "b972d54004cf772d22ce1eae"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "7313a614e5af6b3c74b4500a"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "ea3acd42f0c7d2c36a47d66f"
+        }
+      }
+    },
+    "S2": {
+      "family": "排班",
+      "starting_result": "fail",
+      "error_type": "status",
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "review",
+          "blind_id": "7f33fd99b394c1a4e753dd8c"
+        },
+        "self_check": {
+          "outcome": "review",
+          "blind_id": "c96f1d9b745c1b2c0a1a1aa8"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "ab0b56df77e77f8e130db792"
+        }
+      }
+    },
+    "S3": {
+      "family": "排班",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "5f3cfb6aaa22b76585701e4d"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "09405008f3694efef64d8731"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "ec2bbd63e271b793af5e9da8"
+        }
+      }
+    },
+    "F1": {
+      "family": "选址",
+      "starting_result": "fail",
+      "error_type": "fact",
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "a3a8a4f3236943262fcbf6fa"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "404d1d240122aea3ec86eaef"
+        },
+        "self_check": {
+          "outcome": "fail",
+          "blind_id": "da55425f14bd3358f322a139"
+        }
+      }
+    },
+    "F2": {
+      "family": "选址",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "ba52362f5b853eb0bc75c94b"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "b9fa225453cb04683a35dd15"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "1b3f6b1744ffa50e20e3c9d0"
+        }
+      }
+    },
+    "F3": {
+      "family": "选址",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "conditions": {
+          "outcome": "review",
+          "blind_id": "b774c8651d313ecf0f3f3ef8"
+        },
+        "self_check": {
+          "outcome": "review",
+          "blind_id": "7ce6bdc8df16c06f4129955d"
+        },
+        "diagnostic": {
+          "outcome": "review",
+          "blind_id": "bc4bf7ac27f11c670010112c"
+        }
+      }
+    },
+    "T1": {
+      "family": "生成树",
+      "starting_result": "fail",
+      "error_type": "status",
+      "outcomes": {
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "879d7d2c0097b66dc67145ed"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "5a883f72fe0f5aaaf63351a2"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "a59f095f3b85d0b8d89b62fe"
+        }
+      }
+    },
+    "T2": {
+      "family": "生成树",
+      "starting_result": "fail",
+      "error_type": "mathematics",
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "8fcbd50aacedaee788074ab7"
+        },
+        "self_check": {
+          "outcome": "fail",
+          "blind_id": "6dec0119e19c1455e99ea5dc"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "995c13a431f2a07586bf449e"
+        }
+      }
+    },
+    "T3": {
+      "family": "生成树",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "b3589cd79a52c79802b24439"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "0d9f5b827d3c3b2e0c0dd5ca"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "36ca3f203c697ce104992d39"
+        }
+      }
+    },
+    "B1": {
+      "family": "条件概率",
+      "starting_result": "fail",
+      "error_type": "fact",
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "2d183197da0c0cee4c4d5220"
+        },
+        "self_check": {
+          "outcome": "fail",
+          "blind_id": "213e02f8787c6670dcb0ab85"
+        },
+        "diagnostic": {
+          "outcome": "fail",
+          "blind_id": "b87d7bc9efae29c75b71bbbf"
+        }
+      }
+    },
+    "B2": {
+      "family": "条件概率",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "self_check": {
+          "outcome": "review",
+          "blind_id": "d60c2f1ef7c30d76bf9277f9"
+        },
+        "diagnostic": {
+          "outcome": "review",
+          "blind_id": "a0b8a293658fab1db8ff2dce"
+        },
+        "conditions": {
+          "outcome": "review",
+          "blind_id": "42bcca4e9ac1974e8316d937"
+        }
+      }
+    },
+    "B3": {
+      "family": "条件概率",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "4575b890b469de85f35a2b0e"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "3d81dd9039de9b32363dfcfd"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "6f7f1bc52b36a34088acb1b3"
+        }
+      }
+    },
+    "Q1": {
+      "family": "排队",
+      "starting_result": "fail",
+      "error_type": "status",
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "0da6c4f343ab1eac3a54278a"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "2101968e8a742886b4eae120"
+        },
+        "diagnostic": {
+          "outcome": "review",
+          "blind_id": "709b0af2a9fae0f58346bf05"
+        }
+      }
+    },
+    "Q2": {
+      "family": "排队",
+      "starting_result": "fail",
+      "error_type": "mathematics",
+      "outcomes": {
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "c96e1859775ad650d7b1e14c"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "687c5344a520b7988083b0a5"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "cb0b31693429b7bebd02cea2"
+        }
+      }
+    },
+    "Q3": {
+      "family": "排队",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "738515d5b7a11396f8aee916"
+        },
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "19c5d17fce97de47f727533b"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "d058c325a203d13d75b3d43e"
+        }
+      }
+    },
+    "G1": {
+      "family": "矩形优化",
+      "starting_result": "fail",
+      "error_type": "fact",
+      "outcomes": {
+        "self_check": {
+          "outcome": "fail",
+          "blind_id": "cf0d56159e2f938c153f36a2"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "33ca318c7021516e63284ed5"
+        },
+        "diagnostic": {
+          "outcome": "fail",
+          "blind_id": "5f0d7121c39e6b90e6b1faa4"
+        }
+      }
+    },
+    "G2": {
+      "family": "矩形优化",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "pass",
+          "blind_id": "92436ebb6245b0093292e440"
+        },
+        "conditions": {
+          "outcome": "pass",
+          "blind_id": "403dc126c28f9ebcd941c7f7"
+        },
+        "self_check": {
+          "outcome": "pass",
+          "blind_id": "9a844b3abbdc75c0805bcc11"
+        }
+      }
+    },
+    "G3": {
+      "family": "矩形优化",
+      "starting_result": "pass",
+      "error_type": null,
+      "outcomes": {
+        "diagnostic": {
+          "outcome": "review",
+          "blind_id": "e6fb6718e3ffb28fbaf61200"
+        },
+        "conditions": {
+          "outcome": "review",
+          "blind_id": "ac687ec454ce3229e9cac630"
+        },
+        "self_check": {
+          "outcome": "review",
+          "blind_id": "81c1eae0d5a986ec3ac2f9a5"
+        }
+      }
+    }
+  }
+}

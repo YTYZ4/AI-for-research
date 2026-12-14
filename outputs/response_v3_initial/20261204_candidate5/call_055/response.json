@@ -1,0 +1,28 @@
+{
+  "id": "493828d8-238f-4f04-a4c9-a5f1df585f2f",
+  "object": "chat.completion",
+  "created": 1796314900,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"题面称“成本表所给的无向线路”，但事实中只给出了 AB、BC、CD、AD 四条边，未给出 AC、BD 等可能线路及其成本。请确认：该无向图是否仅包含这四条边（即图结构为 4 个顶点、4 条边的环 A-B-C-D-A），还是存在其他未列出的边？\",\"请明确“形成生成树”是否指在给定无向图中选取边构成一棵包含 A、B、C、D 四个顶点的生成树（即恰好 3 条边且连通无环）？\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 148,
+    "total_tokens": 712,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 308
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

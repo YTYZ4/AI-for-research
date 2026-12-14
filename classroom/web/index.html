@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数学建模课堂</title>
+<meta name="theme-color" content="#152f59">
+<link rel="icon" type="image/png" sizes="32x32" href="/modeling-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/modeling.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/modeling-180.png">
+<link rel="stylesheet" href="/katex.css">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<button id="shade" aria-label="收起侧栏"></button>
+<aside>
+<div class="brand"><img src="/modeling.svg" width="36" height="36" alt="">数学建模课堂</div>
+<button id="new" class="primary"><i data-icon="plus"></i>新建对话</button>
+<nav>
+<button data-page="chat"><i data-icon="chat"></i>对话建模</button>
+<button data-page="review"><i data-icon="book"></i>找错练习</button>
+<button data-page="lab"><i data-icon="sliders"></i>参数实验</button>
+</nav>
+<div class="caption">最近对话</div>
+<div id="history"></div>
+<div class="asideFoot"><button id="help"><i data-icon="help"></i>课堂指南</button><div id="model">正在读取本机配置…</div></div>
+</aside>
+<main>
+<header><button class="icon" id="menu" aria-label="展开侧栏"><i data-icon="menu"></i></button><b id="title">对话建模</b>
+<button class="export" id="export"><i data-icon="download"></i>导出学习单</button></header>
+<nav class="compact"><button data-page="chat">对话建模</button><button data-page="review">找错练习</button><button data-page="lab">参数实验</button></nav>
+<div id="work"><p class="muted">正在打开课堂…</p></div>
+</main>
+<dialog id="guide"><button class="icon close" aria-label="关闭"><i data-icon="x"></i></button>
+<h2>课堂指南</h2>
+<h3>对话建模</h3><p>先输入自己的题目，或选用示例。选择「分步引导」逐步构建模型，或切换到「完整解答」。在同一对话中可以继续补充条件。</p>
+<h3>找错练习 · 15 分钟</h3><p>用 3 分钟独立审阅 G1，提交理由。用 4 分钟对比归档回复，讨论模型为什么会多余追问。用 4 分钟同桌互评 G3，比较两道题中不同数据的来源。最后用 4 分钟独立完成 S2 并导出学习单。</p>
+<p>每题建议 3 分。判断原题条件、判断草稿、给出准确依据各 1 分。前两项由程序核对，文字依据交给教师评阅。</p>
+<h3>参数实验</h3><p>先预测限制 A 的产量后，哪种资源会有剩余。再点「A 最多 20 件」，比较最优解和利润变化，向助教提问。</p>
+<h3>数据与费用</h3>
+<p>对话和练习记录仅保存在当前浏览器标签页的会话中。导出仅包含当前模块。发送消息或请求 AI 点评时，相关内容将发往 DeepSeek。全站每天共享 120 次 AI 请求，北京时间零点重置。网站数据库仅记录日期和每日请求总次数。请勿输入身份信息或密钥。模型回复请自行复核。只核对答案、调整参数和查看归档无需调用模型。</p>
+</dialog>
+<dialog id="confirm"><h3>删除这条对话？</h3><p>删除后，本页将无法恢复该对话。</p><div class="row"><button class="close">取消</button><button id="remove" class="primary">确认删除</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

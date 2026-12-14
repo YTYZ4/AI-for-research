@@ -1,0 +1,28 @@
+{
+  "id": "6ad9c6e8-0a01-4f04-a0d1-e239910d537e",
+  "object": "chat.completion",
+  "created": 1796314807,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"false_positive 与 false_positive_alternate 是同一假阳性率的冲突记录（0.05 与 0.08），请确认哪一份准确（或说明两者各自的适用条件），以便确定用于计算预期假阳性对象数的唯一假阳性率。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 610,
+    "completion_tokens": 74,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 354
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,11 @@
+{
+  "evidence_source": "user_relayed_choices_in_conversation",
+  "date_Asia_Shanghai": "2026-12-04",
+  "question_bank_sha256": "41943b3099b2dc3a08e5d13d757710183f3e4bebd9815b957e88d6ed20696cf0",
+  "replacement_review_packet_sha256": "ae3819a344cf964be2226a46e39bd03589bfce032720ede217d9b77cbd55dd06",
+  "problem_number": 13,
+  "reported_confirmations": 2,
+  "reported_outcome": "确认通过",
+  "original_reviewer_records_verified": false,
+  "online_submissions_observed": 0
+}

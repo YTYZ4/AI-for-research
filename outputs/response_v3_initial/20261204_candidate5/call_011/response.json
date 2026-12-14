@@ -1,0 +1,28 @@
+{
+  "id": "06fc9817-6ab5-4e48-9154-d2efec1e604a",
+  "object": "chat.completion",
+  "created": 1796314809,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"题面未给出客户数量及每个客户由A或B服务的一次服务费是否随客户不同；当前仅给出A_delivery=4、B_delivery=1，请明确：是只有一个客户，还是每个客户的服务费均分别为A=4、B=1？\",\"请明确“只能启用A、B中的一处”是否表示必须且只能选择一个仓库（二选一），还是允许两个都不开？\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 575,
+    "completion_tokens": 109,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 319
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

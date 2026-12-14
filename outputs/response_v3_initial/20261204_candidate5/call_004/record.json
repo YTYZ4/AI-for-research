@@ -1,0 +1,57 @@
+{
+  "id": "H_BAYES_04",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "prior": "0.1",
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.1",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.05"
+      },
+      "formulation": "设事件发生为 H=1，未发生为 H=0。先验 P(H=1)=prior=0.1，P(H=0)=0.9。给定 H 后两次检测独立。观测为 A 阳性、B 阴性。灵敏度与假阳性率给出：P(A+|H=1)=sensitivity_A=0.8，P(A+|H=0)=false_positive_A=0.1；P(B+|H=1)=sensitivity_B=0.9，P(B+|H=0)=false_positive_B=0.05，因此 P(B-|H=1)=1-0.9=0.1，P(B-|H=0)=1-0.05=0.95。联合似然：P(A+,B-|H=1)=0.8*0.1=0.08；P(A+,B-|H=0)=0.1*0.95=0.095。后验概率 P(H=1|A+,B-)=[prior*P(A+,B-|H=1)]/[prior*P(A+,B-|H=1)+(1-prior)*P(A+,B-|H=0)]=0.1*0.08/(0.1*0.08+0.9*0.095)=0.008/(0.008+0.0855)=0.008/0.0935≈0.0855614973。求解方式为贝叶斯公式直接代数计算，不依赖数值求解器。",
+      "assumptions": [
+        "两次检测在给定事件状态后条件独立，题面已明确。",
+        "灵敏度与假阳性率分别对应 P(检测阳性|事件发生) 与 P(检测阳性|事件未发生)。",
+        "事件只有发生与未发生两种互斥状态，先验概率之和为1。"
+      ]
+    }
+  },
+  "submission": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "prior": "0.1",
+        "sensitivity_A": "0.8",
+        "false_positive_A": "0.1",
+        "sensitivity_B": "0.9",
+        "false_positive_B": "0.05"
+      },
+      "formulation": "设事件发生为 H=1，未发生为 H=0。先验 P(H=1)=prior=0.1，P(H=0)=0.9。给定 H 后两次检测独立。观测为 A 阳性、B 阴性。灵敏度与假阳性率给出：P(A+|H=1)=sensitivity_A=0.8，P(A+|H=0)=false_positive_A=0.1；P(B+|H=1)=sensitivity_B=0.9，P(B+|H=0)=false_positive_B=0.05，因此 P(B-|H=1)=1-0.9=0.1，P(B-|H=0)=1-0.05=0.95。联合似然：P(A+,B-|H=1)=0.8*0.1=0.08；P(A+,B-|H=0)=0.1*0.95=0.095。后验概率 P(H=1|A+,B-)=[prior*P(A+,B-|H=1)]/[prior*P(A+,B-|H=1)+(1-prior)*P(A+,B-|H=0)]=0.1*0.08/(0.1*0.08+0.9*0.095)=0.008/(0.008+0.0855)=0.008/0.0935≈0.0855614973。求解方式为贝叶斯公式直接代数计算，不依赖数值求解器。",
+      "assumptions": [
+        "两次检测在给定事件状态后条件独立，题面已明确。",
+        "灵敏度与假阳性率分别对应 P(检测阳性|事件发生) 与 P(检测阳性|事件未发生)。",
+        "事件只有发生与未发生两种互斥状态，先验概率之和为1。"
+      ]
+    }
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 590,
+    "completion_tokens": 458,
+    "total_tokens": 1048,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 334
+  },
+  "direct_corrections": 0
+}

@@ -1,0 +1,28 @@
+{
+  "id": "B1",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:10:39.662+00:00",
+  "returned_at_utc": "2026-12-06T08:10:40.879+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "94a6685a-0c71-4992-a3d1-7366cf18ab2c",
+  "usage": {
+    "prompt_tokens": 1016,
+    "completion_tokens": 183,
+    "total_tokens": 1199,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 248
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "题面明确给出的先验为 prior=0.12，而当前回答的 model.facts 中写成了 prior=0.21，且 formulation 也使用了 0.21。请确认应以题面事实 prior=0.12 为准，还是原题数据存在更新？",
+      "请确认 A、B 两次检测结果在给定事件是否发生的条件下独立，并且观测为 A 阳性、B 阴性；当前 formulation 中“0.80×0.25=0.20、0.10×0.80=0.08”的第二个乘积与 B_false_positive=0.20 不一致，是否应改为 0.10×0.80=0.08 表示 A 假阳性且 B 真阴性？"
+    ],
+    "model": null
+  }
+}

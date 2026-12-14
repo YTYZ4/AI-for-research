@@ -1,0 +1,28 @@
+{
+  "id": "26b169a1-9c03-40e6-a6c9-fc29b444ae52",
+  "object": "chat.completion",
+  "created": 1796314858,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"arrival_rate\":\"4\",\"service_rate\":\"6\",\"rate_unit\":\"1/hour\"},\"formulation\":\"这是 M/M/1 排队模型：到达率 λ=4/hour，服务率 μ=6/hour，单服务台、FCFS、无限容量。服务强度 ρ=λ/μ=4/6=2/3<1，系统稳定。只计算尚未开始服务的平均排队人数（即队列中等待、尚未进入服务的平均人数）Lq 和一名到达者开始服务前的平均等待时间 Wq。由 M/M/1 公式：Lq=ρ^2/(1-ρ)=(λ^2)/(μ(μ-λ))；Wq=Lq/λ=λ/(μ(μ-λ))。代入 λ=4、μ=6：Lq=(2/3)^2/(1/3)=(4/9)/(1/3)=4/3≈1.3333 人；Wq=(4/3)/4=1/3 小时=20 分钟。求解方式为解析公式直接计算，不涉及数值迭代。\",\"assumptions\":[\"到达过程为泊松过程，服务时间为独立同分布的指数分布\",\"单服务台、先到先服务、系统容量无限、顾客源无限\",\"系统处于稳态，且服务强度 ρ=λ/μ<1\",\"只统计尚未开始服务的排队人数与开始服务前等待时间，不计算系统中总人数或总逗留时间\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 322,
+    "total_tokens": 882,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 304
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

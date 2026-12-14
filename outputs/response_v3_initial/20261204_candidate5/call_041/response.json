@@ -1,0 +1,28 @@
+{
+  "id": "710eb1af-f85d-471c-a578-4426c5c48c20",
+  "object": "chat.completion",
+  "created": 1796314869,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"ready\",\"questions\":[],\"model\":{\"facts\":{\"morning_demand\":\"2\",\"evening_demand\":\"3\",\"shift_limit\":\"1\"},\"formulation\":\"设 x_m 为安排到早班的人数，x_e 为安排到晚班的人数，均为非负整数。目标：min Z = x_m + x_e。约束：x_m ≥ 2（早班需求）；x_e ≥ 3（晚班需求）；每人最多上一班且班次不重叠，故总用工为两班人数之和，且同质员工充足不构成额外上限。最优解：x_m = 2，x_e = 3，最少用工总数 Z = 5。\",\"assumptions\":[\"员工同质且充足，可任意分配到早班或晚班\",\"早班与晚班不重叠，每人最多被安排一个班次\",\"班次人数需达到给定需求，允许超过需求但最少用工模型下取等号\"]}}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 564,
+    "completion_tokens": 203,
+    "total_tokens": 767,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 308
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

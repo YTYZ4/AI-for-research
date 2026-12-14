@@ -1,0 +1,28 @@
+{
+  "id": "51f770cf-0a77-4663-9e5b-eb19c8acc171",
+  "object": "chat.completion",
+  "created": 1796314806,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"请提供检测特异度（specificity），即事件未发生时检测结果为阴性的概率 P(阴性|未发生)。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 571,
+    "completion_tokens": 43,
+    "total_tokens": 614,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 315
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

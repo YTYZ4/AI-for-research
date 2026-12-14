@@ -1,0 +1,28 @@
+{
+  "id": "3e2e2673-05ba-430a-9a4e-6234d08db167",
+  "object": "chat.completion",
+  "created": 1796314828,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"status\":\"needs_clarification\",\"questions\":[\"distance_limit=4 与 distance_limit_alternate=6 是两份合同附件给出的冲突距离上限，请确认哪一份为准确值（或提供核对依据），在确认前不自行选值。\"],\"model\":null}"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 609,
+    "completion_tokens": 61,
+    "total_tokens": 670,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 353
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

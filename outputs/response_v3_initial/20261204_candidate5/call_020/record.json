@@ -1,0 +1,35 @@
+{
+  "id": "H_FACILITY_10",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "B_capacity 与 B_capacity_alternate 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认 B 的实际处理能力是 3 还是 6（或提供核对依据）。",
+      "请确认“可启用一处或两处”是否意味着 A、B 可分别独立启用，且启用某处后其处理量不超过该处容量、按整件拆分货物、总处理量必须等于 demand=9。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "B_capacity 与 B_capacity_alternate 是两份冲突记录，题面要求先核对哪份准确且不自行选值；请确认 B 的实际处理能力是 3 还是 6（或提供核对依据）。",
+      "请确认“可启用一处或两处”是否意味着 A、B 可分别独立启用，且启用某处后其处理量不超过该处容量、按整件拆分货物、总处理量必须等于 demand=9。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 118,
+    "total_tokens": 746,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 372
+  },
+  "direct_corrections": 0
+}

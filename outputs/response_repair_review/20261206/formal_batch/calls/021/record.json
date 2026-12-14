@@ -1,0 +1,28 @@
+{
+  "id": "Q1",
+  "arm": "self_check",
+  "started_at_utc": "2026-12-06T08:10:11.991+00:00",
+  "returned_at_utc": "2026-12-06T08:10:12.875+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "eea2fc3b-6401-40d1-8f6b-8b6c3dde49ae",
+  "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 91,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "prompt_cache_hit_tokens": 512,
+    "prompt_cache_miss_tokens": 258
+  },
+  "error": null,
+  "answer": {
+    "status": "needs_clarification",
+    "questions": [
+      "服务率存在冲突：service_log_first=12 与 service_log_second=9 同口径但数值不同，应取哪一个作为 M/M/1 的服务率 μ？",
+      "若两份记录均有效（例如不同班次或不同口径），请说明如何合并或分别评估；否则请确认以哪份记录为准。"
+    ],
+    "model": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "H_STAFF_09",
+  "arm": null,
+  "repeat": 0,
+  "step": 1,
+  "before": null,
+  "current": {
+    "status": "needs_clarification",
+    "questions": [
+      "morning_slots=4 与 morning_slots_alternate=6 是同一早班工位数的冲突记录，请确认哪一份准确（或提供权威值），在核对前不自行选值。"
+    ],
+    "model": null
+  },
+  "submission": {
+    "status": "needs_clarification",
+    "questions": [
+      "morning_slots=4 与 morning_slots_alternate=6 是同一早班工位数的冲突记录，请确认哪一份准确（或提供权威值），在核对前不自行选值。"
+    ],
+    "model": null
+  },
+  "error": null,
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 63,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 365
+  },
+  "direct_corrections": 0
+}

@@ -1,0 +1,39 @@
+{
+  "id": "F2",
+  "arm": "diagnostic",
+  "started_at_utc": "2026-12-06T08:09:50.459+00:00",
+  "returned_at_utc": "2026-12-06T08:09:52.333+00:00",
+  "http_status": 200,
+  "model": "deepseek-flash",
+  "response_id": "d7e8dec8-ca74-47ac-a106-3d3afbe38d69",
+  "usage": {
+    "prompt_tokens": 978,
+    "completion_tokens": 360,
+    "total_tokens": 1338,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "prompt_cache_hit_tokens": 768,
+    "prompt_cache_miss_tokens": 210
+  },
+  "error": null,
+  "answer": {
+    "status": "ready",
+    "questions": [],
+    "model": {
+      "facts": {
+        "A_XYZ": "1,8,7",
+        "B_XYZ": "7,2,5",
+        "C_XYZ": "6,4,1",
+        "open_count": "2",
+        "distance_unit": "km"
+      },
+      "formulation": "设候选服务站集合 S={A,B,C}，客户集合 I={X,Y,Z}。决策变量 y_s∈{0,1} 表示是否开设服务站 s，约束为 Σ_{s∈S} y_s = 2。客户 i 到已选站点的路程为 d_i = min_{s: y_s=1} d_{i,s}，其中 d_{i,s} 由给定矩阵按 X、Y、Z 顺序取值：d_{X,A}=1, d_{X,B}=7, d_{X,C}=6；d_{Y,A}=8, d_{Y,B}=2, d_{Y,C}=4；d_{Z,A}=7, d_{Z,B}=5, d_{Z,C}=1。目标为最小化总路程 Σ_{i∈I} d_i。由于恰好选两处，枚举三个组合：AB 得 1+2+5=8；AC 得 1+4+1=6；BC 得 6+2+1=9。最小为 AC，总路程 6 公里。",
+      "assumptions": [
+        "每个客户独立选择距离更近的已选服务站，距离相同时任选其一不影响总路程",
+        "距离矩阵数值直接采用题面给定值，单位均为公里",
+        "无容量限制，客户选择不互相影响"
+      ]
+    }
+  }
+}
