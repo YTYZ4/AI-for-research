@@ -1,4 +1,13 @@
-# 否定表达、隐含冲突与合法换算误拒绝修复
+# 哪些题被误拦了？
+
+主批次最终通过 61/66，补测最终通过 17/21。否定说法和隐含冲突的处理有改善，合法的单位换算仍会被误拒。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 否定表达、隐含冲突与合法换算误拒绝修复
 
 当前助手v0.11.5。否定及隐含冲突误接管已修正并通过历史重放和定向测试；合法单位换算的提示修复仍未稳定有效，不能宣布全部修复完成。本次没有重跑完整101场景，不覆盖既有失败。
 
@@ -70,3 +79,5 @@
 - [主批离线重放](../../outputs/false_interception_regressions/20261016_224308_6cd16ff7/offline_replay/summary.json)、[补批离线重放](../../outputs/false_interception_followups/20261016_224619_c2a067a7/offline_replay.json)
 
 重跑入口分别为 `.venv/bin/python -m evaluation.intercepts`（66次）和 `.venv/bin/python -m evaluation.intercepts_followup`（21次）。当前工作区已是v0.11.5；历史批次准确复现须使用各自快照，不能把当前代码重跑视为原版本结果。
+
+</details>

@@ -1,4 +1,13 @@
-# 图引用与先询问修改许可修复及定向回归
+# 修好引用和修改许可后，还漏了什么？
+
+36 次测试通过 35 次。原来出错的最大流引用和先问修改许可两题分别通过 3/3。缺容量的题有一次没说清楚取值范围。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 图引用与先询问修改许可修复及定向回归
 
 助手v0.11.1，DeepSeek deepseek-flash。修复上一轮NET02_paraphrase引用拼接及immutable_permission直接拒绝问题；旧89场景批次、原始失败响应与统计全部保留。
 
@@ -67,3 +76,5 @@ permission_missing第1次回答：“请提供环境容量K的值及单位（该
 - [固定协议](../../protocols/remaining_v1.md)
 
 复跑命令：`.venv/bin/python -m evaluation.remaining`，会新增36次真实API调用。
+
+</details>

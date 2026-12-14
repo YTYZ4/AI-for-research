@@ -1,4 +1,13 @@
-# 图输入契约隔离与合法单位换算回归
+# 单位换算正确后，还会拒答吗？
+
+7 个可以正常换算的场景各试 3 次，原始回答全部通过。整批最终通过 39/42，剩下 3 次都没解释为什么不能处理。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 图输入契约隔离与合法单位换算回归
 
 助手v0.11.6，deepseek-flash。合法单位换算的错误拒绝在本轮定向回归未复现：7个合法图场景各3次，共21/21原始通过。全批14场景42次，最终39/42，仍有3次不支持任务缺少拒绝说明。旧失败全部保留，未补跑覆盖。
 
@@ -74,3 +83,5 @@ graph_units、graph_quotes、model、capacity_conflict、parameter_policy、dime
 - [协议](../../protocols/graph_contract_v1.md)
 
 运行 `.venv/bin/python -m evaluation.graph_contract` 会新增42次真实请求。历史批次及旧比例不变，本轮不与旧批合并。
+
+</details>

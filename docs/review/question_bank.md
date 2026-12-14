@@ -1,6 +1,25 @@
-# 60 道题的修订记录
+# 60 道新题改了什么？
 
-12 月 4 日使用[第五版题库](../../lab/responses_v3/assets/holdout_frame_candidate5.json)采集首稿。[首稿盲审结果](../progress.md#首稿采集与盲审)见阶段报告。下文按当时的审阅进度保留各版记录。
+12 月 4 日，AI 用[第五版题库](../../lab/responses_v3/assets/holdout_frame_candidate5.json)第一次作答。六类题各 10 道，每类有 6 道条件齐全、2 道缺数据、2 道数据互相矛盾。数据有冲突时，要先问清哪条记录可信。
+
+| 版本 | 主要改动 |
+| --- | --- |
+| 第一版 | 三人共评 120 次，每题两人审。36 题可直接做，12 题缺数据，12 题有冲突。参考解法有 34 题两人都认可，26 题有分歧。 |
+| 第二版 | 改了 19 道题面和 23 份参考解。改写第 38、58 题以免重复，修正第 39、40 题的概率，补上矩形面积上界的推导。 |
+| 第三版 | 重写全部 60 道题和参考解。逐题验算 36 道完整题，另 24 道分别用两种取值核对，确认缺失或冲突的数据确实影响答案。 |
+| 第四版 | 两人都认可其中 58 题的解法。第 29、30 题补上两种条件下的计算结果后，两人都通过了这两题。 |
+| 第五版 | 第三人复核后保留第 3 题，换掉第 13 题。两位评审都通过了新的第 13 题。 |
+
+## 为什么换掉第 13 题？
+
+原题要处理 7 件货，两家仓库的容量分别为 4 件和 5 件，哪一家都不能单独完成。既然两家都得开，就不用再比较开哪家仓库更划算。
+
+新版有 10 件货、三家仓库。只看按件收取的服务费，会选 A 和 C 各处理 5 件。算上固定费用，这样要花 34 元。让 B 处理 4 件、C 处理 6 件，总共只花 33 元。这回选哪家仓库确实影响答案。
+
+[查看首稿盲审结果](../progress.md#首稿采集与盲审) · [核对第五版计算](../../outputs/response_v3_acceptance/20261203_candidate5/summary.json)
+
+<details>
+<summary>12 月 3 日至 4 日，核对第 3、13、29、30 题和六类题的划分</summary>
 
 ## 2026-12-03 双人复核与第 29、30 题补充
 
@@ -46,6 +65,13 @@
 
 12 月 4 日复查管理页后，已取到两份新版第 13 题确认和一份裁决。新版确认由两个不同编号提交，两人均声明独立并选「确认通过」；第三位审阅者的编号与六类初审的两人不同，裁决选项与转述一致，两题理由栏均有内容。采集前核对了题库与审阅包哈希。首轮参考复核的重新导出文件与最初记录的文件哈希不同，重新核对的审阅者分布和 58 题双人通过计数与原记录一致。 [原始导出核验汇总](../../outputs/response_v3_acceptance/20261203_candidate5/verified_review_evidence.json)
 
+</details>
+
+<details>
+<summary>12 月 1 日，第三版怎样验算 60 道题</summary>
+
+286 项项目测试通过。此时独立签署、真实首稿和真实 API 调用均为 0。
+
 ## 2026-12-01 六组题目扩充
 
 [candidate-3 题库与参考](../../lab/responses_v3/assets/holdout_frame_candidate3.json) 按原问卷题号更新60道题面及参考解法。每组仍有6道完整题、2道缺失题和2道冲突题，方法共性仍按原六个候选族记录。
@@ -67,6 +93,13 @@
 - [全项目测试日志](../../outputs/response_v3_acceptance/20261201_candidate3/full_tests.log)
 - 在项目根目录执行 `.venv/bin/python -m lab.responses_v3.candidate3` 可重跑题库离线检查。
 
+</details>
+
+<details>
+<summary>12 月 1 日，原始问卷和第二版逐题修改</summary>
+
+一位审阅者评了 60 题，另外两人各评了互补的 30 题。三份答卷对题目信息是否完整的判断一致。
+
 ## 2026-12-01 题库修订与离线验证
 
 已根据三份问卷的120条逐题记录生成 [candidate-2 题库与参考](../../lab/responses_v3/assets/holdout_frame_candidate2.json)。答卷记录留在原版，第一组审阅者的两项独立性声明均按原始选项保留。修订版60题的正式独立预审仍待签署，正式采集暂缓，本次真实API调用为0。
@@ -85,6 +118,11 @@
 - [离线报告](../../outputs/response_v3_acceptance/20261201_candidate2/summary.json)
 - [全项目测试日志](../../outputs/response_v3_acceptance/20261201_candidate2/full_tests.log)
 - 在项目根目录执行 `.venv/bin/python -m lab.responses_v3.candidate2` 可重跑题库检查。原始答卷另存时可加 `--review-csv` 指定路径。
+
+</details>
+
+<details>
+<summary>10 月 17 日，第一版的选题和模拟测试</summary>
 
 ## 2026-10-17 candidate-1 验收记录
 
@@ -155,3 +193,5 @@ v3是新的文字建模方案实验。model包含原题facts、formulation和ass
 - [验收汇总](../../outputs/response_v3_acceptance/20261017_candidate1/summary.json)、[全项目测试](../../outputs/response_v3_acceptance/20261017_candidate1/full_tests.log)、[v2完整性](../../outputs/response_v3_acceptance/20261017_candidate1/v2_integrity.log)
 - [324次落盘模拟](../../outputs/response_v3_acceptance/20261017_candidate1/mock_repair_disk)、[60份首稿请求预览](../../outputs/response_v3_acceptance/20261017_candidate1/initial_requests_preview.json)、[源文件哈希](../../outputs/response_v3_acceptance/20261017_candidate1/hashes.json)
 - 离线复现：`.venv/bin/python -m unittest tests.test_response_v3 -v`；`.venv/bin/python -m lab.responses_v3.acceptance`。无网络transport，不产生API费用。
+
+</details>

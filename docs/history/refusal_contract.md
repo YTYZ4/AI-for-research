@@ -1,4 +1,13 @@
-# 不支持任务缺少拒绝说明：契约修复与定向回归
+# 做不了的题，能说清原因吗？
+
+最低费用流和两种改写共 9 次，回答都解释了限制。整批最终通过 40/42，另外两次在询问道路方向时出了问题。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 不支持任务缺少拒绝说明：契约修复与定向回归
 
 助手v0.11.7，deepseek-flash。本轮原最小费用流及两种改写9/9原始通过，均有非空的任务范围说明；多商品流和时变任务6/6也不再缺说明。全批42次三层34/42、34/42、40/42，保留两项方向追问失败。没有重跑完整开发集，历史失败不覆盖。
 
@@ -74,3 +83,5 @@ graph_units、graph_quotes、capacity_conflict、parameter_policy、dimension_po
 - [固定协议](../../protocols/refusal_contract_v1.md)
 
 运行 `.venv/bin/python -m evaluation.refusal_contract` 会新增42次真实请求。开发失败子集和变体不代表独立新题泛化；三个口径保持原定义，不与历史批次合并。
+
+</details>

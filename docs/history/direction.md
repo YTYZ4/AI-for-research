@@ -1,4 +1,13 @@
-# 方向追问、拒绝附加断言与评分修订
+# 道路没写方向，该问什么？
+
+缺方向的场景里，9/9 都正确追问。按第二版评分复核同一批 48 份回答后，仍有一次错误地建议用户换掉费用目标。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 方向追问、拒绝附加断言与评分修订
 
 当前运行时v0.11.8，当前评分修订v2。本轮缺方向的3个场景各3次，9/9均正确追问，未再因方向缺失返回unsupported；旧“从哪个节点指向哪个节点”被关键词漏判的问题已用独立检查替代。仍保留1次成本目标改写的实际响应失败。当前217项本地测试通过。
 
@@ -69,3 +78,5 @@ cost_paraphrase第1次仍错误追问并建议换任务。该题用“流量最�
 - 两版目录均有manifest.json、snapshot/、snapshot_integrity.json、local_tests.log。v2另存source_integrity.json，验证原记录未被改写；主批guard_integrity.json证明必要护栏未变。
 
 当前代码运行 `.venv/bin/python -m evaluation.direction` 会新增48次API调用，并使用当前评分实现；复现原冻结v1须用其源码快照。离线工具 `.venv/bin/python -m evaluation.rescore --batch <批次目录>` 不调用API且拒绝覆盖已有评分修订目录。
+
+</details>

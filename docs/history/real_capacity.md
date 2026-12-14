@@ -1,4 +1,13 @@
-# 正实数容量追问修复与边界重复评测
+# 容量能不能填小数？
+
+可以。21 次边界测试通过 20 次。初值为 1.5、容量为 0.5 的题，3 次中有 1 次出现多余追问。上一版容量为零的题另外测了 3 次，均通过。
+
+[历次测试](README.md) · [研究进展](../progress.md)
+
+<details>
+<summary>查看当时的完整记录和评分依据</summary>
+
+## 正实数容量追问修复与边界重复评测
 
 2026-10-16，v0.10.1，deepseek-flash。
 
@@ -43,3 +52,5 @@ above_capacity第3次返回needs_clarification，承认“当前条件K=0.5且�
 ```bash
 .venv/bin/python -m evaluation.capacity
 ```
+
+</details>
