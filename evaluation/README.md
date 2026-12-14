@@ -1,15 +1,22 @@
-# 评测代码
+# 怎么检查助手算得对不对
 
-[batch.py](batch.py) 是八道开发题的统一入口。[full.py](full.py) 运行扩充后的完整回归。[rescore.py](rescore.py) 从已保存的回答重新打分。只想核对现成的统计数字，可以直接打开[实验记录索引](../outputs/README.md)。
+想先看看求解和评分能不能跑通，可以用 8 道自带参考模型的题。按[首页说明](../README.md#跑一次演示)装好依赖后，在仓库根目录运行以下命令。
 
-| 想检查的内容 | 文件 |
-|---|---|
-| 开发题和变体 | [开发题与评分](development.py) · [变体评测](variants.py) · [逐项复核变体](review_variants.py) |
-| 四种题型的结果 | [生产计划](development.py) · [运输](transport.py) · [拟合](fitting.py) · [动态系统](dynamics.py) · [图网络](graphs.py) |
-| 条件不足、参数锁定或冲突 | [澄清措辞](clarification.py) · [参数锁定](immutable.py) · [容量范围](capacity.py) · [数值冲突](conflict.py) · [等价写法](equivalent.py) |
-| 数据、单位与输出格式 | [边界输入](robustness.py) · [时间换算](units.py) · [图边单位](graph_units.py) · [格式修复](format.py) |
-| 追问、拒绝与误拦截 | [回答措辞](response_language.py) · [拒绝理由](refusal_semantics.py) · [拒绝格式](refusal_contract.py) · [本地检查](guards.py) · [误拦截实验](intercepts.py) · [后续复测](intercepts_followup.py) |
-| 图的结构、方向和任务目标 | [图输入格式](graph_contract.py) · [任务识别](routing.py) · [方向追问](direction.py) · [图的解释](graph_explanations.py) · [单边图](single_edge.py) |
-| 重查历史问题 | [遗留场景](remaining.py) · [旧文件路径](paths.py) |
+```bash
+.venv/bin/python -m evaluation.batch --backend reference
+```
 
-在仓库根目录运行 `.venv/bin/python -m evaluation.batch --backend reference` 可以用参考模型离线检查整条流程。选择 `deepseek` 会发送真实模型请求。
+**保留 `--backend reference` 才会离线运行。** 省略它会默认请求 DeepSeek，可能产生费用。离线跑通说明程序能处理这些参考模型，AI 能否自己读对题还要单独测。
+
+结果保存在 `outputs/development_batches/` 下。先看本次目录里的 `summary.md`，再看 `results.csv` 里的逐题结果。
+
+## 在哪儿看评分规则
+
+| 想查什么 | 对应代码 |
+| --- | --- |
+| 不同题型怎么算分 | [排产](development.py) · [运输](transport.py) · [拟合](fitting.py) · [动态系统](dynamics.py) · [图网络](graphs.py) |
+| 遇到缺项或冲突，该不该追问 | [追问](clarification.py) · [数据冲突](conflict.py) · [禁止改值](immutable.py) |
+| 单位和方向有没有看错 | [时间](units.py) · [图上距离](graph_units.py) · [道路方向](direction.py) |
+| 怎么重查旧回答 | [重新评分](rescore.py) · [查找旧路径](paths.py) |
+
+[8 道题的测试代码](batch.py) · [完整测试代码](full.py) · [历史评测报告](../docs/history/README.md) · [改错实验](../lab/README.md)

@@ -1,38 +1,23 @@
-# 历史报告
+# 历次测试报告
 
-这些报告记录当时的开发和失败，不等同于独立新题测试结果。文件名已缩短，正文中的实验结论保留。原始路径可查 [对应表](../paths.json)。
+这里记录助手开发时遇到的问题和当时的测试结果。想看后来用新题做的实验，去看[研究进展](../progress.md)。
 
-- [初值高于容量的多余确认修复与重复评测](above_capacity.md)
-- [八个开发题统一批量评测：首轮基线](baseline.md)
-- [容量冲突优先澄清与重复评测](capacity_conflict.md)
-- [完整信息追问与系统说明模板回归](clarification_and_templates.md)
-- [结项倒排计划 2026-10-16](closure_plan.md)
-- [中立核对原始容量与量纲追问修复](dimensions.md)
-- [方向追问、拒绝附加断言与评分修订](direction.md)
-- [第三类能力：动态系统首轮验收](dynamics.md)
-- [容量数值等价写法与重复评测](equivalent_numbers.md)
-- [第二类能力：线性标定与曲线拟合首轮验收](fitting.md)
-- [v0.9.0完整开发回归结果](full_dev.md)
-- [图输入契约隔离与合法单位换算回归](graph_contract.md)
-- [图结构与目标证据路由：共因修复及定向回归](graph_routing.md)
-- [图边权程序换算与89场景开发回归](graph_units.md)
-- [第四类能力：图与网络首轮验收](graphs.md)
-- [11项本地接管共因分析与定向回归](guard_causes.md)
-- [否定表达、隐含冲突与合法换算误拒绝修复](intercepts.md)
-- [JSON冗余字段受限修复与回归](json_repair.md)
-- [禁止改参数与系统说明分离修复](locked.md)
-- [禁止改参数同义表达与误拦截评测](locked_phrases.md)
-- [缺容量追问参数域修复与101场景完整回归](missing_capacity.md)
-- [非法参数澄清修复与数据/单位定向回归](parameters.md)
-- [第一周生产计划实现进度](production.md)
-- [生产计划语义与不可行解释修正记录](production_check.md)
-- [原文引用与拒绝后改值建议修复回归](quotes.md)
-- [正实数容量追问修复与边界重复评测](real_capacity.md)
-- [不支持任务缺少拒绝说明：契约修复与定向回归](refusal_contract.md)
-- [图引用与先询问修改许可修复及定向回归](remaining.md)
-- [完整单边、混合任务拒绝与两项评分修复](single_edge.md)
-- [第一周收尾与运输分配接入](transport.md)
-- [统一47场景完整开发回归](unified_47.md)
-- [82场景统一开发回归（2026-10-16）](unified_82.md)
-- [动态时间单位的确定性换算与回归](units.md)
-- [开发变体与两次重复评测结果](variants.md)
+## 各类题最早是怎么做的
+
+[生产计划](production.md) · [排产约束检查](production_check.md) · [运输分配](transport.md) · [曲线拟合](fitting.md) · [动态系统](dynamics.md) · [图网络](graphs.md)
+
+## 当时遇到了哪些问题
+
+| 问题 | 相关报告 |
+| --- | --- |
+| 条件够不够，要不要追问？ | [多余的追问](clarification_and_templates.md) · [缺少容量](missing_capacity.md) · [容量冲突](capacity_conflict.md) · [初值超过容量](above_capacity.md) |
+| 两个数写法不同，意思一样吗？ | [数值等价](equivalent_numbers.md) · [单位和量纲](dimensions.md) · [时间换算](units.md) · [容量取值](real_capacity.md) |
+| AI 有没有擅自改题？ | [锁定参数](locked.md) · [同义说法](locked_phrases.md) · [引用原文](quotes.md) · [修改前先询问](remaining.md) |
+| 图上的路能怎么走？ | [单向道路](direction.md) · [只有一条边](single_edge.md) · [距离换算](graph_units.md) · [读图](graph_contract.md) · [识别任务](graph_routing.md) |
+| 程序为什么没给出答案？ | [参数或数据有误](parameters.md) · [格式错误](json_repair.md) · [拒答说明](refusal_contract.md) · [本地检查](guard_causes.md) · [误拦截](intercepts.md) |
+
+## 一次测了哪些题
+
+[最初 8 题](baseline.md) · [换个说法再测](variants.md) · [47 个场景](unified_47.md) · [82 个场景](unified_82.md) · [完整测试](full_dev.md)
+
+[结项计划](closure_plan.md) · [新旧文件名对照](../paths.json) · [返回报告目录](../README.md)

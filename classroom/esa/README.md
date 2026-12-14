@@ -1,14 +1,16 @@
-# 阿里云 ESA 部署
+# 把课堂部署到阿里云 ESA
 
-在仓库根目录使用 Node.js 24 运行以下命令。
+先用 Node.js 24 在仓库根目录运行下面两行。程序会生成 `classroom/dist/esa.js`，再用模拟对话测试练习、排产和请求计数，全程不调用 AI。
 
-```sh
+```bash
 npm --prefix classroom ci --ignore-scripts
 npm --prefix classroom test
 ```
 
-测试会生成 `classroom/dist/esa.js`，用模拟对话检查 18 道练习、历史回复、排产求解和每日请求计数。测试期间不调用模型。
+1. 把 `esa.js` 上传到 ESA 边缘函数。
+2. 创建 EdgeKV 命名空间，名字要和 [quota.js](quota.js) 里的 `namespace` 一致。把 `DEEPSEEK_API_KEY` 设为服务端加密变量。
+3. 发布后打开首页，试做一道找错题，再改一次排产参数。发送对话会消耗 API 额度。
 
-将 `esa.js` 上传到 ESA 边缘函数。按 `quota.js` 配置 EdgeKV 命名空间，并在服务端设置加密变量 `DEEPSEEK_API_KEY`。发布后检查首页、找错练习和排产计算。实际发送对话会消耗 API 额度。
+全站按北京时间每天重置计数，目标是每天最多 120 次 AI 请求。多个节点同时收到请求时可能超出这个数。计数服务故障时，AI 对话会暂停，核对答案和排产计算仍能用。
 
-每天按北京时间统计请求，目标上限为 120 次。跨节点同时提交可能超出这个数，无法据此保证费用上限。计数服务不可用时暂停模型调用，练习核对和排产计算仍可用。
+[返回课堂说明](../README.md)
