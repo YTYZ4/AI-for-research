@@ -1,4 +1,5 @@
-"""Resolve pre-cleanup paths when reviewing a frozen historical batch."""
+"""查旧批次时，把当时的文件名对应到现在的路径。"""
+
 import json
 from pathlib import Path
 
