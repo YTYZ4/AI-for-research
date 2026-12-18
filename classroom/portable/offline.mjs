@@ -5,7 +5,7 @@ const bank=JSON.parse(get('web/lessons.json'));
 delete bank.system;
 const worker=get('web/entry.mjs');
 const solver=worker.slice(worker.indexOf('function requireValue'),worker.indexOf('function prepare'));
-let html=get('web/index.html')
+let html=get('static/index.html')
  .replace(/<link .*?>/g,'').replace(/<script type="module".*?<\/script>/,'')
  .replace('<title>数学建模课堂</title>','<title>数学建模课堂 · 离线练习</title><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'none\'">')
  .replace('/modeling.svg','data:image/svg+xml;base64,'+Buffer.from(get('static/modeling.svg')).toString('base64'))
@@ -16,7 +16,7 @@ let html=get('web/index.html')
  .replace(/<button data-page="chat".*?<\/button>/g,'')
  .replace('最近对话','离线练习')
  .replace('<b id="title">对话建模</b>','<b id="title">找错练习</b>');
-let app=get('web/app.js').replace(/^import .*;$/gm,'')
+let app=get('static/app.js').replace(/^import .*;$/gm,'')
  .replace(/function format\(text\)[\s\S]*?const names=/,'const names=')
  .replace(/async function api\(path,body\)[\s\S]*?function current/, `async function api(path,body){
     if(path==='start')return lessons;

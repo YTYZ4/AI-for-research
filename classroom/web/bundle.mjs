@@ -19,7 +19,8 @@ export function bundle(entry = read('web/entry.mjs')) {
     const binary = !type.startsWith('text/');
     assets[path] = [type, binary, read(file, binary ? 'base64' : 'utf8')];
   }
-  add('/app.js', 'web/app.js');
+  for (const file of ['app.js', 'guide.js', 'study.js', 'experiments.js', 'files.js']) add('/'+file,'web/'+file);
+  add('/fflate.js','node_modules/fflate/esm/browser.js');
   for (const file of ['plots.js', 'style.css', 'favicon.ico', 'modeling.svg', 'modeling-32.png', 'modeling-180.png']) {
     add('/' + file, 'static/' + file);
   }

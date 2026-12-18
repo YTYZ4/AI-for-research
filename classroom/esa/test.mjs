@@ -43,3 +43,9 @@ const results=await Promise.all(Array.from({length:124},async(_,i)=>{
 }));
 assert.equal(calls,120);assert.equal(results.filter(s=>s===429).length,4);
 console.log('Passed: 18 lessons, 54 replies, 66 integer programs, access checks, mock quota and streaming');
+const client=crypto.randomUUID();
+for(let i=0;i<12;i++){
+ const response=await run('/api/chat',{...chat,client});
+ assert.match((await response.json()).error,/今日全站/);
+}
+assert.match((await (await run('/api/chat',{...chat,client})).json()).error,/本分钟/);

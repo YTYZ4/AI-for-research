@@ -14,7 +14,9 @@ from .core import (TITLES, BASE, LIMITS, prepare, stream_chat, question, grade, 
 
 HERE=Path(__file__).parent
 MODULES=HERE/'node_modules'
-FILES={'/':HERE/'static/index.html', '/app.js':HERE/'static/app.js',
+FILES={'/':HERE/'web/index.html', '/app.js':HERE/'web/app.js',
+       **{'/'+f:HERE/'web'/f for f in ['guide.js', 'study.js', 'experiments.js', 'files.js']},
+       '/fflate.js':MODULES/'fflate/esm/browser.js',
        '/style.css':HERE/'static/style.css', '/plots.js':HERE/'static/plots.js',
        '/modeling.svg':HERE/'static/modeling.svg',
        '/modeling-32.png':HERE/'static/modeling-32.png',

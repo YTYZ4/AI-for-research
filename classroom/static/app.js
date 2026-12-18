@@ -101,7 +101,7 @@ function composer(c,placeholder){
   return '<div class="dock"><div class="composer"><textarea id="input" aria-label="输入问题" rows="2" maxlength="6000" placeholder="'+placeholder+'">'+esc(c.input)+'</textarea><div class="row">'+
   (state.page==='chat'?'<div class="toggle"><button data-mode="guide" class="'+(c.mode==='guide'?'chosen':'')+'">分步引导</button><button data-mode="full" class="'+(c.mode==='full'?'chosen':'')+'">完整解答</button></div>':'<span class="sub">结合当前'+(state.page==='review'?'练习':'参数')+'回答</span>')+
   '<button class="primary send" id="send" aria-label="'+(sending?'停止生成':'发送消息')+'">'+icon(sending?'stop':'send')+(sending?'停止':'发送')+'</button></div></div>'+
-  '<div class="meta">由 DeepSeek 生成的内容需核验 · 发送将使用本机配置的 API 额度</div></div>';
+  '<div class="meta">消息将发给 DeepSeek，请勿输入隐私信息 · AI 回复需核验</div></div>';
 }
 function chatPage(c){
   if(c.messages.length||c.error)return '<div class="chatColumn">'+messages(c)+composer(c,'补充条件，或继续追问…')+'</div>';
@@ -114,7 +114,7 @@ async function send(text){
   const c=current(),page=state.page;
   text=text.trim();if(!text)return $('input')?.focus();
   if(text.length>6000)return notice('单条消息请控制在 6000 字以内。');
-  if(page==='lab'&&!c.result)return notice('请等待本地求解完成。');
+  if(page==='lab'&&!c.result)return notice('请等待求解完成。');
   if(page==='lab'){
     if(text===c.retry)text=text.slice(text.indexOf('\n')+1);
     text=labText(c)+'\n'+text;
@@ -126,7 +126,10 @@ async function send(text){
   c.messages.push({role:'user',content:text});c.input='';delete c.error;
   // Preserve the original problem and most recent complete pairs.
   let history=c.messages.slice();
-  while(history.length>25||history.reduce((n,m)=>n+m.content.length,0)>48000)history.splice(2,2);
+  while(history.length>25||history.reduce((n,m)=>n+m.content.length,0)>18000){
+    if(history.length<=3){history=history.slice(-1);break}
+    history.splice(2,2);
+  }
   const body={mode:page==='chat'?c.mode:page,messages:history,case:state.key,params:state.lab.params};
   const run=active={c,controller:new AbortController(),text:''};
   render();bottom();
@@ -156,7 +159,7 @@ async function send(text){
     c.messages.push({role:'assistant',content:run.text});
   }catch(e){
     c.messages.pop();
-    c.error=e.name==='AbortError'?'已停止生成。':e.message==='Failed to fetch'?'本机服务连接失败，请重新启动课堂。':e.message;
+    c.error=e.name==='AbortError'?'已停止生成。':e.message==='Failed to fetch'?'网络连接失败，请检查网络后重试。':e.message;
     c.retry=text;
     if(!c.input && page!=='lab')c.input=text;
   }finally{
@@ -179,7 +182,7 @@ function reviewPage(c){
   content+='<div class="grid"><section class="card"><div class="eyebrow">原题 · '+q.family+'</div><h2>'+q.title+'</h2><p class="pre">'+esc(q.problem)+'</p><div class="draft"><b>待审草稿 · 人工编写</b><p>'+esc(q.draft)+'</p></div></section>';
   content+='<section class="card"><b>原题的条件是否充分？</b>'+choices('status',statuses,c)+'<b>你会怎样处理这份草稿？</b>'+choices('verdict',verdicts,c)+
     '<label for="reason"><b>判断依据</b></label><textarea maxlength="3000" rows="4" id="reason" placeholder="引用原题条件，写下你的推理或修正方案…" '+(g?'readonly':'')+'>'+esc(c.reason)+'</textarea>';
-  if(!g)content+='<button class="primary" id="submit">提交并请 AI 点评</button>';
+  if(!g)content+='<button class="primary" id="submit">提交并请 AI 点评</button><button id="checkOnly">只核对答案，不发给 AI</button>';
   else content+='<p class="feedback">两项判断答对 '+(Number(g.status===c.status)+Number(g.verdict===c.verdict))+' / 2　·　文字依据待教师评阅</p><button id="next">下一题</button>';
   content+='</section></div>';
   if(g)content+='<section class="card" id="feedback"><div class="eyebrow">参考解法 · '+g.status+'，草稿'+g.verdict+'</div><p>'+esc(g.reference)+'</p>'+
@@ -187,17 +190,18 @@ function reviewPage(c){
     '<div class="follow">'+messages(c)+composer(c,'继续讨论这道题…')+'</div>';
   return '<div class="module">'+content+'</div>';
 }
-async function submit(){
+async function submit(withAI){
   const c=current(),key=state.key;
   if(active)return notice('请等待当前回复结束。');
   if(!c.status||!c.verdict||!c.reason.trim())return notice('请完成两项判断并写出依据。');
-  $('submit').disabled=true;
+  $('submit').disabled=true;$('checkOnly').disabled=true;
   try{
     c.grade=await api('grade',{case:key});
     if(current()!==c){save();return}
     render();
+    if(!withAI){$('feedback').scrollIntoView({block:'nearest'});return}
     await send('我的判断是'+c.status+'，草稿'+c.verdict+'。我的依据是'+c.reason+'。请点评。');
-  }catch{notice('未能获取参考解法，请检查本机服务。');render()}
+  }catch{notice('未能获取参考解法，请检查网络并重试。');render()}
 }
 const sliders={hours:['工时上限','小时'],raw:['原料上限','千克'],priceA:['A 单件利润','元'],priceB:['B 单件利润','元'],cap:['A 产量上限','件']};
 function labPage(c){
@@ -222,18 +226,18 @@ async function solveLab(wait=0){
       if(id!==solveId||state.page!=='lab')return;
       state.lab.result=r;save();
       const d=r.profit-2200;
-      $('result').innerHTML='<div class="row"><b>最优生产方案</b><span class="verified">'+icon('check')+'HiGHS 已核验</span></div>'+
+      $('result').innerHTML='<div class="row"><b>最优生产方案</b><span class="verified">'+icon('check')+'整数枚举已核验</span></div>'+
         '<div class="metrics"><div><small>最优利润（元）</small><strong>'+r.profit+'</strong></div><div><small>A 产量（件）</small><strong>'+r.A+'</strong></div><div><small>B 产量（件）</small><strong>'+r.B+'</strong></div></div>'+
         '<div class="feedback">与原题相比，利润'+(d===0?'不变':(d>0?'增加':'减少')+Math.abs(d)+' 元')+'。剩余工时 '+(p.hours-r.hours)+' 小时，原料 '+(p.raw-r.raw)+' 千克。</div>'+
         plot(p,r)+'<div class="legend"><span>可行域</span><span>工时</span><span>原料</span>'+(p.cap===null?'':'<span>A 上限</span>')+'</div><div class="sub">阴影表示连续可行域，标出的点是一组最优整数解。</div>';
-    }catch{if($('result')&&id===solveId)$('result').textContent='计算失败，请检查本机服务。'}
+    }catch{if($('result')&&id===solveId)$('result').textContent='计算失败，请检查网络并重试。'}
     finally{if($('result')&&id===solveId)$('result').classList.remove('pending')}
   },wait);
 }
 function labText(c){
   const p=c.params,r=c.result;
   return '工时上限 '+p.hours+' 小时，原料上限 '+p.raw+' 千克，A、B 单件利润分别为 '+p.priceA+'、'+p.priceB+' 元，A 产量'+(p.cap===null?'不限':'上限 '+p.cap+' 件')+'。'+
-    (r?'本地最优解 A = '+r.A+'，B = '+r.B+'，利润 '+r.profit+' 元。实际使用工时 '+r.hours+' 小时、原料 '+r.raw+' 千克。':'');
+    (r?'整数最优解 A = '+r.A+'，B = '+r.B+'，利润 '+r.profit+' 元。实际使用工时 '+r.hours+' 小时、原料 '+r.raw+' 千克。':'');
 }
 function sendCurrent(text){
   const c=current();
@@ -298,7 +302,8 @@ document.addEventListener('click',async e=>{
       if(state.index===deleteIndex)state.index=-1;
       else if(state.index>deleteIndex)state.index--;
       $('confirm').close();render();break;
-    case 'submit':submit();break;
+    case 'submit':submit(true);break;
+    case 'checkOnly':submit(false);break;
     case 'next':{
       const pos=data.problems.findIndex(q=>q.id===state.key);
       state.key=data.problems[(pos+1)%data.problems.length].id;navigate('review');break;
@@ -336,4 +341,4 @@ try{
     }
   }
   render();
-}catch(e){$('work').textContent='无法加载课堂，请确认本机服务已启动并刷新页面。';console.error(e)}
+}catch(e){$('work').textContent='无法加载课堂，请检查网络并刷新页面。';console.error(e)}

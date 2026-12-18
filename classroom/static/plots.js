@@ -20,6 +20,7 @@ export function thumbnail(index){
     '<path d="M4 32L4 13L28 6L44 32Z" fill="currentColor" opacity=".13" stroke="none"/><path d="M4 13L48 1M25 1L44 32M4 3V32H50"/><circle cx="28" cy="6" r="3" fill="currentColor"/>',
     '<path d="M6 20L20 6L43 10L33 30L6 20L43 10M20 6L33 30"/>'+[[6,20],[20,6],[43,10],[33,30]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3.5" fill="white"/>').join(''),
     '<path d="M3 32C7 5 23 2 49 2"/>'+[[7,26],[12,12],[20,13],[25,4],[36,8],[45,4]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="1.3" fill="currentColor"/>').join('')
+    ,'<path d="M4 3V32H49M5 28H16V22H27V14H38V6H49"/><circle cx="27" cy="14" r="3" fill="currentColor"/>'
   ];
   return '<svg width="52" height="36" aria-hidden="true" viewBox="0 0 52 36" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round">'+plots[index]+'</svg>';
 }

@@ -87,3 +87,76 @@ dialog{color:inherit;width:min(570px,93%);max-height:85svh;line-height:1.8}dialo
 .landing,.chatColumn{min-height:calc(100svh - 113px)}.landing{padding-top:clamp(18px,5vh,50px)}
 }
 #checkOnly{width:100%;margin-top:10px}
+
+/* Guided workbench and interactive lessons */
+:root{--navy:#163c65;--side:248px}
+aside{overflow:auto;background:#f1f5fb}
+aside nav button{padding:9px 13px}
+#new{margin:24px 0 16px}
+.caption.row{margin:16px 0 8px;padding:16px 0 0;gap:5px}
+#search{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;background:#ffffffb0;padding:7px 9px;font-size:13px}
+#stars{padding:4px 10px;font-size:17px}
+.historyItem .icon{width:24px;padding:3px;font-size:15px;flex-shrink:0}
+.historyItem .icon svg{width:15px}
+#history{min-height:75px}
+.wrap,.metrics{flex-wrap:wrap}
+.tabs{margin-top:24px}
+.landing .surface{width:214px}
+.landing{padding:24px 0 48px}
+.landing h1{font-size:clamp(25px,3vw,34px);letter-spacing:.01em}
+.exampleLabel{align-self:flex-start;font-size:14px;font-weight:600;margin-top:26px;color:var(--muted)}
+.examples{margin-top:9px;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.examples button{padding:16px 10px;gap:9px;border-radius:13px}
+.examples svg{width:40px}
+.examples button:hover{transform:translateY(-2px);box-shadow:0 5px 16px #1235630d}
+.tools{text-align:left;margin:0 0 8px;font-size:13px}
+.tools summary{color:#426488;display:inline-block}
+.tools button{padding:4px 9px}
+.tools .row{margin:8px 0}
+.lesson .dock{position:static;padding-bottom:0}
+.lesson .grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.lesson details:not(.tools){padding:12px 0;border-top:1px solid var(--line)}
+.lesson .card>h3:first-child{margin-top:0}
+.lesson .tip{background:#fbf5e6;padding:8px 12px;border-radius:8px;font-size:14px}
+.lesson .sub{overflow-wrap:anywhere}
+.track{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.track button{border:0;color:#6a7d97;background:none;padding:5px 7px}
+.track .here{background:#e3edfb;color:#153c6d;font-weight:600}
+.track .done{color:#087461}
+progress{width:100%;margin:8px 0 20px;height:7px;border-radius:8px;overflow:hidden;accent-color:#128074;border:0;background:#e3ebf6}
+progress::-webkit-progress-bar{background:#e3ebf6}
+progress::-webkit-progress-value{background:#128074}
+.chart{width:100%;max-height:370px;margin:18px auto}
+#tableFile{max-width:100%;font-size:14px}
+#axes label{max-width:100%;overflow:hidden}
+#axes select{max-width:195px}
+.answer{line-height:1.8;overflow-wrap:anywhere}
+.answer table{margin:14px 0;font-size:.95em}
+.answer th{background:#eaf1fa}
+.answer tbody tr:nth-child(even){background:#f7faff}
+.answer .katex-display{margin:.55em 0;padding:.15em 0}
+.answer .katex-display .katex{display:block}
+.answer h2{margin:24px 0 9px;color:#184873}
+.answer pre{font-size:14px;line-height:1.6}
+button:disabled{opacity:.7}
+#messages+.wrap{margin:10px 0}
+#print{display:none}
+@media(max-width:790px){
+ .lesson .grid{grid-template-columns:1fr}
+ .examples{grid-template-columns:repeat(2,1fr)}
+ .examples button{display:flex;text-align:left;justify-content:center}
+ .compact button{font-size:13px;gap:0;white-space:nowrap}
+ .compact svg{display:none}
+ .metrics.card{gap:14px}
+ .metrics.card strong{font-size:19px}
+}
+@media print{
+ body>*:not(#print){display:none!important}
+ body{background:white;font-size:11pt}
+ #print{display:block}
+ #print pre{white-space:pre-wrap}
+ #print table{display:table;width:100%}
+ #print svg.chart,#print svg.plot,#print tr{break-inside:avoid}
+}
+@media print{.copyCode{display:none}}
+@media(max-width:920px){aside{transition:none}}

@@ -6,7 +6,7 @@ import { bundle, dist } from '../web/bundle.mjs';
 
 const code = bundle();
 if (/sk-[a-z0-9]{24,}|chatgpt\.site/i.test(code)) throw Error('Check deployment bundle');
-const notices = ['katex/LICENSE', 'dompurify/LICENSE', 'marked/LICENSE.md'].map(file =>
+const notices = ['fflate/LICENSE', 'katex/LICENSE', 'dompurify/LICENSE', 'marked/LICENSE.md'].map(file =>
   file + '\n' + readFileSync(new URL('../node_modules/' + file, import.meta.url), 'utf8')
 );
 const dir = mkdtempSync(join(fileURLToPath(dist), 'build-'));
